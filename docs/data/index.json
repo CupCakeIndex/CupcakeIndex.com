@@ -62,27 +62,27 @@
       12
      ],
      "accuracy": {
-      "games": 738,
-      "correct": 547,
+      "games": 754,
+      "correct": 560,
       "mae": 12.3,
       "vegas_su": {
-       "games": 738,
-       "correct": 564
+       "games": 754,
+       "correct": 577
       },
       "model_su_lined": {
-       "games": 738,
-       "correct": 547
+       "games": 754,
+       "correct": 560
       },
       "ats": {
-       "games": 720,
-       "correct": 372
+       "games": 736,
+       "correct": 381
       },
       "ats_strong": {
-       "games": 376,
-       "correct": 193
+       "games": 384,
+       "correct": 198
       },
       "vegas_mae": 11.5,
-      "score_games": 738,
+      "score_games": 754,
       "score_mae": 8.9
      }
     }
@@ -142,33 +142,33 @@
    "updated": "2026-11-24T22:59+00:00",
    "modes": {
     "best": {
-     "power": 0,
+     "power": 5,
      "resume": 0,
      "efficiency": 25,
      "sos": 5,
      "recent": 15,
      "cupcake": 5,
      "luck": 0,
-     "market": 50
+     "market": 45
     },
     "deserving": {
      "resume": 60,
      "sos": 25,
      "cupcake": 15
     },
-    "games": 1373,
+    "games": 1389,
     "accuracy": {
-     "best": 0.7130371449380918,
-     "deserving": 0.6351056081573198,
-     "old_default": 0.708667152221413,
-     "power_only": 0.711889132020423
+     "best": 0.714902807775378,
+     "deserving": 0.6364290856731462,
+     "old_default": 0.7098632109431245,
+     "power_only": 0.7130497476568133
     },
     "out_of_sample": {
      "trained_on": 2025,
      "tested_on": 2026,
-     "games": 659,
-     "best": 0.7056145675265554,
-     "old_default": 0.6904400606980273
+     "games": 675,
+     "best": 0.7081481481481482,
+     "old_default": 0.6933333333333334
     }
    },
    "hidden": [
