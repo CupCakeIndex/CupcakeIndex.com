@@ -59,37 +59,38 @@
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
      "accuracy": {
-      "games": 754,
-      "correct": 560,
+      "games": 792,
+      "correct": 589,
       "mae": 12.3,
       "vegas_su": {
-       "games": 754,
-       "correct": 577
+       "games": 792,
+       "correct": 605
       },
       "model_su_lined": {
-       "games": 754,
-       "correct": 560
+       "games": 792,
+       "correct": 589
       },
       "ats": {
-       "games": 736,
-       "correct": 381
+       "games": 773,
+       "correct": 402
       },
       "ats_strong": {
-       "games": 384,
-       "correct": 198
+       "games": 397,
+       "correct": 206
       },
       "vegas_mae": 11.5,
-      "score_games": 754,
+      "score_games": 792,
       "score_mae": 8.9
      }
     }
    },
    "latest": {
     "season": 2026,
-    "week": 12
+    "week": 13
    },
    "factors": [
     {
@@ -139,36 +140,36 @@
     "sos": 0,
     "luck": 0
    },
-   "updated": "2026-11-24T22:59+00:00",
+   "updated": "2026-11-29T13:39+00:00",
    "modes": {
     "best": {
-     "power": 5,
+     "power": 0,
      "resume": 0,
      "efficiency": 25,
      "sos": 5,
      "recent": 15,
      "cupcake": 5,
      "luck": 0,
-     "market": 45
+     "market": 50
     },
     "deserving": {
      "resume": 60,
      "sos": 25,
      "cupcake": 15
     },
-    "games": 1389,
+    "games": 1427,
     "accuracy": {
-     "best": 0.714902807775378,
-     "deserving": 0.6364290856731462,
-     "old_default": 0.7098632109431245,
-     "power_only": 0.7130497476568133
+     "best": 0.7147862648913805,
+     "deserving": 0.6384022424667134,
+     "old_default": 0.7112824106517169,
+     "power_only": 0.712280701754386
     },
     "out_of_sample": {
      "trained_on": 2025,
      "tested_on": 2026,
-     "games": 675,
-     "best": 0.7081481481481482,
-     "old_default": 0.6933333333333334
+     "games": 713,
+     "best": 0.7110799438990182,
+     "old_default": 0.697054698457223
     }
    },
    "hidden": [
@@ -337,5 +338,5 @@
    "hidden": []
   }
  },
- "updated": "2026-11-24T22:59+00:00"
+ "updated": "2026-11-29T13:39+00:00"
 }
