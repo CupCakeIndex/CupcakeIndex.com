@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-01T12:13:23Z",
+ "updated": "2026-12-02T10:52:20Z",
  "teams": {
+  "nfl:22": {
+   "name": "Arizona Cardinals",
+   "short": "Cardinals",
+   "lg": "nfl",
+   "id": "22",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png"
+  },
   "nfl:1": {
    "name": "Atlanta Falcons",
    "short": "Falcons",
@@ -99,13 +106,6 @@
    "id": "12",
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png"
   },
-  "nfl:13": {
-   "name": "Las Vegas Raiders",
-   "short": "Raiders",
-   "lg": "nfl",
-   "id": "13",
-   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png"
-  },
   "nfl:24": {
    "name": "Los Angeles Chargers",
    "short": "Chargers",
@@ -141,6 +141,13 @@
    "id": "17",
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png"
   },
+  "nfl:18": {
+   "name": "New Orleans Saints",
+   "short": "Saints",
+   "lg": "nfl",
+   "id": "18",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png"
+  },
   "nfl:19": {
    "name": "New York Giants",
    "short": "Giants",
@@ -154,6 +161,13 @@
    "lg": "nfl",
    "id": "20",
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png"
+  },
+  "nfl:21": {
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "lg": "nfl",
+   "id": "21",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png"
   },
   "nfl:23": {
    "name": "Pittsburgh Steelers",
@@ -197,19 +211,19 @@
    "id": "28",
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png"
   },
-  "cfb:2006": {
-   "name": "Akron",
-   "short": "Akron",
-   "lg": "cfb",
-   "id": "2006",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/2006.png"
-  },
   "cfb:333": {
    "name": "Alabama",
    "short": "Alabama",
    "lg": "cfb",
    "id": "333",
    "logo": "https://cdn.collegefootballdata.com/logos/500/333.png"
+  },
+  "cfb:2": {
+   "name": "Auburn",
+   "short": "Auburn",
+   "lg": "cfb",
+   "id": "2",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/2.png"
   },
   "cfb:252": {
    "name": "BYU",
@@ -218,19 +232,26 @@
    "id": "252",
    "logo": "https://cdn.collegefootballdata.com/logos/500/252.png"
   },
-  "cfb:25": {
-   "name": "California",
-   "short": "California",
+  "cfb:239": {
+   "name": "Baylor",
+   "short": "Baylor",
    "lg": "cfb",
-   "id": "25",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/25.png"
+   "id": "239",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/239.png"
   },
-  "cfb:2132": {
-   "name": "Cincinnati",
-   "short": "Cincinnati",
+  "cfb:68": {
+   "name": "Boise State",
+   "short": "Boise State",
    "lg": "cfb",
-   "id": "2132",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/2132.png"
+   "id": "68",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/68.png"
+  },
+  "cfb:228": {
+   "name": "Clemson",
+   "short": "Clemson",
+   "lg": "cfb",
+   "id": "228",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/228.png"
   },
   "cfb:38": {
    "name": "Colorado",
@@ -309,12 +330,19 @@
    "id": "97",
    "logo": "https://cdn.collegefootballdata.com/logos/500/97.png"
   },
-  "cfb:2390": {
-   "name": "Miami",
-   "short": "Miami",
+  "cfb:120": {
+   "name": "Maryland",
+   "short": "Maryland",
    "lg": "cfb",
-   "id": "2390",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/2390.png"
+   "id": "120",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/120.png"
+  },
+  "cfb:235": {
+   "name": "Memphis",
+   "short": "Memphis",
+   "lg": "cfb",
+   "id": "235",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/235.png"
   },
   "cfb:130": {
    "name": "Michigan",
@@ -344,33 +372,12 @@
    "id": "344",
    "logo": "https://cdn.collegefootballdata.com/logos/500/344.png"
   },
-  "cfb:142": {
-   "name": "Missouri",
-   "short": "Missouri",
-   "lg": "cfb",
-   "id": "142",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/142.png"
-  },
-  "cfb:2440": {
-   "name": "Nevada",
-   "short": "Nevada",
-   "lg": "cfb",
-   "id": "2440",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/2440.png"
-  },
   "cfb:167": {
    "name": "New Mexico",
    "short": "New Mexico",
    "lg": "cfb",
    "id": "167",
    "logo": "https://cdn.collegefootballdata.com/logos/500/167.png"
-  },
-  "cfb:87": {
-   "name": "Notre Dame",
-   "short": "Notre Dame",
-   "lg": "cfb",
-   "id": "87",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/87.png"
   },
   "cfb:194": {
    "name": "Ohio State",
@@ -385,13 +392,6 @@
    "lg": "cfb",
    "id": "201",
    "logo": "https://cdn.collegefootballdata.com/logos/500/201.png"
-  },
-  "cfb:197": {
-   "name": "Oklahoma State",
-   "short": "Oklahoma State",
-   "lg": "cfb",
-   "id": "197",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/197.png"
   },
   "cfb:145": {
    "name": "Ole Miss",
@@ -413,27 +413,6 @@
    "lg": "cfb",
    "id": "2509",
    "logo": "https://cdn.collegefootballdata.com/logos/500/2509.png"
-  },
-  "cfb:164": {
-   "name": "Rutgers",
-   "short": "Rutgers",
-   "lg": "cfb",
-   "id": "164",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/164.png"
-  },
-  "cfb:2579": {
-   "name": "South Carolina",
-   "short": "South Carolina",
-   "lg": "cfb",
-   "id": "2579",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/2579.png"
-  },
-  "cfb:24": {
-   "name": "Stanford",
-   "short": "Stanford",
-   "lg": "cfb",
-   "id": "24",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/24.png"
   },
   "cfb:2628": {
    "name": "TCU",
@@ -484,13 +463,6 @@
    "id": "26",
    "logo": "https://cdn.collegefootballdata.com/logos/500/26.png"
   },
-  "cfb:41": {
-   "name": "UConn",
-   "short": "UConn",
-   "lg": "cfb",
-   "id": "41",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/41.png"
-  },
   "cfb:30": {
    "name": "USC",
    "short": "USC",
@@ -505,13 +477,6 @@
    "id": "254",
    "logo": "https://cdn.collegefootballdata.com/logos/500/254.png"
   },
-  "cfb:154": {
-   "name": "Wake Forest",
-   "short": "Wake Forest",
-   "lg": "cfb",
-   "id": "154",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/154.png"
-  },
   "cfb:264": {
    "name": "Washington",
    "short": "Washington",
@@ -519,52 +484,1589 @@
    "id": "264",
    "logo": "https://cdn.collegefootballdata.com/logos/500/264.png"
   },
-  "cfb:2751": {
-   "name": "Wyoming",
-   "short": "Wyoming",
+  "cfb:2711": {
+   "name": "Western Michigan",
+   "short": "Western Michigan",
    "lg": "cfb",
-   "id": "2751",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/2751.png"
+   "id": "2711",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/2711.png"
   }
  },
  "items": [
   {
-   "title": "Ohio State recruiting 2027: Signing day eve primer, flips to watch",
-   "url": "https://sports.yahoo.com/college-football/articles/ohio-state-recruiting-2027-signing-120506623.html",
+   "title": "Another potential Texas A&M QB option will enter transfer portal",
+   "url": "https://sports.yahoo.com/college-football/articles/another-potential-texas-m-qb-103523085.html",
    "source": "Yahoo Sports",
    "league": "cfb",
-   "published": "2026-12-01T12:05:06Z",
-   "summary": "Ohio State football's 2027 class signs starting Wednesday. Marcus Fakatou is the one to watch, and Buckeyes are chasing a flip to replace DJ Jacobs.",
+   "published": "2026-12-02T10:35:23Z",
+   "summary": "Memphis QB Marcus Stokes plans to enter the transfer portal, and Texas A&M should be a major player over the next month.",
    "image": "",
+   "teams": [
+    "cfb:245",
+    "cfb:235"
+   ]
+  },
+  {
+   "title": "Clemson Football Early Signing Day Open Thread",
+   "url": "https://sports.yahoo.com/college-football/articles/clemson-football-early-signing-day-103300724.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:33:00Z",
+   "summary": "Welcome back to another Early Signing Day. Gone are the days of true excitement where we gather round the fax machine in hopes of securing that 5 star recruit who is still on the fence. Instead…",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/05caa220bd65b3d57784b5a60db41386.jpg",
+   "teams": [
+    "cfb:228"
+   ]
+  },
+  {
+   "title": "Mike Bianchi: Scott Frost is finding out that his biggest obstacle at UCF is the university’s checkbook",
+   "url": "https://sports.yahoo.com/college-football/articles/mike-bianchi-scott-frost-finding-103000625.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:30:00Z",
+   "summary": "ORLANDO, Fla. — For decades, UCF was obsessed with getting into one of college football’s power conferences. The Knights begged and pleaded. They built a stadium, expanded their facilities…",
+   "image": "",
+   "teams": [
+    "cfb:2116"
+   ]
+  },
+  {
+   "title": "Texas A&M QB and Big 12 program share a 'mutual interest'",
+   "url": "https://sports.yahoo.com/college-football/articles/texas-m-qb-big-12-101052862.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:10:52Z",
+   "summary": "According to a source, Texas A&M QB Marcel Reed and Colorado share a \"mutual interest,\" if Reed enters the transfer portal as expected.",
+   "image": "",
+   "teams": [
+    "cfb:245",
+    "cfb:38"
+   ]
+  },
+  {
+   "title": "Michigan football 2027 recruiting class ranks high on early signing day",
+   "url": "https://sports.yahoo.com/college-football/articles/michigan-football-2027-recruiting-class-100929135.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:09:29Z",
+   "summary": "Michigan football enters early signing day with the No. 11-ranked recruiting class in the nation for 2027, per 247 Sports' composite rankings.",
+   "image": "",
+   "teams": [
+    "cfb:130"
+   ]
+  },
+  {
+   "title": "I'm Jack Carlson, here's why I'm signing with Michigan State football",
+   "url": "https://sports.yahoo.com/college-football/articles/im-jack-carlson-heres-why-100800544.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:08:00Z",
+   "summary": "A feeling of family under coach Pat Fitzgerald was key for Michigan State football commit Jack Carlson, of Brighton.",
+   "image": "https://media.zenfs.com/en/detroit_free_press_usa_today_sports_articles_655/014ddf0682e02ff84f950eeb34dfa45c.jpg",
+   "teams": [
+    "cfb:127"
+   ]
+  },
+  {
+   "title": "USA TODAY Sports 2026 All-SEC football team, player and coach of year",
+   "url": "https://sports.yahoo.com/college-football/articles/usa-today-sports-2026-sec-100710067.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:07:10Z",
+   "summary": "Here's how our USA TODAY Sports Network panel voted for All-SEC football honors, as well as individual awards for the 2026 season.",
+   "image": "",
+   "teams": []
+  },
+  {
+   "title": "College football keeps betting millions on losers. Then it blames the players",
+   "url": "https://sports.yahoo.com/college-football/articles/college-football-keeps-betting-millions-100623767.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:06:23Z",
+   "summary": "College football keeps blaming players for its money problems while schools waste millions on massive coaching buyouts. The hypocrisy is staggering.",
+   "image": "",
+   "teams": []
+  },
+  {
+   "title": "Bowl Projections and College Football Playoff Predictions: Who's In, Who's Out After the Latest CFP Rankings",
+   "url": "https://sports.yahoo.com/college-football/articles/bowl-projections-college-football-playoff-100438752.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:04:38Z",
+   "summary": "The committee said what it's doing, so now what? Here are CFN's updated College Football Playoff and bowl projections before our final version Saturday night.",
+   "image": "https://media.zenfs.com/en/college_football_news_725/463440acffdb151193e4ec1229812a91.jpg",
+   "teams": []
+  },
+  {
+   "title": "Texas A&M WR named to PFF’s SEC Offensive Team of the Week",
+   "url": "https://sports.yahoo.com/college-football/articles/texas-m-wr-named-pff-100248111.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:02:48Z",
+   "summary": "Texas A&M freshman WR Aaron Gregory was named to PFF's SEC Offensive Team of the Week after his impressive performance in last Friday's loss to Texas.",
+   "image": "",
+   "teams": [
+    "cfb:245",
+    "cfb:251"
+   ]
+  },
+  {
+   "title": "FSU Football 2027 Signing Day Tracker: Who is joining the Seminoles?",
+   "url": "https://sports.yahoo.com/college-football/articles/fsu-football-2027-signing-day-100119148.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:01:19Z",
+   "summary": "signing day tracker",
+   "image": "",
+   "teams": [
+    "cfb:52"
+   ]
+  },
+  {
+   "title": "Tennessee football early signing period tracker: Live updates, signees",
+   "url": "https://sports.yahoo.com/college-football/articles/tennessee-football-early-signing-period-100112630.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:01:12Z",
+   "summary": "Tennessee football early signing period live updates.",
+   "image": "https://media.zenfs.com/en/vols_wire_usa_today_articles_138/16b4f1f28ef21fdb4ebde4d4a63d6acd.png",
+   "teams": [
+    "cfb:2633"
+   ]
+  },
+  {
+   "title": "Everything you need to know about Ohio State’s 2027 recruiting class",
+   "url": "https://sports.yahoo.com/college-football/articles/everything-know-ohio-state-2027-100100984.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T10:01:00Z",
+   "summary": "National Signing Day is here. Get to know every member of Ohio State’s 2027 recruiting class, how they fit into the Buckeyes’ future plans, and which potential flips to keep an eye on.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/0b6b0805e234762ca0982cb2ee867ee1.jpg",
    "teams": [
     "cfb:194"
    ]
   },
   {
-   "title": "Why Colorado made the right call to retain Deion Sanders | Opinion",
-   "url": "https://sports.yahoo.com/college-football/articles/why-colorado-made-call-retain-120436048.html",
+   "title": "Tennessee football signing day tracker: Commits, flips, recruit rankings",
+   "url": "https://sports.yahoo.com/college-football/articles/tennessee-football-signing-day-tracker-100059866.html",
    "source": "Yahoo Sports",
    "league": "cfb",
-   "published": "2026-12-01T12:04:36Z",
-   "summary": "Colorado football was right to keep Deion Sanders for 2027 after a 47-28 win over UCF, and Jason Eck's TCU interest adds to the case.",
-   "image": "https://media.zenfs.com/en/buffaloes_wire_usa_today_articles_968/100da6db78fb8c84bf597a8a31a8eeb5.jpg",
+   "published": "2026-12-02T10:00:59Z",
+   "summary": "Tennessee football inks the 2027 signing class on Dec. 2, the sixth under coach Josh Heupel. Follow here for live updates throughout Vols signing day.",
+   "image": "",
    "teams": [
-    "cfb:38",
-    "cfb:2628",
-    "cfb:2116"
+    "cfb:2633"
    ]
   },
   {
-   "title": "Chuba Hubbard: Monday night was big for what we're trying to build",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-monday-night-was-big-for-what-were-trying-to-build",
+   "title": "The Number Crunch: Necessary win for Patriots in Los Angeles",
+   "url": "https://sports.yahoo.com/nfl/articles/number-crunch-necessary-win-patriots-100046181.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T10:00:46Z",
+   "summary": "An inside look into the numbers from the Patriots’ 35-10 win.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/64530fe2ec7042ac675e730a98c675f7.jpg",
+   "teams": [
+    "nfl:17"
+   ]
+  },
+  {
+   "title": "Golden Nuggets: We’re on the New York Giants",
+   "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-york-giants-100000558.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T10:00:00Z",
+   "summary": "Your daily San Francisco 49ers news for Wednesday, December 2nd, 2026",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/c84658046c344ebe70fa2ed55a0d3530.jpg",
+   "teams": [
+    "nfl:25",
+    "nfl:19"
+   ]
+  },
+  {
+   "title": "LSU vs SEC live updates: Will conference kick school out? Follow latest news",
+   "url": "https://sports.yahoo.com/college-sports/articles/lsu-vs-sec-live-updates-095556041.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T09:55:56Z",
+   "summary": "Lane Kiffin started it, and Will Wade pushed it over the line. Now LSU faces a historic fight with the SEC that could end with the Tigers expelled.",
+   "image": "",
+   "teams": [
+    "cfb:99"
+   ]
+  },
+  {
+   "title": "National signing day: Indiana football commitments for early period",
+   "url": "https://sports.yahoo.com/college-football/articles/national-signing-day-indiana-football-095058476.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T09:50:58Z",
+   "summary": "The early signing period for college football begins Wednesday. Updates on local football commits.",
+   "image": "https://media.zenfs.com/en/indianapolis_star_natl_articles_522/2255afce9e3ce6bcf015bbb0ee3a5165.jpg",
+   "teams": [
+    "cfb:84"
+   ]
+  },
+  {
+   "title": "With Chiefs' next win, Andy Reid clinches his 22nd winning season",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-chiefs-next-win-andy-reid-clinches-his-22nd-winning-season",
    "source": "Pro Football Talk",
    "league": "nfl",
-   "published": "2026-12-01T12:01:22Z",
-   "summary": "The Panthers have separated themselves from the pack in the NFC South over the last three games and running back Chuba Hubbard has played a leading role in that effort.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/e7a0a23/2147483647/strip/false/crop/4499x2531+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F0b%2Fa92dfd0447828f654185e585afe0%2F2307623417.jpg",
+   "published": "2026-12-02T09:50:08Z",
+   "summary": "Reid is currently tied with Bill Belichick for the fourth-most winning seasons ever.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/f250ba4/2147483647/strip/false/crop/3906x2197+0+311/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F70%2F4d%2Fe24974544bd9bdf118b9d54ae711%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F1052158552",
    "teams": [
+    "nfl:12"
+   ]
+  },
+  {
+   "title": "Utah's Kevin McGiven Named Top 15 Semifinalist for Broyles Award",
+   "url": "https://sports.yahoo.com/college-football/articles/utahs-kevin-mcgiven-named-top-094359265.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T09:43:59Z",
+   "summary": "Leading the nation’s eleventh-ranked offense, the first-year coordinator sparked an undefeated season and a historic statistical surge behind Heisman hopeful Devon Dampier’s explosive dual-threat…",
+   "image": "",
+   "teams": [
+    "cfb:254"
+   ]
+  },
+  {
+   "title": "As crown jewel of conferences expire, it leaves you to wonder what's next for college football",
+   "url": "https://sports.yahoo.com/college-football/articles/crown-jewel-conferences-expire-leaves-093053606.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T09:30:53Z",
+   "summary": "Indiana and UCLA play in the last Big Ten championship game. Meaningful bragging rights yield to something larger in college football. What else will change?",
+   "image": "",
+   "teams": [
+    "cfb:84",
+    "cfb:26"
+   ]
+  },
+  {
+   "title": "What’s wrong with Josh Allen, and can the Bills fix it?",
+   "url": "https://sports.yahoo.com/nfl/articles/wrong-josh-allen-bills-fix-093027195.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T09:30:27Z",
+   "summary": "The Buffalo quarterback remains one of the most dangerous players in the league. But, by his own high standards, his passing has been off this season",
+   "image": "https://media.zenfs.com/en/the_guardian_765/84bebd1af26c64abe7922f7ad3076e36.jpg",
+   "teams": [
+    "nfl:2"
+   ]
+  },
+  {
+   "title": "WOOF! Huskies Add OL to Recruiting Class Ahead of Signing Day",
+   "url": "https://sports.yahoo.com/college-football/articles/woof-huskies-add-ol-recruiting-091527365.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T09:15:27Z",
+   "summary": "Today will be a busy day for recruiting news with National LOIs coming in throughout the day. Washington got off to an early start late on Tuesday by flipping the commitment of Ace Herman-Dawson…",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/a58a43a820d6516c99cf4838507ee86d.jpg",
+   "teams": [
+    "cfb:264"
+   ]
+  },
+  {
+   "title": "Michigan State football 2027 recruiting class languishing in rankings",
+   "url": "https://sports.yahoo.com/college-football/articles/michigan-state-football-2027-recruiting-090257741.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T09:02:57Z",
+   "summary": "The Michigan State Spartans have the No. 55 recruiting class in the country, per 247 Sports' composite rankings.",
+   "image": "",
+   "teams": [
+    "cfb:127"
+   ]
+  },
+  {
+   "title": "SEC’s Historic 45-3 Record Exposes Glaring Big Ten Disparity",
+   "url": "https://sports.yahoo.com/college-football/articles/sec-historic-45-3-record-085930064.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T08:59:30Z",
+   "summary": "The SEC is always going to be debated by many. However, in college football, it is still considered the cream of the crop. New statistics from ESPN Insights have added another layer to that…",
+   "image": "https://media.zenfs.com/en/heavy_214/4d466acd108b5655c4aa8bbce368a4a3.jpg",
+   "teams": []
+  },
+  {
+   "title": "Indiana Faces Looming Playoff Threat as Pundit Identifies UCLA Scenario",
+   "url": "https://sports.yahoo.com/college-football/articles/indiana-faces-looming-playoff-threat-084635469.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-02T08:46:35Z",
+   "summary": "The Indiana Hoosiers and UCLA Bruins are set for a chaotic finish in the Big Ten Championship Game, with much more than a conference title potentially hanging in the balance. ESPN college football…",
+   "image": "https://media.zenfs.com/en/heavy_214/5cee6dce0db9981b1f50b046c7e67c64.jpg",
+   "teams": [
+    "cfb:84",
+    "cfb:26"
+   ]
+  },
+  {
+   "title": "2027 NFL mock draft 2.0: Jets target QB Drew Mestemaker while Cardinals surprise with QB CJ Carr in top-5",
+   "url": "https://sports.yahoo.com/nfl/article/2027-nfl-mock-draft-20-jets-target-qb-drew-mestemaker-while-cardinals-surprise-with-qb-cj-carr-in-top-5-080109877.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T08:01:09Z",
+   "summary": "For the purposes of this mock, I left two major QB prospects out of the mix — Texas' Arch Manning and Missouri's Austin Simmons. Even so, four quarterbacks made it into Round 1.",
+   "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/9ea78178-6220-4583-bc7c-818f3ddf4aa4",
+   "teams": [
+    "nfl:22",
+    "nfl:20"
+   ]
+  },
+  {
+   "title": "Vikings Making Moves to Prepare for the Stretch Run",
+   "url": "https://sports.yahoo.com/nfl/articles/vikings-making-moves-prepare-stretch-063708811.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T06:37:08Z",
+   "summary": "As the Minnesota Vikings move to 8-3 with the final third of the regular season in front of them, they are making some moves to position themselves for a strong stretch run and postseason. Kevin…",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/f6be959f3d8409bb14d479ba3d640c0e.jpg",
+   "teams": [
+    "nfl:16"
+   ]
+  },
+  {
+   "title": "49ers injury updates: What's the latest on Brock Purdy, Deebo Samuel",
+   "url": "https://sports.yahoo.com/nfl/articles/49ers-injury-updates-whats-latest-055640401.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T05:56:40Z",
+   "summary": "San Francisco 49ers had a number of injuries after their 20-17 win in Week 12 against the Seattle Seahawks. Here's the latest update.",
+   "image": "",
+   "teams": [
+    "nfl:25",
+    "nfl:26"
+   ]
+  },
+  {
+   "title": "Nothing’s changed: Don’t fair catch punt inside 10-yard line – All aTwitter",
+   "url": "https://sports.yahoo.com/nfl/articles/nothing-changed-don-t-fair-050000627.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T05:00:00Z",
+   "summary": "We follow Twitter so you don’t have to",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/635980e395831502f5bad5935b87c25a.jpg",
+   "teams": []
+  },
+  {
+   "title": "UCLA has flipped former Cal commit Miles Schirmer, 'I'm excited to stay home'",
+   "url": "https://on3.com/rivals/news/ucla-has-flipped-former-cal-commit-miles-schirmer-im-excited-to-stay-home/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-02T04:56:28Z",
+   "summary": "Corona (Calif.) Centennial defensive lineman Miles Schirmer has flipped his commitment from Cal to UCLA and will sign with the Bruins on Wednesday.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/03/13231606/594672.jpg",
+   "teams": [
+    "cfb:26"
+   ]
+  },
+  {
+   "title": "Haloti Ngata passing followed medical emergency at his Utah home",
+   "url": "https://sports.yahoo.com/nfl/articles/haloti-ngata-passing-followed-medical-043525358.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T04:35:25Z",
+   "summary": "Former NFL defensive tackle Haloti Ngata's recent passing was preceded by a medical emergency in his Utah home.",
+   "image": "",
+   "teams": []
+  },
+  {
+   "title": "Bill Belichick admits he ‘nodded off’ in meetings after Aaron Rodgers’ Mike McCarthy allegations",
+   "url": "https://sports.yahoo.com/nfl/articles/bill-belichick-admits-nodded-off-034911785.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T03:49:11Z",
+   "summary": "Mike McCarthy might be in some good company.",
+   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/44419cca30a428d24b3ebee316f36d51.jpg",
+   "teams": []
+  },
+  {
+   "title": "Jim Mora strongly denies Colorado State's allegations",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-mora-strongly-denies-colorado-states-allegations",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-02T03:02:02Z",
+   "summary": "Long-time NFL and college coach Jim Mora, who previously coached the Falcons and Seahawks, is fighting back against his recent firing by Colorado State for cause.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/257ddd3/2147483647/strip/false/crop/4200x2363+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2F1f%2Fdc6c0e1141baae90d8653af81f31%2F2293724028.jpg",
+   "teams": [
+    "nfl:26",
+    "nfl:1"
+   ]
+  },
+  {
+   "title": "2026 National Title Odds: Georgia maintains lead in Polymarket odds ahead of championship games",
+   "url": "https://on3.com/pro/news/2026-national-title-odds-georgia-maintains-lead-polymarket-ahead-championship-games/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-02T02:53:13Z",
+   "summary": "Conference championship week has arrived with the regular season in the books. That means the national title race is coming into focus, and Georgia continues to lead the way, according to the…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/01092843/Coaches-poll-afi-copy-3.png",
+   "teams": [
+    "cfb:59",
+    "cfb:61"
+   ]
+  },
+  {
+   "title": "Colorado State fires Jim Mora: Rams terminate coach for cause for 'pattern of unprofessional conduct'",
+   "url": "https://www.cbssports.com/college-football/news/jim-mora-fired-colorado-state-football-coach/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-02T02:50:58Z",
+   "summary": "The school said Mora 'engaged in a pattern of intimidating, demeaning and unprofessional conduct toward employees, coaches and medical personnel'",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/995420ae-526c-4217-9d3d-0e928db91487/jim-mora-jr-imagn.png",
+   "teams": [
+    "cfb:36"
+   ]
+  },
+  {
+   "title": "The Chiefs may not have any healthy linemen left for Thursday night",
+   "url": "https://sports.yahoo.com/nfl/articles/chiefs-may-not-healthy-linemen-025036872.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T02:50:36Z",
+   "summary": "Trey Smith is out Thursday night for Chiefs. Jaylon Moore, Josh Ezeudu are uncertain.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/748dba80785d7ee58a3694789f844337.jpg",
+   "teams": [
+    "nfl:12"
+   ]
+  },
+  {
+   "title": "32 Teams. 32 fantasy football facts to bully week 13",
+   "url": "https://sports.yahoo.com/article/32-teams-32-fantasy-football-facts-to-bully-week-13-022434564.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T02:24:34Z",
+   "summary": "Josh Norris and Hayden Winks are joined by Matt Harmon to serve up the FIRST Stats vs. Film of the 2026 NFL season. How many times will you hear \"Jalen Coker\" and \"Matthew Golden\"? Who is the most…",
+   "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/week-9-stats-vs-film_5554.png",
+   "teams": []
+  },
+  {
+   "title": "Cameron Heyward says Aaron Rodgers saga 'moved way too damn fast'",
+   "url": "https://sports.yahoo.com/nfl/articles/cameron-heyward-says-aaron-rodgers-021908555.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T02:19:08Z",
+   "summary": "Cameron Heyward praised his former teammate Aaron Rodgers and expressed dismay about how the QB's time with the Steelers came to an end.",
+   "image": "",
+   "teams": [
+    "nfl:23"
+   ]
+  },
+  {
+   "title": "Louisville QB Lincoln Kienholz re-signing with Cardinals, set to return in 2027",
+   "url": "https://on3.com/news/louisville-qb-lincoln-kienholz-re-sign-cardinals-set-return-2027/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-02T02:00:10Z",
+   "summary": "Louisville quarterback Lincoln Kienholz is set to return in 2027. He is re-signing with the Cardinals for another year after helping the program to an 8-4 regular-season record, sources tell On3’s…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/24084934/Lincoln-Kienholz.png",
+   "teams": [
+    "cfb:97",
+    "cfb:194"
+   ]
+  },
+  {
+   "title": "Giants’ late-game stability proving to be a difference-maker",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-game-stability-proving-difference-015755667.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T01:57:55Z",
+   "summary": "Chances are, the Giants won’t roll to an easy win Sunday at home against the 49ers.",
+   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/e16dd007bb61ec2c8e988b7a2bada2cd.jpg",
+   "teams": [
+    "nfl:19",
+    "nfl:25"
+   ]
+  },
+  {
+   "title": "New Baylor coach Jeff Traylor flips 7 recruits in 24 hours - and eyeing more on National Signing Day",
+   "url": "https://on3.com/rivals/news/new-baylor-coach-jeff-traylor-flips-7-recruits-in-24-hours-and-eyeing-more-on-national-signing-day/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-02T01:44:22Z",
+   "summary": "Fresh recruiting intel on the Bears as the Early Signing Period starts",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01191133/baylor-recruits_1024.png",
+   "teams": [
+    "cfb:239"
+   ]
+  },
+  {
+   "title": "College Football Playoff Takeaways: Bama is cooked, Iowa feels safe & Texas Tech has big opportunity",
+   "url": "https://on3.com/news/college-football-playoff-takeaways-bama-is-cooked-iowa-feels-safe-texas-tech-has-big-opportunity/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-02T01:43:16Z",
+   "summary": "This is premium content.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01194256/CFP-AFI-Deboer-Brown-Castellanos.png",
+   "teams": [
+    "cfb:2641",
+    "cfb:2294"
+   ]
+  },
+  {
+   "title": "Andy Reid on Justin Tucker: \"You guys know how I am about second chances\"",
+   "url": "https://sports.yahoo.com/nfl/articles/andy-reid-justin-tucker-guys-014151865.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T01:41:51Z",
+   "summary": "Kicker Justin Tucker will make his return to the NFL on Thursday night, when the Chiefs visit the Rams.",
+   "image": "",
+   "teams": [
+    "nfl:12",
+    "nfl:14"
+   ]
+  },
+  {
+   "title": "Hunter Yurachek reveals impact Iron Bowl had on Alabama's CFP ranking, compares to other rivalry games",
+   "url": "https://on3.com/news/hunter-yurachek-reveals-impact-iron-bowl-had-alabama-college-football-playoff-ranking-compares-other-rivalry-games/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-02T01:37:18Z",
+   "summary": "In light of a loss to Auburn in the Iron Bowl, Alabama dropped down to No. 13 in the penultimate College Football Playoff rankings. That has the Crimson Tide outside the projected 12-team CFP…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01192350/On3-Hunter-Yuracheck-CFP-Alabama-hookly.png",
+   "teams": [
+    "cfb:333",
+    "cfb:2"
+   ]
+  },
+  {
+   "title": "Nick Barnett, T.J. Lang to be inducted into the Packers Hall of Fame",
+   "url": "https://sports.yahoo.com/nfl/articles/nick-barnett-t-j-lang-012709247.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T01:27:09Z",
+   "summary": "Former Packers OL coach James Campen will present T.J. Lang in 2027",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/6d9fe8e83223f9aaf7b656c7f8fe9902.jpg",
+   "teams": [
+    "nfl:9"
+   ]
+  },
+  {
+   "title": "Dolphins place two players on IR",
+   "url": "https://sports.yahoo.com/nfl/articles/dolphins-place-two-players-ir-011000616.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T01:10:00Z",
+   "summary": "Malik Washington and Ronnie Harrison Jr. placed on injured reserve by Dolphins.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/a6b956ecb6158c5b0ebe53dda2b48c9f.jpg",
+   "teams": [
+    "nfl:15"
+   ]
+  },
+  {
+   "title": "Patriots Power Rankings: From dump to bump heading into Week 13",
+   "url": "https://sports.yahoo.com/nfl/articles/patriots-power-rankings-dump-bump-010104782.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T01:01:04Z",
+   "summary": "Check out where the experts ranked the Patriots heading into Week 13",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/21caf525e09bf05960f98b2afc96a2d7.jpg",
+   "teams": [
+    "nfl:17"
+   ]
+  },
+  {
+   "title": "10 Thoughts on the NFL, Week 12: The Iceman cometh again",
+   "url": "https://sports.yahoo.com/nfl/articles/10-thoughts-nfl-week-12-010000945.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T01:00:00Z",
+   "summary": "Check out our Thoughts on the Bears, Panthers, Broncos, Falcons, Steelers, and more!",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/49f934c70fbe331cae3fc67f955a93a1.jpg",
+   "teams": [
+    "nfl:29",
+    "nfl:23",
+    "nfl:1",
+    "nfl:7",
+    "nfl:3"
+   ]
+  },
+  {
+   "title": "Miami Dolphins Discussion: Week 13 Game Vs Denver Broncos Predictions Edition",
+   "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-discussion-week-13-010000874.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T01:00:00Z",
+   "summary": "I expected the loss even though it was the hated Jets, but that got ugly, or at least it seemed so much uglier to me than the actual final score. So now it doesn’t get any easier and probably not…",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/118eb9384627f7dbd8c343159ab5f78e.jpg",
+   "teams": [
+    "nfl:7",
+    "nfl:15",
+    "nfl:20"
+   ]
+  },
+  {
+   "title": "Position grades from the Patriots’ win over the Chargers",
+   "url": "https://sports.yahoo.com/nfl/articles/position-grades-patriots-win-over-005440687.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T00:54:40Z",
+   "summary": "Our film review of each position group after the Patriots’ 35-10 win.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/090da3dd2dd94d58b55a125a43289e6d.jpg",
+   "teams": [
+    "nfl:24",
+    "nfl:17"
+   ]
+  },
+  {
+   "title": "Life after Aaron Rodgers: How high is the Steelers' ceiling this season?",
+   "url": "https://sports.yahoo.com/nfl/article/life-after-aaron-rodgers-how-high-is-the-steelers-ceiling-this-season-005303521.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T00:53:03Z",
+   "summary": "Yahoo writers weigh in on Pittsburgh's playoff hopes (or lack thereof) now that a new quarterback is in charge.",
+   "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/sm-120126-nfl-playoffpicture_8687.jpg",
+   "teams": [
+    "nfl:23"
+   ]
+  },
+  {
+   "title": "Steelers to wear 1933 throwback uniforms vs. Texans",
+   "url": "https://sports.yahoo.com/nfl/articles/steelers-wear-1933-throwback-uniforms-005042063.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-02T00:50:42Z",
+   "summary": "Pittsburgh will break out an alternate look for Sunday Night Football at home in Week 13.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/c6219016d5ed9e029c587984e6648263.jpg",
+   "teams": [
+    "nfl:23",
+    "nfl:34"
+   ]
+  },
+  {
+   "title": "Colorado State fires Jim Mora for cause",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colorado-state-fires-jim-mora-for-cause",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-02T00:48:20Z",
+   "summary": "In less than a day, \"administrative leave\" morphed simply into \"leave.\"",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/db869cc/2147483647/strip/false/crop/8256x4644+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4e%2Fbf%2Ffb7ea6254bd792357765d2af8f05%2F2298568310.jpg",
+   "teams": []
+  },
+  {
+   "title": "Hunter Yurachek reveals Group of 6 contenders for College Football Playoff bid, avoids rankings",
+   "url": "https://on3.com/news/hunter-yurachek-reveals-group-of-6-contenders-college-football-playoff-bid-avoids-rankings-boise-state-liberty/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-02T00:46:02Z",
+   "summary": "When the penultimate College Football Playoff rankings came out Tuesday night, a Group of 6 team was not in the Top 25. That meant the CFP selection committee had to decide the highest-ranked G6…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/07/07094457/USATSI_27911240-1.jpg",
+   "teams": [
+    "cfb:68"
+   ]
+  },
+  {
+   "title": "Rece Davis grills Hunter Yurachek over College Football Playoff bubble confusion, potential changes",
+   "url": "https://on3.com/news/rece-davis-grills-hunter-yurachek-over-college-football-playoff-bubble-confusion-potential-changes/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-02T00:41:25Z",
+   "summary": "Tuesday night marked the penultimate release of the 2026 College Football Playoff Rankings ahead of Sunday’s final show. As many expected, Iowa made the top-11 ahead of teams such as USC and…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01182611/On3-Hunter-Yuracheck-Playoff-hookly.png",
+   "teams": [
+    "cfb:2294",
+    "cfb:333",
+    "cfb:30"
+   ]
+  },
+  {
+   "title": "College Football Playoff bracket: What 12-team field looks like after penultimate 2026 CFP rankings",
+   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-rankings-top-25-penultimate-reveal-2026/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-02T00:37:08Z",
+   "summary": "Iowa moved into the playoff field as the at-large and the Hawkeyes have likely locked themselves into the 12-team field",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/15/b3efec83-75f2-44c3-b603-6fed5bb69d87/gettyimages-2304636869-2.jpg",
+   "teams": [
+    "cfb:2294"
+   ]
+  },
+  {
+   "title": "College Football Playoff Rankings: Alabama falls from field, Iowa enters in penultimate top 25 reveal",
+   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-top-25-week-14-2026/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-02T00:29:00Z",
+   "summary": "The penultimate College Football Playoff Rankings are out, setting the stage for the madness of Selection Sunday",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/02/79307474-14f9-4ed6-8762-13f5c791b42f/iowa-cfp-rankings.png",
+   "teams": [
+    "cfb:333",
+    "cfb:2294"
+   ]
+  },
+  {
+   "title": "Packers-Rams Thanksgiving Eve game averages 16.5 million on Netflix",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-rams-thanksgiving-eve-game-averages-16-5-million-on-netflix",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-02T00:27:49Z",
+   "summary": "Good not great performance for captive Wednesday night audience.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/8d46ab0/2147483647/strip/false/crop/5709x3211+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1e%2F7f%2F62d4ae3343ce803a5bd1ca508bba%2F2307327970.jpg",
+   "teams": [
+    "nfl:9",
+    "nfl:14"
+   ]
+  },
+  {
+   "title": "College Football Playoff: Official Projected 12-Team Bracket After Penultimate 2026 CFP Rankings",
+   "url": "https://on3.com/news/college-football-playoff-official-projected-12-team-bracket-after-penultimate-2026-cfp-rankings/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-02T00:13:38Z",
+   "summary": "Ahead of conference championship weekend, the College Football Playoff has released its penultimate Top 25 rankings. With it, we can project the official 12-team CFP bracket with Selection Sunday…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/03134737/bracket-cfp-afi.png",
+   "teams": [
+    "cfb:333",
+    "cfb:2"
+   ]
+  },
+  {
+   "title": "24-team College Football Playoff bracket seeded based on penultimate 2026 CFP Rankings",
+   "url": "https://on3.com/news/24-team-college-football-playoff-bracket-seeded-based-on-penultimate-2026-cfp-rankings/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-02T00:12:30Z",
+   "summary": "After three seasons with a 12-team College Football Playoff field, the format will change in 2027 and move to 24 teams. We wanted to give you a sense of what the doubled playoff field might look…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/05/08104053/24team-bracket-afi-copy-1-1.png",
+   "teams": []
+  },
+  {
+   "title": "CFP rankings: Iowa climbs to the top 10, Alabama on the brink",
+   "url": "https://www.sbnation.com/college-football/1137996/cfp-rankings-alabama-iowa",
+   "source": "SB Nation",
+   "league": "cfb",
+   "published": "2026-12-02T00:05:23Z",
+   "summary": "Update: The new rankings are out. Iowa is likely feeling good, as the Hawkeyes are up to No. 10 and would be in the College Football Playoff if it began this weekend. Indiana checks in at No. 11…",
+   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306845651.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "teams": [
+    "cfb:2294",
+    "cfb:333",
+    "cfb:84",
+    "cfb:26"
+   ]
+  },
+  {
+   "title": "College Football Playoff Top 25: Penultimate 2026 CFP rankings revealed",
+   "url": "https://on3.com/news/college-football-playoff-top-25-penultimate-2026-cfp-rankings-revealed/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-02T00:00:09Z",
+   "summary": "College football’s rivalry week slate in Week 13 delivered massive shifts in the College Football Playoff picture, from the pursuit of automatic bids to the battle on the bubble. For those that…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01134458/CFP-1-afi.png",
+   "teams": []
+  },
+  {
+   "title": "Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
+   "url": "https://www.cbssports.com/nfl/news/haloti-ngata-former-ravens-star-defensive-tackle-super-bowl-champion-dies-at-42/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T23:46:10Z",
+   "summary": "Ngata entered the NFL in 2006 and helped Baltimore to the Super Bowl XLVII title",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/4b484973-357a-44b5-bfbb-b9738d11155e/template-pic.jpg",
+   "teams": [
+    "nfl:33"
+   ]
+  },
+  {
+   "title": "2026 college football coaching carousel: Tracking hirings and firings",
+   "url": "https://www.cbssports.com/college-football/news/college-football-coaching-carousel-tracker-grades-2026/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T23:44:05Z",
+   "summary": "Get the latest on the college football coaching carousel as CBS Sports tracks new hires and fires",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/24/c9bf061e-f006-4e5f-a0ce-7c3863488b66/gettyimages-2300429455-1-1.jpg",
+   "teams": []
+  },
+  {
+   "title": "Colorado State fires head coach Jim Mora Jr.",
+   "url": "https://on3.com/news/colorado-state-fires-head-coach-jim-mora-jr/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-01T23:23:34Z",
+   "summary": "After being placed on administrative leave, Colorado State has fired head coach Jim Mora Jr., according to On3’s Pete Nakos. The school confirmed Mora was fired for cause. He led the Rams to a 3-9…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01094346/2026-10-04T030231Z_1688528458_MT1USATODAY29993653_RTRMADP_3_NCAA-FOOTBALL-OREGON-STATE-AT-COLORADO-STATE-1.jpg",
+   "teams": [
+    "cfb:36"
+   ]
+  },
+  {
+   "title": "Kentucky flips 4-star DL Jaden Bayonne away from Mississippi State: 'Why not BBN'",
+   "url": "https://on3.com/rivals/news/kentucky-flips-4-star-dl-jaden-bayonne-away-from-mississippi-state-why-not-bbn/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-01T22:58:22Z",
+   "summary": "Inside the Wildcats' flip of one of the best DL before Signing Day",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/assets/421/618/618421.jpg",
+   "teams": [
+    "cfb:344",
+    "cfb:96"
+   ]
+  },
+  {
+   "title": "College Football Playoff odds: Here's what prediction markets say about Alabama, Iowa, USC making it",
+   "url": "https://www.cbssports.com/prediction/news/college-football-playoff-odds-heres-what-prediction-markets-say-about-alabama-iowa-usc-making-it/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T22:43:28Z",
+   "summary": "With the College Football Playoff field almost set, Kalshi's CFP make/miss prices reveal Iowa as the bubble team to beat over Alabama and USC.",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/5ab0e698-6734-4382-8c52-aaacb6f05650/bama.jpg",
+   "teams": [
+    "cfb:333",
+    "cfb:2294",
+    "cfb:30"
+   ]
+  },
+  {
+   "title": "Florida dismisses Kiyomi McMiller, Jade Weathersby, Jordan Jones from team",
+   "url": "https://on3.com/news/florida-dismisses-kiyomi-mcmiller-jade-weathersby-jordan-jones-womens-basketball/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-01T22:38:54Z",
+   "summary": "Florida women’s basketball has dismissed three players from the team, head coach Tammi Reiss announced. Guard Kiyomi McMiller, forward Jade Weathersby and guard Jordan Jones are no longer on the…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01164703/On3-kiyomi-mcmiller-hookly.png",
+   "teams": [
+    "cfb:57"
+   ]
+  },
+  {
+   "title": "Kiyomi McMiller, two other players dismissed from Florida women's basketball",
+   "url": "https://on3.com/her/news/kiyomi-mcmiller-two-other-players-dismissed-from-florida-womens-basketball/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-01T22:37:50Z",
+   "summary": "Florida women’s basketball coach Tammi Reiss announced Tuesday that Kiyomi McMiller, Jade Weathersby and Jordan Jones have been dismissed from the team, effective immediately. The announcement came…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/03101728/baa10afb-25c4-454b-b66e-2f7ed4b93c4e-1.jpg",
+   "teams": [
+    "cfb:57"
+   ]
+  },
+  {
+   "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+   "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-13-2026/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T22:37:13Z",
+   "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/30/2983e74e-8b42-4e87-a595-888fe2a6a16c/jahmyr-gibbs-detroit-lions.jpg",
+   "teams": [
+    "nfl:28",
+    "nfl:8"
+   ]
+  },
+  {
+   "title": "Falcons officially sign Daniel Jones to the practice squad",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-officially-sign-daniel-jones-to-the-practice-squad",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T22:34:03Z",
+   "summary": "The Falcons announced the signing of quarterback Daniel Jones, making the move official Tuesday.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/2afa5f1/2147483647/strip/false/crop/5488x3087+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F5b%2F26470e6c4f19a0757b3c9bbe26bd%2F2306254419.jpg",
+   "teams": [
+    "nfl:1"
+   ]
+  },
+  {
+   "title": "Drew Lock placed on IR with elbow injury after pushing Sam Darnold for Seahawks QB1 job",
+   "url": "https://www.cbssports.com/nfl/news/drew-lock-injury-sam-darnold-seahawks-starting-qb/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T22:31:11Z",
+   "summary": "Lock must miss at least four games after landing on injured reserve with an elbow issue, temporarily ending any push to replace Darnold as Seattle's starter",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/09/d00d2423-86c6-4bc4-be21-ae37802de949/drew-lock.jpg",
+   "teams": [
+    "nfl:26"
+   ]
+  },
+  {
+   "title": "Kelvin Beachum, George Fant among veteran offensive tackles to try out for 49ers",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kelvin-beachum-george-fant-among-veteran-offensive-tackles-to-try-out-for-49ers",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T22:26:52Z",
+   "summary": "The 49ers have lost a couple of offensive linemen to injuries in the last couple of weeks, so they looked at some possible veteran reinforcements on Tuesday.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/81a14f0/2147483647/strip/false/crop/2706x1522+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2Fc5%2F4fb749af4fd087b0380efa686517%2F2253245976.jpg",
+   "teams": [
+    "nfl:25"
+   ]
+  },
+  {
+   "title": "TCU set to hire Jason Eck as next coach: New Mexico boss in line to replace Sonny Dykes",
+   "url": "https://www.cbssports.com/college-football/news/tcu-hires-jason-eck-horned-frogs-coach/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T22:23:36Z",
+   "summary": "The hottest candidate on the coaching market led the Lobos to a 10-2 mark and a Mountain West title game appearance after turning around a dormant program in just two seasons",
+   "image": "https://sportshub.cbsistatic.com/i/2025/09/24/c2147e5d-9222-477c-b288-0799285640e7/jason-eck.jpg",
+   "teams": [
+    "cfb:167",
+    "cfb:2628"
+   ]
+  },
+  {
+   "title": "Texans waive CB Ja’Marcus Ingram",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-waive-cb-jamarcus-ingram",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T22:15:07Z",
+   "summary": "The Texans waived cornerback Ja’Marcus Ingram on Tuesday, the team announced.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/bf6ea43/2147483647/strip/false/crop/4758x2676+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcd%2Faf%2F0f3e34474d7d87c0e99da7bfbeb3%2F2306109019.jpg",
+   "teams": [
+    "nfl:34"
+   ]
+  },
+  {
+   "title": "Memphis QB Marcus Stokes plans to enter NCAA transfer portal",
+   "url": "https://on3.com/news/memphis-qb-marcus-stokes-plans-enter-ncaa-transfer-portal/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-01T22:11:45Z",
+   "summary": "Memphis quarterback Marcus Stokes plans to enter the NCAA transfer portal, On3’s Pete Nakos reported. He spent three years at Division II West Florida before spending this past season with the…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01154200/On3-marcus-stokes-hookly.png",
+   "teams": [
+    "cfb:57",
+    "cfb:235"
+   ]
+  },
+  {
+   "title": "Seahawks place QB Drew Lock on injured reserve",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-place-qb-drew-lock-on-injured-reserve",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T22:10:12Z",
+   "summary": "If the Seahawks are going to bench Sam Darnold, Drew Lock won't be able to take over — at least for the next four weeks.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/843f0e3/2147483647/strip/false/crop/6454x3630+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Ffe%2Fd847ee4c4fde87efa0a6972bb486%2F2305841404.jpg",
+   "teams": [
+    "nfl:26"
+   ]
+  },
+  {
+   "title": "Warren Sapp arrested, accused of battery on law enforcement officer",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/warren-sapp-arrested-accused-of-battery-on-law-enforcement-officer",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T22:08:35Z",
+   "summary": "Pro Football Hall of Famer Warren Sapp was arrested today and accused of trespassing, resisting arrest and battery on a law enforcement officer.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/70d0702/2147483647/strip/false/crop/8192x4608+0+427/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2Ff0%2F58091cd74b9cbcb2cdc02055a7d0%2F2294265142.jpg",
+   "teams": []
+  },
+  {
+   "title": "Free agent LB Bobby Wagner visiting Lions",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-agent-lb-bobby-wagner-visiting-lions",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T22:03:42Z",
+   "summary": "Free agent linebacker Bobby Wagner is visiting the Lions today, according to multiple reports.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/1b0c7e5/2147483647/strip/false/crop/4843x2724+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa1%2F8c%2F74c2c6cb4b9b9618e93e712de82d%2F2255112146.jpg",
+   "teams": [
+    "nfl:8"
+   ]
+  },
+  {
+   "title": "ESPN president Jimmy Pitaro expects Joe Buck and Troy Aikman to \"continue through the Super Bowl\"",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/espn-president-jimmy-pitaro-expects-joe-buck-and-troy-aikman-to-continue-through-the-super-bowl",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T21:56:49Z",
+   "summary": "ESPN held a Super Bowl LXI Media Day on Tuesday.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/145f570/2147483647/strip/false/crop/5052x2842+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F58%2F46%2F4e3bc7ff4684998af3bc53b1ea5a%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F1456918619",
+   "teams": []
+  },
+  {
+   "title": "Giants sign QB Jake Haener to their active roster",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-qb-jake-haener-to-their-active-roster",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T21:56:34Z",
+   "summary": "The Giants are up to three quarterbacks on their 53-man roster.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/5a51acc/2147483647/strip/false/crop/3398x1911+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fa0%2F37428e9f40cdafdfe5d8bb9d3991%2F2026-08-29t030111z-648185433-mt1usatoday29685798-rtrmadp-3-nfl-new-york-giants-at-new-york-jets.jpg",
+   "teams": [
+    "nfl:19"
+   ]
+  },
+  {
+   "title": "Eagles waive RB Jaydon Blue",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-waive-rb-jaydon-blue",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T21:49:01Z",
+   "summary": "The Eagles announced a roster move on Tuesday afternoon.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/5c28a83/2147483647/strip/false/crop/4248x2390+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F96%2Fdc%2F8d46715745988a09d7b655be3634%2F2026-11-02t022948z-753445429-mt1usatoday30268896-rtrmadp-3-nfl-philadelphia-eagles-at-washington-commanders.jpg",
+   "teams": [
+    "nfl:21"
+   ]
+  },
+  {
+   "title": "TCU officially hires New Mexico's Jason Eck as new head coach",
+   "url": "https://on3.com/news/tcu-officially-hires-new-mexicos-jason-eck-as-new-head-coach/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-01T21:46:31Z",
+   "summary": "TCU has officially hired New Mexico‘s Jason Eck as its new head coach, On3’s Pete Nakos confirms. If New Mexico were to win the Mountain West and earn the GO6 bid in the College Football Playoff…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01155534/On3-Jason-Eck-TCU-hookly.png",
+   "teams": [
+    "cfb:167",
+    "cfb:2628"
+   ]
+  },
+  {
+   "title": "Jauan Jennings clears waivers, free to sign with any team",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jauan-jennings-clears-waivers-free-to-sign-with-any-team",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T21:45:55Z",
+   "summary": "There is a new receiver on the free agent market.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/2808a2e/2147483647/strip/false/crop/4805x2703+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F9b%2F4689b599489090b3f5e62e1e9345%2F2307112890.jpg",
+   "teams": []
+  },
+  {
+   "title": "Jets waive DE Nate Lynn",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-waive-de-nate-lynn",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T21:33:46Z",
+   "summary": "The Jets waived edge rusher Nate Lynn, the team announced Tuesday.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/dada819/2147483647/strip/false/crop/3632x2043+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2Fce%2Fa4ecaf494e27bf0dbb69621a7958%2F2303973730.jpg",
+   "teams": [
+    "nfl:20"
+   ]
+  },
+  {
+   "title": "Dolphins put Ronnie Harrison, Malik Washington on injured reserve",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-put-ronnie-harrison-malik-washington-on-injured-reserve",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T21:32:34Z",
+   "summary": "The Dolphins opened up a pair of spots on their 53-man roster on Tuesday.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/96385a5/2147483647/strip/false/crop/4562x2566+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F56%2Ff7%2F77bfe3f843139c7e92d55bb74ab7%2F2306972463.jpg",
+   "teams": [
+    "nfl:15"
+   ]
+  },
+  {
+   "title": "Brian Kelly clarifies comments about LSU's future in SEC, says conferences need 'teeth' to enforce rules",
+   "url": "https://on3.com/news/brian-kelly-clarifies-comments-lsu-future-sec-conferences-need-teeth-enforce-rules/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-01T21:24:46Z",
+   "summary": "Last week, former LSU head coach Brian Kelly said he would be surprised if the SEC did not vote the school out of the conference. The league is due to meet this week to discuss LSU’s membership…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/10/19195615/Untitled-6-1.png",
+   "teams": [
+    "cfb:99"
+   ]
+  },
+  {
+   "title": "Texas A&M hires Mike Norvell as OC: Ex-Florida State coach joins Mike Elko's staff",
+   "url": "https://www.cbssports.com/college-football/news/texas-a-m-hires-mike-norvell-offensive-coordinator/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T21:24:05Z",
+   "summary": "The former Florida State head coach returns to playcalling to revive an Aggies offense that averaged just 12.8 points in SEC play during a miserable 4-8 campaign",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/4fbdf5c1-6750-4b54-b257-31879f662cf5/mike-norvell.jpg",
+   "teams": [
+    "cfb:52",
+    "cfb:245"
+   ]
+  },
+  {
+   "title": "Oklahoma names Jason Witten full-time OC after Sooners' late-season turnaround",
+   "url": "https://www.cbssports.com/college-football/news/oklahoma-jason-witten-offensive-coordinator-full-time/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T21:23:24Z",
+   "summary": "The former Dallas Cowboys star guided the Sooners to a 4-0 record as interim playcaller, boosting the offense to 27 points per game against Power Four competition",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/05f67c20-8c14-4a40-874a-13313e051748/witten.jpg",
+   "teams": [
+    "nfl:6",
+    "cfb:201"
+   ]
+  },
+  {
+   "title": "Dallas defensive woes: Cowboys waives veteran pass rusher Von Miller as struggles continue",
+   "url": "https://www.cbssports.com/nfl/news/dallas-cowboys-waive-veteran-von-miller-as-defensive-struggles-continue/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T21:23:13Z",
+   "summary": "The former Super Bowl MVP played just 12 games in Dallas after signing with the Cowboys this past offseason",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/29ca5c01-80cd-462c-81bc-157da3bdbe8a/template-pic.jpg",
+   "teams": [
+    "nfl:6"
+   ]
+  },
+  {
+   "title": "Maryland targets Lance Taylor as next coach: Terps eyeing Western Michigan boss to replace Mike Locksley",
+   "url": "https://www.cbssports.com/college-football/news/maryland-hires-lance-taylor-terrapins-football-coach/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T21:20:54Z",
+   "summary": "Taylor was the 2025 MAC Coach of the Year and takes over for Locksley, who was fired in October",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/c04a2768-7f86-4728-9acf-05d32fb9e726/taylor.jpg",
+   "teams": [
+    "cfb:2711",
+    "cfb:120"
+   ]
+  },
+  {
+   "title": "UCLA extends Bob Chesney: Bruins coach gets massive raise after first 10-win season since 1998",
+   "url": "https://www.cbssports.com/college-football/news/ucla-extends-bob-chesney-massive-raise/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T21:19:50Z",
+   "summary": "Bob Chesney got a huge contract extension on Tuesday to keep him in L.A. long-term",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/3909e2f4-bcd6-4d0d-8d0f-8e18702a6492/chesney.jpg",
+   "teams": [
+    "cfb:26"
+   ]
+  },
+  {
+   "title": "Cardinals waive DL Andrew Billings, WR Devin Duvernay",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-waive-dl-andrew-billings-wr-devin-duvernay",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T21:16:47Z",
+   "summary": "The Cardinals waived defensive lineman Andrew Billings and return man Devin Duvernay on Tuesday, the team announced.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/6930f6c/2147483647/strip/false/crop/5590x3144+0+291/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F72%2Fc4%2Fdaf571634303910f465b9cf79357%2F2289908725.jpg",
+   "teams": [
+    "nfl:22"
+   ]
+  },
+  {
+   "title": "Bears stadium bill moves closer to passage in Illinois",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-stadium-bill-moves-closer-to-passage-in-illinois",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T21:06:10Z",
+   "summary": "The next question would be Arlington Heights or Chicago.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/53c159a/2147483647/strip/false/crop/5400x3038+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F04%2F99%2F3c68712b48dbaaef3fa28cf9f50d%2F2306247508.jpg",
+   "teams": [
+    "nfl:3"
+   ]
+  },
+  {
+   "title": "Cowboys release Von Miller, who is subject to waivers",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-release-von-miller-who-is-subject-to-waivers",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T20:58:38Z",
+   "summary": "The Cowboys are moving on from one of their big-name defensive players.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/03904f8/2147483647/strip/false/crop/5456x3069+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd0%2F4c%2F8c4342e4435cb88c270f6e887acf%2F2306841664.jpg",
+   "teams": [
+    "nfl:6"
+   ]
+  },
+  {
+   "title": "Baylor flips quarterback Brice McCurdy away from TCU ahead of Signing Day",
+   "url": "https://on3.com/rivals/news/baylor-flips-quarterback-brice-mccurdy-away-from-tcu-ahead-of-signing-day/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-01T20:58:17Z",
+   "summary": "Behind the scenes as the Bears flip another Big 12 commit",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/assets/213/620/620213.jpeg",
+   "teams": [
+    "cfb:239",
+    "cfb:2628"
+   ]
+  },
+  {
+   "title": "Browns put Deshaun Watson on injured reserve",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-put-deshaun-watson-on-injured-reserve",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T20:45:35Z",
+   "summary": "Browns quarterback Deshaun Watson will miss the rest of the season and the team replaced him on their active roster on Tuesday.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/a4903cd/2147483647/strip/false/crop/7363x4142+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd7%2F06%2Feabcdfeb4a5f8ab1c8f3ce1de58d%2F2307239750.jpg",
+   "teams": [
+    "nfl:5"
+   ]
+  },
+  {
+   "title": "Bears optimistic that Coby Bryant will play this season",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-optimistic-that-coby-bryant-will-play-this-season",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T20:45:31Z",
+   "summary": "The Bears thought they were getting an impact player on their defense when they signed safety Coby Bryant to a three-year, $40 million contract in March.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/fd0cfbb/2147483647/strip/false/crop/6000x3375+0+313/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2Fd2%2F89455f4346a5a6629bde627ed91e%2F2280285142.jpg",
+   "teams": [
+    "nfl:3"
+   ]
+  },
+  {
+   "title": "Rams expect Steve Avila, Tyler Higbee to play Thursday",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-expect-steve-avila-tyler-higbee-to-play-thursday",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-01T20:35:44Z",
+   "summary": "Rams left guard Steve Avila is on the right track to return to the lineup for Thursday's game against the Chiefs.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/0a05653/2147483647/strip/false/crop/4499x2531+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F16%2F2b%2Ff225bc944b558c153e7ab3116550%2F2303600900.jpg",
+   "teams": [
+    "nfl:12",
+    "nfl:14"
+   ]
+  },
+  {
+   "title": "SEC battle for No. 1 JUCO edge Hayden Lowe, decision expected later today",
+   "url": "https://on3.com/rivals/news/sec-battle-for-no-1-juco-edge-hayden-lowe-decision-expected-later-today/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-01T20:20:52Z",
+   "summary": "Long Beach City College (Calif.) edge Hayden Lowe is done with official trips and a decision is expected later today.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/05113002/Untitled-design-58.png",
+   "teams": []
+  },
+  {
+   "title": "Report: Colorado QB Isaac Wilson plans to enter NCAA Transfer Portal",
+   "url": "https://on3.com/news/colorado-qb-isaac-wilson-plans-to-enter-ncaa-transfer-portal/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-01T19:51:08Z",
+   "summary": "Colorado quarterback Isaac Wilson plans to enter the NCAA Transfer Portal, 247Sports Blair Angulo‘s first reported. Wilson is the brother of NFL quarterback and former BYU star Zach Wilson. In 10…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01135207/On3-Isaac-Wilson-hookly.png",
+   "teams": [
+    "cfb:38",
+    "cfb:252"
+   ]
+  },
+  {
+   "title": "Lincoln Riley makes argument for USC to make College Football Playoff: 'We're a dangerous group'",
+   "url": "https://on3.com/news/lincoln-riley-makes-argument-for-usc-to-make-college-football-playoff-were-a-dangerous-group/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-01T19:28:19Z",
+   "summary": "Lincoln Riley knows his USC team deserves a College Football Playoff bid. It’s just a matter of if the CFP committee agrees and the Trojans can get some help to move up the rankings without playing…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/01132724/2026-11-28T210005Z_1211343385_MT1USATODAY30467107_RTRMADP_3_NCAA-FOOTBALL-SOUTHERN-CALIFORNIA-AT-UCLA-1.jpg",
+   "teams": [
+    "cfb:26",
+    "cfb:30"
+   ]
+  },
+  {
+   "title": "NFL coaches hot seat rankings: Is Mike McCarthy's job really safe? Are Cowboys looking for new HC?",
+   "url": "https://www.cbssports.com/nfl/news/nfl-coaches-hot-seat-rankings-mike-mccarthys-steelers-cowboys/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T19:26:59Z",
+   "summary": "McCarthy is one of several coaches who are under the microscope",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/a0f78159-11dc-4328-8a5e-35b7f001b018/mccarthyblackfriday.jpg",
+   "teams": [
+    "nfl:6"
+   ]
+  },
+  {
+   "title": "Tyler Shough injury update: Saints QB reportedly out indefinitely, Spencer Rattler to start",
+   "url": "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T19:21:43Z",
+   "summary": "Shough sustained a significant AC joint injury in his throwing shoulder, leaving Rattler to take over for the 3-8 Saints",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/90d08d77-8a81-4eba-8616-9485a8719477/shough.jpg",
+   "teams": [
+    "nfl:18"
+   ]
+  },
+  {
+   "title": "Bowl projection intel: Behind the curtain on the CFP domino effect and the scramble to fill all 47 games",
+   "url": "https://www.cbssports.com/college-football/news/bowl-projection-intel-cfp-47-games/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T19:21:09Z",
+   "summary": "As CFP bubble teams like Alabama, Iowa and Indiana await their fate, bowl games are making a ton of moves behind the scenes ahead of the last college football postseason as we know it",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/91b942ae-9ef7-48d1-a031-9bfc57221546/mayo-bowl-1.jpg",
+   "teams": [
+    "cfb:333",
+    "cfb:84",
+    "cfb:2294"
+   ]
+  },
+  {
+   "title": "The Rams traded glamour for grit to save their season",
+   "url": "https://www.sbnation.com/nfl/1138007/los-angeles-rams-running-game-saved-season-the-hot-read",
+   "source": "SB Nation",
+   "league": "nfl",
+   "published": "2026-12-01T19:09:00Z",
+   "summary": "This wasn’t a question any of us expected to ask heading into the 2026 season. The Rams were the overwhelming favorites to win the Super Bowl entering the year, and with good reason. Their offense…",
+   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/12/Copy-of-Untitled-Design-9.png?quality=90&strip=all&crop=0,0,100,100",
+   "teams": [
+    "nfl:14"
+   ]
+  },
+  {
+   "title": "Underwhelming and overpaid: Texas A&M, Michigan among biggest disappointments of 2026 college football season",
+   "url": "https://www.cbssports.com/college-football/news/college-football-most-disappointing-teams-2026-season/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T19:08:21Z",
+   "summary": "These 10 teams would rather forget the 2026 season ever happened",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/f5c1a429-9e76-49df-9d80-0b0928340566/gettyimages-2307045007-2.jpg",
+   "teams": [
+    "cfb:245",
+    "cfb:130"
+   ]
+  },
+  {
+   "title": "New Michigan president evaluating Kyle Whittingham, football program after it 'fell short of expectations'",
+   "url": "https://www.cbssports.com/college-football/news/michigan-president-evaluating-kyle-whittingham-football-program-expectations/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T18:35:14Z",
+   "summary": "New president C. Cybele Raver will 'move swiftly and deliberately' to determine the best path forward for the program, according to a statement from the university",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/0797f8d1-d2c9-44d8-95e6-407fced96bd5/kyle-whittingham.jpg",
+   "teams": [
+    "cfb:130"
+   ]
+  },
+  {
+   "title": "NFL Week 14 schedule change: Chiefs-Bengals surprisingly flexed out of prime afternoon slot",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-14-schedule-change-chiefs-bengals-flex/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T18:26:27Z",
+   "summary": "Patrick Mahomes and Joe Burrow will now face off at 1 p.m. ET as the NFL reshuffles a crowded Fox late-afternoon schedule in Week 14",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/b032f58e-64b0-46dc-8e15-f7131af3a537/mahomes.jpg",
+   "teams": [
+    "nfl:4",
+    "nfl:12"
+   ]
+  },
+  {
+   "title": "Ron Rivera hired as next Cal coach: Bears GM, ex-NFL coach will fill role vacated by Tosh Lupoi firing",
+   "url": "https://www.cbssports.com/college-football/news/ron-rivera-cal-coach-gm-tosh-lupoi-firing/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T17:43:18Z",
+   "summary": "After the firing of Lupoi following just one season, the veteran coach will take on a new role with the Bears program",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/89bffc7c-ee34-4d6e-a7dd-e81a6edb28e4/rivera-cal-1.jpg",
+   "teams": []
+  },
+  {
+   "title": "Brendan Sorsby can answer major questions at the Senior Bowl",
+   "url": "https://www.sbnation.com/nfl/1138024/brendan-sorsby-draft-senior-bowl-invitation",
+   "source": "SB Nation",
+   "league": "nfl",
+   "published": "2026-12-01T17:14:00Z",
+   "summary": "With the final round of college football championship games coming up, and the push to the NFL playoffs heating up, many fans are turning their eyes to the 2027 NFL Draft. That season begins in…",
+   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257992870.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "teams": []
+  },
+  {
+   "title": "NFL makes three massive changes to 'NFL Honors' awards show, tabs Academy Award winner to host",
+   "url": "https://www.cbssports.com/nfl/news/nfl-2026-award-show-changes/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T17:01:36Z",
+   "summary": "The NFL's annual awards show will move to Saturday, stream exclusively on Netflix and welcome ticketed fans for the first time, with Jamie Foxx serving as host",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/6bde1468-c856-46bf-88f7-3a9b9d6ea04d/goodell.jpg",
+   "teams": []
+  },
+  {
+   "title": "Premature, tiered look at possible Michigan candidates: Big names in focus if Kyle Whittingham is fired",
+   "url": "https://www.cbssports.com/college-football/news/michigan-coaching-candidates-kyle-whittingham-hot-seat/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T16:55:19Z",
+   "summary": "From ambitious targets in the SEC and Big Ten to rising stars who sparked turnarounds, breaking down who could lead the Wolverines -- if Kyle Whittingham is fired",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/7dfda6cf-a113-4f0c-8461-07158cd02564/deboer.jpg",
+   "teams": [
+    "cfb:130"
+   ]
+  },
+  {
+   "title": "Best under-the-radar offseason addition for every NFL contender: Deebo Samuel shines in reunion",
+   "url": "https://www.cbssports.com/nfl/news/best-under-the-radar-offseason-addition-nfl-contender-deebo-samuel/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T16:38:15Z",
+   "summary": "Plus, one undrafted rookie makes the list",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/3869d955-d147-4f07-bad1-13ab060bedbe/deebo-samuel-49ers-2.jpg",
+   "teams": []
+  },
+  {
+   "title": "2026 NFL playoff picture: Ranking NFC wild card contenders, from roaring Lions to sliding Seahawks",
+   "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-ranking-nfc-contenders-seahawks-rams-lions/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T16:27:58Z",
+   "summary": "Which teams in the NFC wild card race are on pace to qualify for the postseason through the side door?",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/5b75ddfe-6863-4f19-9a8d-95c709116615/gettyimages-2303033412.jpg",
+   "teams": [
+    "nfl:26",
+    "nfl:8"
+   ]
+  },
+  {
+   "title": "College Football Playoff Rankings prediction: Alabama vs. Iowa debate at forefront of penultimate top 25",
+   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-prediction-top-25-week-14-2026-alabama-iowa/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T16:19:12Z",
+   "summary": "The Crimson Tide are reeling from an Iron Bowl loss, but will the selection committee's love for their schedule keep them ahead of a surging Hawkeyes squad?",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/ee734f5a-72ce-4d5d-908b-efdcf0105a97/alabama-rankings.png",
+   "teams": [
+    "cfb:333",
+    "cfb:2294"
+   ]
+  },
+  {
+   "title": "NFL Week 13 picks, score predictions: Rams shock Chiefs on 'TNF,' Steelers finally lose at home",
+   "url": "https://www.cbssports.com/nfl/news/breech-nfl-week-13-picks-score-predictions-rams-chiefs-steelers/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T16:05:25Z",
+   "summary": "Here's your weekly dose of John Breech's NFL picks",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/89ae0b75-d5ff-44ff-a1d2-a67b805e50d0/mahomes-donald-rams-chiefs.jpg",
+   "teams": [
+    "nfl:23",
+    "nfl:12",
+    "nfl:14"
+   ]
+  },
+  {
+   "title": "Bryce Young stopped to tie his teammates’ shoes in Panthers-Buccaneers",
+   "url": "https://www.sbnation.com/nfl/1138002/bryce-young-shoelaces-panthers-bucs-mnf",
+   "source": "SB Nation",
+   "league": "nfl",
+   "published": "2026-12-01T16:04:20Z",
+   "summary": "Bryce Young’s reputation precedes him as one of the NFL’s nicest guys. He’s known for asking local media about their families, being active on the sideline during all three phases of the game…",
+   "image": "",
+   "teams": [
+    "nfl:27",
     "nfl:29"
    ]
+  },
+  {
+   "title": "6 lessons learned in NFL Week 12: Underrated rookie to keep eye on, plus messy AFC playoff hunt",
+   "url": "https://www.cbssports.com/nfl/news/6-lessons-learned-nfl-week-12-malachi-fields-giants-afc-playoff-hunt/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T15:44:38Z",
+   "summary": "The Giants finding a mid-round gem who looks like a big-time contributor for their offense is among the many things we learned in Week 12",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/4e037384-b1e4-48f9-8c4b-320df18d17b5/malachi-fields-giants.jpg",
+   "teams": [
+    "nfl:19"
+   ]
+  },
+  {
+   "title": "Prisco's NFL Week 13 Power Rankings: Bills retain top spot, but 49ers a very close second",
+   "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-13-power-rankings-bills-retain-top-spot-49ers-second/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T15:34:38Z",
+   "summary": "Pete Prisco shares his Week 13 Power Rankings for the 2026 NFL season, including the Packers falling three spots",
+   "image": "https://sportshub.cbsistatic.com/i/2024/11/19/ddd94111-891a-4fca-a27b-8f5230c2ba85/power-rankings-bills-week-12.jpg",
+   "teams": [
+    "nfl:9",
+    "nfl:2",
+    "nfl:25"
+   ]
+  },
+  {
+   "title": "SEC Power Rankings: Alabama stumbles at the finish line, puts CFP hopes in jeopardy",
+   "url": "https://www.cbssports.com/college-football/news/sec-power-rankings-alabama-stumbles-cfp-jeopardy/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T15:32:08Z",
+   "summary": "The Crimson Tide stubbed their toe at the worst possible moment",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/a39229c2-c6bf-44be-977c-32dbec3262d6/gettyimages-2306931032-2.jpg",
+   "teams": [
+    "cfb:333"
+   ]
+  },
+  {
+   "title": "Will Stein gets extension, raise at Kentucky: Wildcats reward coach for 8-4 record in first season",
+   "url": "https://www.cbssports.com/college-football/news/will-stein-contract-extension-raise-kentucky-coach/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-01T15:24:36Z",
+   "summary": "Stein gets a big pay bump and an additional year on his deal for a strong first season in Lexington",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/920f2e76-aa37-45e9-bdf9-c672052f9a54/stein.jpg",
+   "teams": [
+    "cfb:96"
+   ]
+  },
+  {
+   "title": "Worry meter for AFC contenders hitting midseason slumps: Broncos, Jaguars have big concerns",
+   "url": "https://www.cbssports.com/nfl/news/worry-meter-for-afc-contenders-hitting-midseason-slumps-broncos-jaguars/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T14:56:47Z",
+   "summary": "The Bills have put some distance between themselves and the rest of the pack",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/2f732254-138e-4c15-a7dd-03170f686d2c/bo-nix-broncos.jpg",
+   "teams": [
+    "nfl:7",
+    "nfl:30",
+    "nfl:2"
+   ]
+  },
+  {
+   "title": "Will Bucs stick with Baker Mayfield as starter? QB cites field conditions for 'MNF' struggles",
+   "url": "https://www.cbssports.com/nfl/news/bucs-todd-bowles-to-keep-baker-mayfield-as-star-jalon-daniels/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T14:56:36Z",
+   "summary": "Mayfield has been one of the NFL's worst starters this season but will remain in the role",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/bd07defe-7c83-4e34-86da-c6575392faf2/baker-mayfield-bucs.jpg",
+   "teams": []
+  },
+  {
+   "title": "College Football’s seven biggest messes of 2026",
+   "url": "https://www.sbnation.com/college-football/1137915/college-footballs-seven-biggest-messes-of-2026",
+   "source": "SB Nation",
+   "league": "cfb",
+   "published": "2026-12-01T14:30:00Z",
+   "summary": "Some teams want to win national championships. Some teams want to make bowl games. Some teams want to beat their rivals, and some just want to be good enough to not have to pay millions of dollars…",
+   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/11/gettyimages-2307284518.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "teams": []
+  },
+  {
+   "title": "Panthers deliver knockout blow to NFC South rival Buccaneers; grading first-year college football coaches",
+   "url": "https://www.cbssports.com/nfl/news/panthers-deliver-knockout-blow-to-nfc-south-rival-buccaneers-grading-first-year-college-football-coaches/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T13:56:19Z",
+   "summary": "Plus, the Falcons signed Daniel Jones as their QB conundrum intensifies",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/f780922c-f271-435e-808e-d841e0e30154/gettyimages-2307623417-2.jpg",
+   "teams": [
+    "nfl:27",
+    "nfl:29",
+    "nfl:1"
+   ]
+  },
+  {
+   "title": "Broncos players, coaches mourn the loss of DL coach Jamar Cain",
+   "url": "https://www.cbssports.com/nfl/news/broncos-players-coaches-mourn-loss-dl-coach-jamar-cain/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T13:35:12Z",
+   "summary": "Denver announced the death of Cain on Monday, saying he died unexpectedly at 46-years-old",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/6355ea0b-4d0b-4bc3-b6e8-9124a92c9c55/jamar-cain-zach-allen.jpg",
+   "teams": [
+    "nfl:7"
+   ]
+  },
+  {
+   "title": "NFL Power Rankings: Bengals and Giants surge post-Thanksgiving",
+   "url": "https://www.sbnation.com/nfl/1137877/nfl-power-rankings-bengals-giants",
+   "source": "SB Nation",
+   "league": "nfl",
+   "published": "2026-12-01T13:00:00Z",
+   "summary": "Thanksgiving is in the books, it’s December, and there are stunningly only 75 days until the Super Bowl in Los Angeles. The race to the playoffs is on, with eight teams currently having a 90%+…",
+   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/11/gettyimages-2307410527.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "teams": [
+    "nfl:4",
+    "nfl:19"
+   ]
+  },
+  {
+   "title": "Early predictions for top 2027 NFL free agents: Potential landing spots for Puka Nacua, George Pickens, more",
+   "url": "https://www.cbssports.com/nfl/news/early-predictions-top-2027-nfl-free-agents-landing-spots-puka-nacua-george-pickens/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-01T12:48:25Z",
+   "summary": "Where these standouts land will define the free agency cycle",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/93b65212-b28d-49c6-a824-c826aabd555d/gettyimages-2302002169-1.jpg",
+   "teams": []
   },
   {
    "title": "Troy Aikman claims he’ll call the Super Bowl, unless Joe Buck says no",
@@ -577,110 +2079,6 @@
    "teams": []
   },
   {
-   "title": "Tiger Tails: LSU’s run game finishes the season strong",
-   "url": "https://sports.yahoo.com/college-football/articles/tiger-tails-lsu-run-game-120000353.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T12:00:00Z",
-   "summary": "Here are today’s LSU news links",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/ac70738cabc5b2b8d9b3cc98f56c087b.jpg",
-   "teams": [
-    "cfb:99"
-   ]
-  },
-  {
-   "title": "Michigan State Film Room: Saving the Best for Last Against Rutgers",
-   "url": "https://sports.yahoo.com/college-football/articles/michigan-state-film-room-saving-120000793.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T12:00:00Z",
-   "summary": "A closer look at how Kayd Coffman's pocket awareness, accuracy and confidence helped Michigan State finish the season with a win.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/63bf5714ceba2eb8f2900d6d3e954da1.jpg",
-   "teams": [
-    "cfb:127",
-    "cfb:164"
-   ]
-  },
-  {
-   "title": "Horse Tracks: Players need to own that loss in Pittsburgh",
-   "url": "https://sports.yahoo.com/nfl/articles/horse-tracks-players-own-loss-115352375.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:53:52Z",
-   "summary": "Good morning, Broncos Country! The Broncos have no doubt moved on from film of the Steelers game and turned their focus to the Dolphins – but I hope Sean Payton’s message to the team after watching…",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/3fc7d80edd714609cca0c8deb167f96b.jpg",
-   "teams": [
-    "nfl:15",
-    "nfl:23",
-    "nfl:7"
-   ]
-  },
-  {
-   "title": "Rece Davis notices troubling change in Kalen DeBoer on Alabama’s sideline after Iron Bowl loss",
-   "url": "https://sports.yahoo.com/college-football/articles/rece-davis-notices-troubling-change-115324508.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:53:24Z",
-   "summary": "ESPN’s Rece Davis weighed in on Kalen DeBoer’s future during Monday’s episode of the College GameDay Podcast, following an Iron Bowl loss that left the Alabama Crimson Tide at 9-3 and waiting on the…",
-   "image": "https://media.zenfs.com/en/gridiron_heroics_307/472eee99cdaf9838319e1c892a133810.jpg",
-   "teams": [
-    "cfb:333",
-    "cfb:130"
-   ]
-  },
-  {
-   "title": "Lincoln Riley doesn’t think any team has won ‘playoff-style games’ like USC this season",
-   "url": "https://sports.yahoo.com/general/articles/lincoln-riley-doesn-t-think-115250401.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:52:50Z",
-   "summary": "Lincoln Riley went on The Herd with Colin Cowherd on Monday to argue that the USC Trojans belong in the College Football Playoff, building the case on a 9-3 record that includes wins over two top-10…",
-   "image": "https://media.zenfs.com/en/gridiron_heroics_307/baca5342fb46a8ded6d59992aaf1fe71",
-   "teams": [
-    "cfb:30"
-   ]
-  },
-  {
-   "title": "Texas A&M expected to hire former Florida State HC Mike Norvell as offensive coordinator",
-   "url": "https://sports.yahoo.com/college-football/articles/texas-m-expected-hire-former-115228901.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:52:28Z",
-   "summary": "The Texas A&M Aggies averaged 454.4 yards per game in 2025 on the way to an 11-2 record and the program’s first College Football Playoff appearance. This fall that number fell to 319.3 yards, last…",
-   "image": "https://media.zenfs.com/en/gridiron_heroics_307/1029097afb8c27ccc0abdf5c799001d8",
-   "teams": [
-    "cfb:245",
-    "cfb:52"
-   ]
-  },
-  {
-   "title": "Evan Via points to Michigan game visit after flipping from Stanford to Ohio State",
-   "url": "https://sports.yahoo.com/college-football/articles/evan-via-points-michigan-game-115153613.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:51:53Z",
-   "summary": "Rivals ranked Evan Via No. 167 in the 2027 class when the St. Louis cornerback committed to the Stanford Cardinal in June. On Monday night, he flipped to the Ohio State Buckeyes as the No. 30…",
-   "image": "https://media.zenfs.com/en/gridiron_heroics_307/cda1ddff3358c5769a1d35064bfc1782.jpg",
-   "teams": [
-    "cfb:194",
-    "cfb:24",
-    "cfb:130"
-   ]
-  },
-  {
-   "title": "Texas freshmen tracker: Kohen Brown delivers key special teams effort in Texas A&M win",
-   "url": "https://sports.yahoo.com/college-football/articles/texas-freshmen-tracker-kohen-brown-115150195.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:51:50Z",
-   "summary": "The key special teams contributor came up with a fumble recovery on the punt coverage unit.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/24b2932228ec94bad159d49bfef3f38f.jpg",
-   "teams": [
-    "cfb:245",
-    "cfb:251"
-   ]
-  },
-  {
    "title": "NFL playoff picture: What does the Panthers’ win over the Buccaneers mean for the NFC South?",
    "url": "https://www.sbnation.com/nfl/1137876/playoff-picture-buccaneers-panthers-tiebreakers-scenarios",
    "source": "SB Nation",
@@ -690,457 +2088,6 @@
    "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/11/gettyimages-1829356719.jpg?quality=90&strip=all&crop=0,0,100,100",
    "teams": [
     "nfl:27",
-    "nfl:29"
-   ]
-  },
-  {
-   "title": "Kentucky Wildcats News: Who plays in the bowl game, and who will opt out?",
-   "url": "https://sports.yahoo.com/college-football/articles/kentucky-wildcats-news-plays-bowl-114500282.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:45:00Z",
-   "summary": "Decision time is upon us.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/fe619ec41db6874a6991680d2a0ad7c7.jpg",
-   "teams": [
-    "cfb:96"
-   ]
-  },
-  {
-   "title": "CSU’s Jim Mora Threatens Legal Action After Being Placed on Administrative Leave Amid Ongoing Investigation",
-   "url": "https://sports.yahoo.com/college-football/articles/csu-jim-mora-threatens-legal-113500236.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:35:00Z",
-   "summary": "Jim Mora’s first season at Colorado State ended with a 3-9 record, but the fallout has continued well beyond the final game. By Monday night, CSU had placed the head coach on administrative leave as…",
-   "image": "https://media.zenfs.com/en/essentiallysports_articles_591/04b61135799f7a799a0561a6caf35722.jpg",
-   "teams": [
-    "cfb:36"
-   ]
-  },
-  {
-   "title": "NATIONAL SIGNING DAY: Notre Dame pushes to flip two 5-Star defensive players",
-   "url": "https://sports.yahoo.com/college-football/articles/national-signing-day-notre-dame-113336549.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:33:36Z",
-   "summary": "Marcus Freeman and Notre Dame are working hard to flip the commitments of Kaden Henderson and Marcus Fakatou on NSD.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/6a96431263a7873ad506736f0449dbbf.jpg",
-   "teams": [
-    "cfb:87"
-   ]
-  },
-  {
-   "title": "Fantasy football Start ‘Em, Sit ‘Em: 16 players to start or sit in Week 13",
-   "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-start-em-sit-113053139.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:30:53Z",
-   "summary": "USA TODAY Sports breaks down eight players to start and eight players to sit ahead of Week 13 of the 2026 NFL season.",
-   "image": "",
-   "teams": []
-  },
-  {
-   "title": "James Cook trending towards huge final workload in 2026",
-   "url": "https://sports.yahoo.com/nfl/articles/james-cook-trending-towards-huge-113000245.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:30:00Z",
-   "summary": "Examining Cook’s large workload and what’s ahead for the Bills star RB",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/99ceffab61ed21d446119ee55288bb45.jpg",
-   "teams": [
-    "nfl:2"
-   ]
-  },
-  {
-   "title": "3 takeaways from Curt Cignetti’s press conference ahead of the Big Ten Championship",
-   "url": "https://sports.yahoo.com/college-football/articles/3-takeaways-curt-cignetti-press-113000036.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:30:00Z",
-   "summary": "Indiana’s head coach covered several topics from UCLA’s defense to the offensive line. Here’s some key points.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/f01facc57add3e0ea9491d5fc9208398.jpg",
-   "teams": [
-    "cfb:84",
-    "cfb:26"
-   ]
-  },
-  {
-   "title": "Lincoln Riley Makes Strong Playoff Argument for USC After Paul Finebaum Writes Off Trojans’ CFP Hopes",
-   "url": "https://sports.yahoo.com/college-football/articles/lincoln-riley-makes-strong-playoff-113000901.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:30:00Z",
-   "summary": "After demolishing No. 9 UCLA 45-10 at the Rose Bowl, Lincoln Riley is making a forceful playoff case for USC, just hours after ESPN analyst Paul Finebaum flatly wrote off the Trojans’ postseason…",
-   "image": "https://media.zenfs.com/en/essentiallysports_articles_591/6d9411eb829bce4ae15943f84611f533.jpg",
-   "teams": [
-    "cfb:26",
-    "cfb:30"
-   ]
-  },
-  {
-   "title": "Aaron Rodgers' former teammates weigh in on QB's Mike McCarthy comments",
-   "url": "https://sports.yahoo.com/nfl/articles/aaron-rodgers-former-teammates-weigh-110712503.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:07:12Z",
-   "summary": "Aaron Rodgers' comments about Mike McCarthy rocked the NFL world before Thanksgiving. Here's how the QB's former teammates have reacted.",
-   "image": "",
-   "teams": []
-  },
-  {
-   "title": "Georgia transfer has nation's third-most sacks",
-   "url": "https://sports.yahoo.com/college-football/articles/georgia-transfer-nations-third-most-110704496.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:07:04Z",
-   "summary": "After an odyssey of a career, former Georgia Bulldogs linebacker Marlin Dean emerged in a big way in 2026",
-   "image": "",
-   "teams": [
-    "cfb:61"
-   ]
-  },
-  {
-   "title": "How will Tim Tyrrell do as Akron football coach? Former Hoban players answer",
-   "url": "https://sports.yahoo.com/college-football/articles/tim-tyrrell-akron-football-coach-110550564.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:05:50Z",
-   "summary": "Former Archbishop Hoban High School football players who were guided by Tim Tyrrell shared insight on his transition to a new job, Akron Zips coach.",
-   "image": "https://media.zenfs.com/en/akron-beacon-journal/bb4c13e778a129d5f6c84360f0aea9f4.jpg",
-   "teams": [
-    "cfb:2006"
-   ]
-  },
-  {
-   "title": "Watch these elite Florida high school football recruits at signing day",
-   "url": "https://sports.yahoo.com/high-school-sports/articles/watch-elite-florida-high-school-110528032.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-01T11:05:28Z",
-   "summary": "With the early signing period approaching, here are five Florida high school football players to keep an eye on before commits put pen to paper.",
-   "image": "https://media.zenfs.com/en/palm_beach_post_natl_articles_437/2bf72e5ced432dce4e8b5d8aa786473d.jpg",
-   "teams": [
-    "cfb:57"
-   ]
-  },
-  {
-   "title": "Should the Washington Commanders add WR Jauan Jennings from waivers?",
-   "url": "https://sports.yahoo.com/nfl/articles/washington-commanders-add-wr-jauan-110000898.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:00:00Z",
-   "summary": "The Minnesota Vikings just waived the veteran wide receiver. Should Adam Peters be interested?",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/0ad1df02da9f4fbb7437adf9e90b1992.jpg",
-   "teams": [
-    "nfl:28",
-    "nfl:16"
-   ]
-  },
-  {
-   "title": "Discussion: remembering Ravens legend Haloti Ngata",
-   "url": "https://sports.yahoo.com/nfl/articles/discussion-remembering-ravens-legend-haloti-110000092.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:00:00Z",
-   "summary": "Join Baltimore Beatdown in sharing your favorite memories of Ravens legend Haloti Ngata.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/482481604321088ab91f9eba191952a2.jpg",
-   "teams": [
-    "nfl:33"
-   ]
-  },
-  {
-   "title": "The Bear’s Den: Bears prepare for Jacksonville Jaguars",
-   "url": "https://sports.yahoo.com/nfl/articles/bear-den-bears-prepare-jacksonville-110000122.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:00:00Z",
-   "summary": "The Chicago Bears have work to do on defensive before this weekend’s game against the Jacksonville Jaguars.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/5b2e69902cd28cbc228b74fc50bdfea4.jpg",
-   "teams": [
-    "nfl:30",
-    "nfl:3"
-   ]
-  },
-  {
-   "title": "Patriots vs. Chargers snap counts: O-line rotation brings desired results",
-   "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-chargers-snap-counts-110000572.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:00:00Z",
-   "summary": "Notes and thoughts on the Patriots’ snap counts from their 35-10 win over the Chargers.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/45a18225ac49509aa679221795090044.jpg",
-   "teams": [
-    "nfl:24",
-    "nfl:17"
-   ]
-  },
-  {
-   "title": "Chiefs News: Sean McVay on Patrick Mahomes, ‘He’s the man’",
-   "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-sean-mcvay-patrick-110000671.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:00:00Z",
-   "summary": "The latest Chiefs news, brought fresh to you every morning!",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/142ad6a518397a1a3df9586bd4e36f03.jpg",
-   "teams": [
-    "nfl:12"
-   ]
-  },
-  {
-   "title": "Bengals News: Shemar Stewart earning more playing time",
-   "url": "https://sports.yahoo.com/nfl/articles/bengals-news-shemar-stewart-earning-110000527.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:00:00Z",
-   "summary": "The Second-year player has finally found a role.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/da2232c09701fb5a8d5c90445cacec02.jpg",
-   "teams": [
-    "nfl:4"
-   ]
-  },
-  {
-   "title": "Cleveland Browns news: Rolling with the QBs already in the room",
-   "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-rolling-qbs-110000749.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:00:00Z",
-   "summary": "The latest Cleveland Browns news and notes from around the NFL in the December 1 edition of the Daily Dawg Chow.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/b96210fcbe31d0913092708806c66f21.jpg",
-   "teams": [
-    "nfl:5"
-   ]
-  },
-  {
-   "title": "Giants news: John Harbaugh, Joe Schoen, Chris Manhertz, J.J. McCarthy, more",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-news-john-harbaugh-joe-110000211.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:00:00Z",
-   "summary": "New York Giants headlines for Tuesday.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/d44ce3e9417cd952adc0ebc713e5cd34.jpg",
-   "teams": [
-    "nfl:19"
-   ]
-  },
-  {
-   "title": "Houston Texans News: Tuesday December 1, 2026",
-   "url": "https://sports.yahoo.com/nfl/articles/houston-texans-news-tuesday-december-110000675.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:00:00Z",
-   "summary": "Your one-stop shop for Houston Texans, local sports, and news from around the league for Tuesday December 1, 2026.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/7631a3842f4ac9674ee3bd79c3a3841f.jpg",
-   "teams": [
-    "nfl:34"
-   ]
-  },
-  {
-   "title": "Steelers host two athletic DTs for tryouts",
-   "url": "https://sports.yahoo.com/nfl/articles/steelers-host-two-athletic-dts-110000064.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T11:00:00Z",
-   "summary": "Two defensive tackles visited Pittsburgh on Monday.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/a4e28df624d77806b7a458f9d94bbac0.jpg",
-   "teams": [
-    "nfl:23"
-   ]
-  },
-  {
-   "title": "Behind the same offensive line, Fernando Mendoza gets sacked 5x as often as Kirk Cousins",
-   "url": "https://sports.yahoo.com/nfl/articles/behind-same-offensive-line-fernando-105218780.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T10:52:18Z",
-   "summary": "Raiders rookie quarterback Fernando Mendoza is struggling to see the pass rush like no other quarterback in the NFL this season.",
-   "image": "",
-   "teams": [
-    "nfl:13"
-   ]
-  },
-  {
-   "title": "Bills reach double-digit wins for the eighth consecutive season",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-reach-double-digit-wins-for-the-eighth-consecutive-season",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T10:05:26Z",
-   "summary": "The Bills' win over the Chiefs on Thanksgiving improved Buffalo's record to 10-1 and clinched an eighth consecutive season with double-digit wins.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/99cf332/2147483647/strip/false/crop/3000x1688+0+156/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fec%2Fc0%2F597caf454f3889633e7f4f46e4c6%2F2306865212.jpg",
-   "teams": [
-    "nfl:12",
-    "nfl:2"
-   ]
-  },
-  {
-   "title": "Patriots injury analysis: Chargers win comes at a minor cost",
-   "url": "https://sports.yahoo.com/nfl/articles/patriots-injury-analysis-chargers-win-100112308.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T10:01:12Z",
-   "summary": "Analyzing the Patriots’ injury situation before their upcoming game against the Bills.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/b7d07aacc343adcc8e7374ce78e6d1bc.jpg",
-   "teams": [
-    "nfl:24",
-    "nfl:17",
-    "nfl:2"
-   ]
-  },
-  {
-   "title": "Golden Nuggets: Football gets realer in December",
-   "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-football-gets-realer-100000139.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-01T10:00:00Z",
-   "summary": "Your daily San Francisco 49ers news for Tuesday, December 1st, 2026",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/d956ff5c55e06acfcecb3b11a148e528.jpg",
-   "teams": [
-    "nfl:25"
-   ]
-  },
-  {
-   "title": "Prisco's NFL Week 13 Power Rankings: Bills retain top spot, but 49ers a very close second",
-   "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-13-power-rankings-bills-retain-top-spot-49ers-second/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-12-01T09:55:17Z",
-   "summary": "Pete Prisco shares his Week 13 Power Rankings for the 2026 NFL season, including the Packers falling three spots",
-   "image": "https://sportshub.cbsistatic.com/i/2024/11/19/ddd94111-891a-4fca-a27b-8f5230c2ba85/power-rankings-bills-week-12.jpg",
-   "teams": [
-    "nfl:9",
-    "nfl:2",
-    "nfl:25"
-   ]
-  },
-  {
-   "title": "Baker Mayfield: The field was horrible, I wasn't able to get great footing on Monday night",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-the-field-was-horrible-i-wasnt-able-to-get-great-footing-on-monday-night",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T08:37:18Z",
-   "summary": "Mayfield was asked what is going wrong with the Bucs' passing game, and the first thing he mentioned was the Raymond James Stadium playing surface.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/a7b48c0/2147483647/strip/false/crop/5999x3374+0+314/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2F94%2F00762a5445fe94e709fa85d60806%2F2307624058.jpg",
-   "teams": []
-  },
-  {
-   "title": "Former Ravens Pro Bowl DT Ngata dies at 42",
-   "url": "https://www.espn.com/nfl/story/_/id/50649571/former-baltimore-ravens-pro-bowl-haloti-ngata-dies-42",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T07:18:50Z",
-   "summary": "Haloti Ngata, one of the most dominant defensive tackles of his era, has died, according to his agent.",
-   "image": "",
-   "teams": [
-    "nfl:33"
-   ]
-  },
-  {
-   "title": "Hubbard credits Panthers teammates after MNF showcase: 'It wasn't me, it was them'",
-   "url": "https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T07:18:50Z",
-   "summary": "Chuba Hubbard, who has been the face of a midseason turnaround for the Panthers, rushed for a career-high 198 yards and three touchdowns Monday night against the Bucs as Carolina upped its lead in…",
-   "image": "",
-   "teams": [
-    "nfl:29"
-   ]
-  },
-  {
-   "title": "Mayfield's struggles 'not injury-related at all,' as Bucs lose third in row",
-   "url": "https://www.espn.com/nfl/story/_/id/50650999/mayfield-refuses-blame-injuries-buccaneers-loss",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T07:18:50Z",
-   "summary": "Tampa Bay quarterback Baker Mayfield had another uneven performance in the Buccaneers' 38-20 loss to the Carolina Panthers on Monday, but the veteran was adamant that missing throws had nothing to…",
-   "image": "",
-   "teams": [
-    "nfl:29",
-    "nfl:27"
-   ]
-  },
-  {
-   "title": "Vikings waive WR Jennings weeks after trade talks with 49ers",
-   "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T07:18:50Z",
-   "summary": "The Vikings waived Jauan Jennings on Monday, weeks after he expressed his desire remain with Minnesota after the 49ers tried to reacquire him in a trade.",
-   "image": "",
-   "teams": [
-    "nfl:16",
-    "nfl:25"
-   ]
-  },
-  {
-   "title": "Browns say Watson needs multiple surgeries, name Shedeur QB1 amid playoff push",
-   "url": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T07:18:50Z",
-   "summary": "Browns quarterback Deshaun Watson suffered a fractured left tibial plateau and ligament damage to his knee during Sunday night's loss.",
-   "image": "",
-   "teams": [
-    "nfl:5"
-   ]
-  },
-  {
-   "title": "Sources: Jets star rookie pass rusher Bailey gets good news after MRI on knee",
-   "url": "https://www.espn.com/nfl/story/_/id/50648607/mri-jets-olb-david-bailey-knee-comes-back-fine",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T07:18:50Z",
-   "summary": "Jets standout rookie edge rusher David Bailey checked out fine after his MRI on his knee, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
-   "image": "",
-   "teams": [
-    "nfl:20"
-   ]
-  },
-  {
-   "title": "🍰 A sweet reunion: Falcons gift Kirk Cousins his favorite cake",
-   "url": "https://www.espn.com/nfl/story/_/id/50638833/vikings-qb-kirk-cousins-falcons-gift-pound-cake",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T07:18:50Z",
-   "summary": "Cousins' reunion with his former team came with a sweet surprise from the Falcons' equipment staff.",
-   "image": "",
-   "teams": [
-    "nfl:1"
-   ]
-  },
-  {
-   "title": "Seahawks to stick with QB Darnold; 'gives us the best chance to win'",
-   "url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T07:18:49Z",
-   "summary": "The Seattle Seahawks will start quarterback Sam Darnold in next week's \"Monday Night Football\" game against the Dallas Cowboys.",
-   "image": "",
-   "teams": [
-    "nfl:26",
-    "nfl:6"
-   ]
-  },
-  {
-   "title": "McCarthy not worried about losing Steelers' locker room after Rodgers' rant",
-   "url": "https://www.espn.com/nfl/story/_/id/50648472/mike-mccarthy-not-worried-losing-steelers-locker-room",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T07:18:49Z",
-   "summary": "Mike McCarthy said he didn't have any concerns about losing the Steelers' locker room in the wake of Aaron Rodgers' explosive allegations.",
-   "image": "",
-   "teams": [
-    "nfl:23"
-   ]
-  },
-  {
-   "title": "Panthers, Hubbard run over Bucs in NFC South showdown",
-   "url": "https://www.espn.com/nfl/story/_/id/50649382/carolina-panthers-tampa-bay-buccaneers-mnf-week-12",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T04:39:28Z",
-   "summary": "The 27-year-old running back helped guide Carolina's first win in Tampa since Oct. 29, 2017.",
-   "image": "",
-   "teams": [
     "nfl:29"
    ]
   },
@@ -1159,16 +2106,6 @@
    ]
   },
   {
-   "title": "Lawyer says Jim Mora is considering legal action against Colorado State",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lawyer-says-jim-mora-is-considering-legal-action-against-colorado-state",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T04:36:26Z",
-   "summary": "Colorado State coach Jim Mora won't go on leave quietly.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/bcbc122/2147483647/strip/false/crop/7186x4042+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2Ff8%2F470394594ae8a2d568e502202044%2F2297895457.jpg",
-   "teams": []
-  },
-  {
    "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/",
    "source": "CBS Sports",
@@ -1180,18 +2117,6 @@
     "nfl:27",
     "nfl:19",
     "nfl:25"
-   ]
-  },
-  {
-   "title": "Monday Night Football: Panthers crush Bucs 38-20",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-crush-bucs-38-20",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T04:22:08Z",
-   "summary": "Bryce Young, Jalen Coker and Chuba Hubbard had huge nights as the Panthers gained 494 yards.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/4d8da14/2147483647/strip/false/crop/4142x2330+0+217/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5f%2F52%2F4aaf1da64e479672b09ee0ea93e9%2F2307619435.jpg",
-   "teams": [
-    "nfl:29"
    ]
   },
   {
@@ -1209,266 +2134,15 @@
    ]
   },
   {
-   "title": "Jalen Coker has 162 yards, and his TD gives Panthers 31-14 lead",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-coker-has-162-yards-and-his-td-gives-panthers-31-14-lead",
-   "source": "Pro Football Talk",
+   "title": "RIP Haloti Ngata, legendary Ravens DT, dead at 42",
+   "url": "https://www.sbnation.com/nfl/1137956/haloti-ngata-ravens-dead-42",
+   "source": "SB Nation",
    "league": "nfl",
-   "published": "2026-12-01T03:31:40Z",
-   "summary": "Jalen Coker has set a career-high in yards, and it's only the third quarter.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/788abe4/2147483647/strip/false/crop/5652x3179+0+1613/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7b%2Fc5%2F1bf6196c417bb935fceb241a0c0a%2F2306992958.jpg",
-   "teams": [
-    "nfl:29"
-   ]
-  },
-  {
-   "title": "College coaching carousel: New name emerges at Cincinnati, Oregon OC search & more",
-   "url": "https://on3.com/news/college-coaching-carousel-new-name-emerges-at-cincinnati-oregon-oc-search-more/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-12-01T03:26:30Z",
-   "summary": "This is premium content.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/30211607/Mascots.png",
-   "teams": [
-    "cfb:2132",
-    "cfb:2483"
-   ]
-  },
-  {
-   "title": "Jalen Coker, Chuba Hubbard answer for Panthers, who now lead 24-14",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-coker-chuba-hubbard-answer-for-panthers-who-now-lead-24-14",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T03:20:38Z",
-   "summary": "The Panthers lost the momentum briefly, allowing touchdowns on back-to-back plays to close the first half and open the second half.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/206b0e1/2147483647/strip/false/crop/3180x1789+0+68/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F56%2F89a4b81c4cca813ef3ec06e4f372%2F2307612971.jpg",
-   "teams": [
-    "nfl:29"
-   ]
-  },
-  {
-   "title": "Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
-   "url": "https://www.cbssports.com/nfl/news/haloti-ngata-former-ravens-star-defensive-tackle-super-bowl-champion-dies-at-42/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-12-01T03:14:14Z",
-   "summary": "Ngata entered the NFL in 2006 and helped Baltimore to the Super Bowl XLVII title",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/01/4b484973-357a-44b5-bfbb-b9738d11155e/template-pic.jpg",
+   "published": "2026-12-01T02:06:43Z",
+   "summary": "The Baltimore Sun confirmed social media rumors on Monday evening that legendary Ravens defensive tackle Haloti Ngata has died at the age of 42. A first-round pick in the 2006 NFL Draft, Ngata was…",
+   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/11/gettyimages-130256617.jpg?quality=90&strip=all&crop=0,0,100,100",
    "teams": [
     "nfl:33"
-   ]
-  },
-  {
-   "title": "Bucky Irving opens second half with 69-yard touchdown run",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-opens-second-half-with-69-yard-touchdown-run",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T03:05:50Z",
-   "summary": "The Panthers led the Buccaneers 17-0 with fewer than 30 seconds remaining in the first half.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/94ee712/2147483647/strip/false/crop/5718x3216+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F32%2F25%2Fab8810514586ab617451698b1f79%2F2026-12-01t021845z-321779814-mt1usatoday30482613-rtrmadp-3-nfl-carolina-panthers-at-tampa-bay-buccaneers.jpg",
-   "teams": [
-    "nfl:27",
-    "nfl:29"
-   ]
-  },
-  {
-   "title": "Missing text messages from Troy Vincent, Jonathan Beane becomes an issue in the Brian Flores case",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/missing-text-messages-from-troy-vincent-jonathan-beane-becomes-an-issue-in-the-brian-flores-case",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T02:51:56Z",
-   "summary": "As another hiring cycle approaches, many assume that Vikings defensive coordinator Brian Flores will finally get another head-coaching job.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/48736bd/2147483647/strip/false/crop/2100x1181+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa8%2Fb1%2F763e3aeb4f38852dfe7f2117ac7d%2F2302045218.jpg",
-   "teams": [
-    "nfl:16"
-   ]
-  },
-  {
-   "title": "Chuba Hubbard gives Panthers 10-0 lead",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-gives-panthers-10-0-lead",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T02:05:54Z",
-   "summary": "Chuba Hubbard has the Buccaneers in a hole.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/88573db/2147483647/strip/false/crop/3660x2059+0+192/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F40%2F8dcde50e4ca48dd0791a42bb9d86%2F2026-12-01t014741z-757131624-mt1usatoday30482433-rtrmadp-3-nfl-carolina-panthers-at-tampa-bay-buccaneers.jpg",
-   "teams": [
-    "nfl:27",
-    "nfl:29"
-   ]
-  },
-  {
-   "title": "Ravens great Haloti Ngata dies at 42",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-great-haloti-ngata-dies-at-42",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T01:56:59Z",
-   "summary": "Haloti Ngata, an All-Pro defensive lineman and one of the stalwarts of a Super Bowl-winning Ravens defense, has died at the age of 42.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/32fe262/2147483647/strip/false/crop/5184x2916+0+270/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2Fc1%2Fba0e87b74c3bbecca80b3f77048d%2F2177203235.jpg",
-   "teams": [
-    "nfl:33"
-   ]
-  },
-  {
-   "title": "National Signing Day intel: LSU won't stop calling about 5-star DL Jalen Brewster",
-   "url": "https://on3.com/rivals/news/national-signing-day-intel-lsu-wont-stop-calling-about-5-star-dl-jalen-brewster/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-12-01T01:52:05Z",
-   "summary": "Latest on the Tigers' push for the No. 1 DL in the Rivals300",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/03/01220025/jalen-brewster.jpg",
-   "teams": [
-    "cfb:99"
-   ]
-  },
-  {
-   "title": "Rams TE Tyler Higbee a limited practice participant",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-te-tyler-higbee-a-limited-practice-participant",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T01:50:38Z",
-   "summary": "Rams tight end Tyler Higbee bruised a lung in last Wednesday's win over the Packers.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/ee10ef2/2147483647/strip/false/crop/5709x3211+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff4%2F85%2F484761a3444eba883a9acb097eb6%2F2306927973.jpg",
-   "teams": [
-    "nfl:9",
-    "nfl:14"
-   ]
-  },
-  {
-   "title": "Sources: CSU places coach Mora, AD Weber on administrative leave",
-   "url": "https://www.espn.com/college-football/story/_/id/50649195/sources-csu-places-mora-ad-weber-administrative-leave",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-12-01T01:40:38Z",
-   "summary": "Colorado State has put head football coach Jim Mora, AD John Weber, deputy AD Scott Sidwell and executive senior associate AD Christina Diaz on administrative leave.",
-   "image": "",
-   "teams": [
-    "cfb:36"
-   ]
-  },
-  {
-   "title": "Texas A&M hires ex-Florida State coach Norvell as new OC",
-   "url": "https://www.espn.com/college-football/story/_/id/50648134/sources-texas-targeting-mike-norvell-new-oc",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-12-01T01:40:38Z",
-   "summary": "Texas A&M on Monday hired former Florida State coach Mike Norvell as its new offensive coordinator.",
-   "image": "",
-   "teams": [
-    "cfb:52",
-    "cfb:245"
-   ]
-  },
-  {
-   "title": "TCU targets New Mexico's Eck to be next coach, sources say",
-   "url": "https://www.espn.com/college-football/story/_/id/50646456/tcu-eyes-new-mexico-jason-eck-next-coach-sources-say",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-12-01T01:40:38Z",
-   "summary": "TCU is targeting New Mexico's Jason Eck as the school's next head coach, sources told ESPN's Pete Thamel. The Horned Frogs fired Sonny Dykes after five seasons.",
-   "image": "",
-   "teams": [
-    "cfb:2628",
-    "cfb:167"
-   ]
-  },
-  {
-   "title": "Oklahoma promotes Witten to offensive coordinator; will still coach TEs",
-   "url": "https://www.espn.com/college-football/story/_/id/50648187/oklahoma-sooners-promote-witten-offensive-coordinator",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-12-01T01:40:38Z",
-   "summary": "Oklahoma has promoted former Dallas Cowboys All-Pro Jason Witten to offensive coordinator, the school announced Monday.",
-   "image": "",
-   "teams": [
-    "nfl:6",
-    "cfb:201"
-   ]
-  },
-  {
-   "title": "Prime days continue: Sanders to return as Colorado coach",
-   "url": "https://www.espn.com/college-football/story/_/id/50645521/colorado-announces-deion-sanders-return-coach",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-12-01T01:40:38Z",
-   "summary": "Colorado announced coach Deion Sanders will be back on the Buffs' sideline next season.",
-   "image": "",
-   "teams": [
-    "cfb:38"
-   ]
-  },
-  {
-   "title": "Beamer to remain South Carolina's coach as AD preaches accountability",
-   "url": "https://www.espn.com/college-football/story/_/id/50648253/shane-beamer-return-south-carolina-coach-2027",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-12-01T01:40:38Z",
-   "summary": "South Carolina coach Shane Beamer will return in 2027, the school's athletic director announced in a letter Monday.",
-   "image": "",
-   "teams": [
-    "cfb:2579"
-   ]
-  },
-  {
-   "title": "UGA RB Frazier will try to practice on injured ankle ahead of SEC clash vs. Texas",
-   "url": "https://www.espn.com/college-football/story/_/id/50646053/georgia-rb-nate-frazier-try-practice-injured-ankle",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-12-01T01:40:38Z",
-   "summary": "Georgia starting tailback Nate Frazier will try to practice Monday after injuring his left ankle in last week's 63-0 victory against Georgia Tech.",
-   "image": "",
-   "teams": [
-    "cfb:59",
-    "cfb:61",
-    "cfb:251"
-   ]
-  },
-  {
-   "title": "Sources: Vols lose QB Brandon (knee) ahead of likely CFP berth",
-   "url": "https://www.espn.com/college-football/story/_/id/50645372/sources-vols-qb-brandon-season-ending-knee-surgery",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-12-01T01:40:38Z",
-   "summary": "Tennessee Volunteers quarterback Faizon Brandon will miss the rest of the season following knee surgery, a source confirmed to ESPN on Monday.",
-   "image": "",
-   "teams": [
-    "cfb:2633"
-   ]
-  },
-  {
-   "title": "❄️ UConn superfan endures Wyoming snowstorm in T-shirt",
-   "url": "https://www.espn.com/college-football/story/_/id/50637799/uconn-football-fan-189-consecutive-games",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-12-01T01:40:38Z",
-   "summary": "How Dale Nosel ended up being college football's unlikeliest diehard.",
-   "image": "",
-   "teams": [
-    "cfb:2751",
-    "cfb:41"
-   ]
-  },
-  {
-   "title": "Colorado State puts coach Jim Mora, others on leave",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colorado-state-puts-coach-jim-mora-others-on-leave",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T01:39:12Z",
-   "summary": "Former Seahawks and Falcons coach Jim Mora currently serves as the head coach at Colorado State.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/2e47bd6/2147483647/strip/false/crop/4139x2328+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0a%2F46%2F8c1c280643429f8d545adb5e3e5e%2F2304376232.jpg",
-   "teams": [
-    "nfl:26",
-    "nfl:1"
-   ]
-  },
-  {
-   "title": "Ryan Rakowski was set to sign with Nevada on National Signing Day but a new Power 4 offer could change those plans",
-   "url": "https://on3.com/rivals/news/ryan-rakowski-was-set-to-sign-with-nevada-on-national-signing-day-but-a-new-power-4-offer-could-change-those-plans/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-12-01T01:32:28Z",
-   "summary": "Palos Verdes (Calif.) junior Ryan Rakowski was set to sign with Nevada on Wednesday but a new scholarship offer plus interest from a top-10 heavyweight has somewhat clouded those plans.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/06/22113423/rakowski11.jpeg",
-   "teams": [
-    "cfb:2440"
    ]
   },
   {
@@ -1481,134 +2155,6 @@
    "image": "https://sportshub.cbsistatic.com/i/2026/12/01/6992aea7-557d-49ab-9909-da9a1a6d515e/gettyimages-2303593698-2.jpg",
    "teams": [
     "cfb:36"
-   ]
-  },
-  {
-   "title": "Jets rookie DE David Bailey avoided serious injury to his knee",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-rookie-de-david-bailey-avoided-serious-injury-to-his-knee",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T01:12:12Z",
-   "summary": "Jets defensive end David Bailey received good news Monday, as an MRI confirmed no serious injury to his right knee, Ian Rapoport of NFL Media reports.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/6cd7d70/2147483647/strip/false/crop/7654x4305+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa6%2F52%2F34b7d4394812a55ca62e056a9916%2F2026-10-11t205903z-616252208-mt1usatoday30060179-rtrmadp-3-new-york-jets-edge-rusher-david-bailey-31-looks-on-after-a.jpg",
-   "teams": [
-    "nfl:20"
-   ]
-  },
-  {
-   "title": "Texas A&M hires Mike Norvell as OC: Ex-Florida State coach joins Mike Elko's staff",
-   "url": "https://www.cbssports.com/college-football/news/texas-a-m-hires-mike-norvell-offensive-coordinator/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-12-01T01:12:03Z",
-   "summary": "The former Florida State head coach returns to playcalling to revive an Aggies offense that averaged just 12.8 points in SEC play during a miserable 4-8 campaign",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/4fbdf5c1-6750-4b54-b257-31879f662cf5/mike-norvell.jpg",
-   "teams": [
-    "cfb:52",
-    "cfb:245"
-   ]
-  },
-  {
-   "title": "Ron Rivera is expected to become the next coach at Cal",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ron-rivera-is-expected-to-become-the-next-coach-at-cal",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T01:11:17Z",
-   "summary": "Cal didn't have to look far for its next head coach.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/fbb35ce/2147483647/strip/false/crop/6429x3616+0+335/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F76%2Ffac3ce33439ea53bdc6ffd9e99a0%2F2026-02-02t090712z-852461937-mt1usatoday28139839-rtrmadp-3-ncaa-womens-basketball-louisville-at-california.jpg",
-   "teams": []
-  },
-  {
-   "title": "Dak Prescott's red-hot November goes to waste for Cowboys",
-   "url": "https://www.espn.com/nfl/story/_/id/50634829/dallas-cowboys-dak-prescott-thanksgiving-eagles",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T01:08:58Z",
-   "summary": "Dallas exits November at 2-3 despite Prescott leading the offense to some lofty scoring.",
-   "image": "",
-   "teams": [
-    "nfl:6"
-   ]
-  },
-  {
-   "title": "Steelers' confidence in Mason Rudolph born from experience, history",
-   "url": "https://www.espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T01:07:50Z",
-   "summary": "The Pittsburgh backup-turned-starter has had to step up in the past, and after the Aaron Rodgers chaos, he's doing it again.",
-   "image": "",
-   "teams": [
-    "nfl:23"
-   ]
-  },
-  {
-   "title": "How close is Jaxon Smith-Njigba to breaking Calvin Johnson's NFL single-season receiving record?",
-   "url": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T01:06:37Z",
-   "summary": "JSN has 1,345 receiving yards through 11 games. We are tracking how close he comes to breaking Calvin Johnson's record of 1,964 yards.",
-   "image": "",
-   "teams": []
-  },
-  {
-   "title": "Tracking Jaguars CB/WR Travis Hunter's 2026 season",
-   "url": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-01T01:06:37Z",
-   "summary": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense.",
-   "image": "",
-   "teams": [
-    "nfl:30"
-   ]
-  },
-  {
-   "title": "Raiders OL Jackson Powers-Johnson will undergo season-ending Achilles surgery",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-ol-jackson-powers-johnson-will-undergo-season-ending-achilles-surgery",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T00:58:18Z",
-   "summary": "Raiders offensive lineman Jackson Powers-Johnson tore his Achilles during Friday's practice, coach Klint Kubiak confirmed Monday.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/648d637/2147483647/strip/false/crop/6144x3456+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5d%2Fa1%2Fca0db6dd4533a56df6a55c4d7092%2F2305841020.jpg",
-   "teams": [
-    "nfl:13"
-   ]
-  },
-  {
-   "title": "Ron Rivera poised to be next Cal coach: Bears GM expected to fill role vacated by Tosh Lupoi firing",
-   "url": "https://www.cbssports.com/college-football/news/ron-rivera-cal-coach-gm-tosh-lupoi-firing/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-12-01T00:47:07Z",
-   "summary": "After the firing of Tosh Lupoi following just one season, a role change for Rivera is in store",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/89bffc7c-ee34-4d6e-a7dd-e81a6edb28e4/rivera-cal-1.jpg",
-   "teams": []
-  },
-  {
-   "title": "Colorado State places first-year head coach Jim Mora on administrative leave",
-   "url": "https://on3.com/news/colorado-state-places-first-year-head-coach-jim-mora-on-administrative-leave/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-12-01T00:26:38Z",
-   "summary": "Colorado State has placed first-year coach Jim Mora on administrative leave, according to a report from On3’s Pete Nakos. He was placed on administrative leave along with athletic director John…",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/15104400/Untitled-design-74-1.png",
-   "teams": [
-    "cfb:36",
-    "cfb:41"
-   ]
-  },
-  {
-   "title": "Chargers RB Kimani Vidal will miss a couple weeks with sprained knee",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-rb-kimani-vidal-will-miss-a-couple-weeks-with-sprained-knee",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-01T00:24:59Z",
-   "summary": "Chargers running back Kimani Vidal will miss multiple weeks with a knee injury.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/a099313/2147483647/strip/false/crop/3188x1793+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fbf%2Fa0da27ef472c9d83f4d5f50f2260%2F2306364328.jpg",
-   "teams": [
-    "nfl:24"
    ]
   },
   {
@@ -1625,38 +2171,6 @@
    ]
   },
   {
-   "title": "Cal expected to hire general manager Ron Rivera as new head football coach",
-   "url": "https://on3.com/news/cal-hires-general-manager-ron-rivera-as-new-head-football-coach/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-12-01T00:13:54Z",
-   "summary": "California is expected to hire general manager Ron Rivera its new head football coach, On3’s Pete Nakos and Chris Low confirm. The move comes following the ousting of first-year coach Tosh Lupoi at…",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2025/08/20172643/On3-Front-Page-Photo-3-1.png",
-   "teams": [
-    "cfb:25"
-   ]
-  },
-  {
-   "title": "CFP top 12 projection: Who's in playoff position with one week to go?",
-   "url": "https://www.espn.com/college-football/story/_/id/50624214/projecting-2026-playoff-top-12-week-13-cfp",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-11-30T23:53:19Z",
-   "summary": "We assess how the selection committee could stack the top teams in the country after Rivalry Week.",
-   "image": "",
-   "teams": []
-  },
-  {
-   "title": "College Football Playoff, bowl projections following Week 13",
-   "url": "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-11-30T23:53:18Z",
-   "summary": "Our bowl gurus take a look at how things shifted with the end of the regular season.",
-   "image": "",
-   "teams": []
-  },
-  {
    "title": "Panthers vs. Buccaneers odds: Monday Night Football first touchdown scorer picks, predictions for NFL Week 12",
    "url": "https://www.cbssports.com/prediction/news/panthers-vs-buccaneers-odds-monday-night-football-first-touchdown-scorer-picks-predictions-for-nfl-week-12/",
    "source": "CBS Sports",
@@ -1664,53 +2178,6 @@
    "published": "2026-11-30T23:48:51Z",
    "summary": "Here are our top picks for first touchdown prediction markets on Panthers vs. Buccaneers in NFL Week 11 on Monday Night Football",
    "image": "https://sportshub.cbsistatic.com/i/2026/11/30/9eb7dc5c-b0bd-4113-a6da-53f15fa1a41b/chuba.jpg",
-   "teams": [
-    "nfl:27",
-    "nfl:29"
-   ]
-  },
-  {
-   "title": "College Football Rankings: Joel Klatt names Top 10 teams after Week 13",
-   "url": "https://on3.com/news/college-football-rankings-joel-klatt-names-top-10-teams-after-week-13/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T23:46:16Z",
-   "summary": "Coming out of the final weekend of the 2026 college football regular season, FOX Sports’ Joel Klatt has updated his top 10 rankings. Georgia, which outscored opponents 214-42 over its five-game win…",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/12130822/Kirby-Smart-Mario-Cristobal-and-Marcus-Freeman-afi.png",
-   "teams": [
-    "cfb:61"
-   ]
-  },
-  {
-   "title": "Seahawks' Mike Macdonald makes decision on starting QB; pushes back on idea of firing OC Brian Fleury",
-   "url": "https://www.cbssports.com/nfl/news/seahawks-mike-macdonald-makes-decision-starting-qb/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-11-30T23:42:58Z",
-   "summary": "Macdonald deflected blame to himself and said he needed to talk to quarterback Sam Darnold before deciding on any type of QB switch",
-   "image": "https://sportshub.cbsistatic.com/i/2026/02/07/81dcd778-8a6b-41e9-bc4f-9299885d3798/mike-macdonald-imagn-images.jpg",
-   "teams": [
-    "nfl:26"
-   ]
-  },
-  {
-   "title": "2026 college football coaching carousel: Tracking every firing, hiring & vacancy",
-   "url": "https://on3.com/news/2026-college-football-coaching-carousel-tracking-every-firing-hiring-vacancy/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T23:41:08Z",
-   "summary": "This is premium content.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29125243/coaching-carousel-tracker-AFI.png",
-   "teams": []
-  },
-  {
-   "title": "Panthers vs. Buccaneers odds, picks, player props: Expert's best bets for Monday Night Football in NFL Week 12",
-   "url": "https://www.cbssports.com/betting/news/panthers-vs-buccaneers-odds-picks-player-props-experts-best-bets-for-monday-night-football-in-nfl-week-12/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-11-30T23:30:36Z",
-   "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football in NFL Week 12",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/ed7c7f36-0c9d-4f5b-99e9-b9501f0a17bb/chuba2.jpg",
    "teams": [
     "nfl:27",
     "nfl:29"
@@ -1730,267 +2197,6 @@
    ]
   },
   {
-   "title": "Oklahoma State flips EDGE Drake Carroll away from TCU ahead of Signing Day",
-   "url": "https://on3.com/rivals/news/oklahoma-state-flips-edge-drake-carroll-away-from-tcu-ahead-of-signing-day/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T23:26:07Z",
-   "summary": "This is premium content.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/03/02190116/Drake-Carroll.jpg",
-   "teams": [
-    "cfb:197",
-    "cfb:2628"
-   ]
-  },
-  {
-   "title": "Buccaneers vs. Panthers odds, prediction, betting preview, start time: Monday Night Football picks, best bets",
-   "url": "https://www.cbssports.com/betting/news/buccaneers-panthers-odds-prediction-betting-preview-start-time-monday-night-football-picks-best-bets/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-11-30T23:24:55Z",
-   "summary": "Best bets and betting preview for Panthers vs. Buccaneers on Monday Night Football",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/646cf3fa-b3c3-4576-87e9-bc879a0f8420/bucky-irving-bucs-vs-panthers-cbs-reuters.jpg",
-   "teams": [
-    "nfl:27",
-    "nfl:29"
-   ]
-  },
-  {
-   "title": "Free agents: Can you trust Joe Milton to repeat Week 12's success?",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50643841/fantasy-football-waivers-free-agent-pickups-nfl-week-13",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-11-30T23:24:14Z",
-   "summary": "Eric Karabell lists the top available players worth adding for the week ahead.",
-   "image": "",
-   "teams": []
-  },
-  {
-   "title": "Week 12's winners and losers: Taylor, Robinson deliver while Chase, Allen fall flat",
-   "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-11-30T23:24:14Z",
-   "summary": "Jahmyr Gibbs, DeVonta Smith and Jonathan Taylor put fantasy teams on their backs in Week 12, while Ja'Marr Chase, Josh Allen and Derrick Henry disappointed.",
-   "image": "",
-   "teams": []
-  },
-  {
-   "title": "What to make of NFL Week 12 -- including wild wins for the Raiders and 49ers: Our reporters on every game",
-   "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-11-30T22:58:30Z",
-   "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 12.",
-   "image": "",
-   "teams": [
-    "nfl:13",
-    "nfl:25"
-   ]
-  },
-  {
-   "title": "Oklahoma names Jason Witten full-time OC after Sooners' late-season turnaround",
-   "url": "https://www.cbssports.com/college-football/news/oklahoma-jason-witten-offensive-coordinator-full-time/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-11-30T22:56:09Z",
-   "summary": "The former Dallas Cowboys star guided the Sooners to a 4-0 record as interim playcaller, boosting the offense to 27 points per game against Power Four competition",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/05f67c20-8c14-4a40-874a-13313e051748/witten.jpg",
-   "teams": [
-    "nfl:6",
-    "cfb:201"
-   ]
-  },
-  {
-   "title": "Week 13 takeaways: What will Texas need to do to knock off Georgia?",
-   "url": "https://www.espn.com/college-football/story/_/page/mondaytakeaways113026/2026-college-football-takeaways-week-13",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-11-30T22:50:46Z",
-   "summary": "Our college football experts break down the most important things they saw in Week 13.",
-   "image": "",
-   "teams": [
-    "cfb:61",
-    "cfb:251"
-   ]
-  },
-  {
-   "title": "Rivalry Week remains one of the best on the sports calendar",
-   "url": "https://www.espn.com/college-football/story/_/page/gamedayfinal112826/week-13-top-games-highlights-takeaways",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-11-30T22:50:46Z",
-   "summary": "Rivalries and real implications, there's nothing else like the final week of the regular season.",
-   "image": "",
-   "teams": []
-  },
-  {
-   "title": "Texas A&M QB Marcel Reed expected to enter NCAA Transfer Portal",
-   "url": "https://on3.com/news/texas-am-qb-marcel-reed-plans-to-enter-ncaa-transfer-portal/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T22:32:08Z",
-   "summary": "Texas A&M quarterback Marcel Reed is expected to enter the NCAA Transfer Portal, On3’s Pete Nakos reports. Reed heads for the Portal after spending four seasons with the Aggies, three of which he…",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/10/26162330/Marcel-Reed-1.png",
-   "teams": [
-    "cfb:245"
-   ]
-  },
-  {
-   "title": "Proposed Protect College Sports Act amendment would cap coach salaries, buyouts, limit movement",
-   "url": "https://on3.com/nil/news/proposed-protect-college-sports-act-amendment-cap-coach-salaries-buyouts-limit-movement/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T22:29:02Z",
-   "summary": "As meetings take place in Washington, D.C. related to the Protect College Sports Act, more amendments have been filed. One proposal would create a cap on coach salaries and buyouts while also…",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2023/09/04164555/NCAAcapitol.jpeg",
-   "teams": [
-    "cfb:264"
-   ]
-  },
-  {
-   "title": "Shane Beamer to return to South Carolina in 2027",
-   "url": "https://on3.com/news/shane-beamer-to-return-to-south-carolina-in-2027/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T22:17:05Z",
-   "summary": "Shane Beamer is expected to return to South Carolina as its head coach in 2027, On3’s Chris Low reported. Beamer just wrapped up his sixth season with the Gamecocks in 2026. Through six seasons…",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/29120632/2026-10-31T195627Z_1722443745_MT1USATODAY30241945_RTRMADP_3_NCAA-FOOTBALL-SOUTH-CAROLINA-AT-OKLAHOMA-1.jpg",
-   "teams": [
-    "cfb:2579"
-   ]
-  },
-  {
-   "title": "Broncos players, coaches mourn the loss of DL coach Jamar Cain",
-   "url": "https://www.cbssports.com/nfl/news/broncos-players-coaches-mourn-loss-dl-coach-jamar-cain/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-11-30T22:14:44Z",
-   "summary": "Denver announced the death of Cain on Monday, saying he died unexpectedly at 46-years-old",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/6355ea0b-4d0b-4bc3-b6e8-9124a92c9c55/jamar-cain-zach-allen.jpg",
-   "teams": [
-    "nfl:7"
-   ]
-  },
-  {
-   "title": "Ohio State cornerback Jordyn Woods plans to enter NCAA transfer portal",
-   "url": "https://on3.com/news/ohio-state-cornerback-jordyn-woods-plans-to-enter-ncaa-transfer-portal/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T22:13:14Z",
-   "summary": "Ohio State cornerback Jordyn Woods plans to enter the NCAA transfer portal, On3 has learned. Woods just finished up his second regular season with the Buckeyes. Woods played relatively sparingly as…",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/03/10093856/Jordyn-Woods-by-Birm-LR.jpg",
-   "teams": [
-    "cfb:194",
-    "cfb:164"
-   ]
-  },
-  {
-   "title": "Ahead of National Signing Day, former Michigan linebacker commit Weston Port has flipped his pledge to BYU",
-   "url": "https://on3.com/rivals/news/ahead-of-national-signing-day-former-michigan-linebacker-commit-weston-port-has-flipped-his-pledge-to-byu/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T22:09:43Z",
-   "summary": "Former Michigan linebacker commit Weston Port has flipped his pledge to BYU and will enroll in January.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/06/29155411/port.jpg",
-   "teams": [
-    "cfb:130",
-    "cfb:252"
-   ]
-  },
-  {
-   "title": "Oklahoma elevates Jason Witten to offensive coordinator",
-   "url": "https://on3.com/news/oklahoma-elevates-jason-witten-to-offensive-coordinator/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T22:02:50Z",
-   "summary": "Oklahoma has removed the interim tag from offensive coordinator Jason Witten, sources tell On3. The Sooners are 4-0 since he’s taken over play-calling, with wins over Florida, Ole Miss, Texas A&M…",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/20142527/Jason-Witten.jpg",
-   "teams": [
-    "cfb:245",
-    "cfb:142",
-    "cfb:201",
-    "cfb:145",
-    "cfb:57"
-   ]
-  },
-  {
-   "title": "Texas A&M expected to hire former Florida State head coach Mike Norvell as offensive coordinator",
-   "url": "https://on3.com/news/texas-am-hire-former-florida-state-head-coach-mike-norvell-offensive-coordinator/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T21:56:31Z",
-   "summary": "Texas A&M is expected to hire former Florida State head coach Mike Norvell as its offensive coordinator, On3’s Pete Nakos reported. Norvell was let go as FSU head coach earlier this season after…",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/30155951/On3-Mike-Norvell-hookly.png",
-   "teams": [
-    "cfb:52",
-    "cfb:245"
-   ]
-  },
-  {
-   "title": "Big 12 women’s basketball power rankings: TCU stays No. 1, Colorado makes its case",
-   "url": "https://on3.com/her/news/big-12-womens-basketball-power-rankings-tcu-stays-no-1-colorado-makes-its-case/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T21:45:33Z",
-   "summary": "This is premium content.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/30074520/On3-afi-hookly-5-2.png",
-   "teams": [
-    "cfb:38",
-    "cfb:2628"
-   ]
-  },
-  {
-   "title": "Lions LB Jack Campbell 'is still improving'; Dan Campbell calls improvement 'encouraging' after neck injury",
-   "url": "https://www.cbssports.com/nfl/news/lions-lb-jack-campbell-still-improving-dan-campbell-improvement-encouraging-neck-injury/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-11-30T21:32:23Z",
-   "summary": "Detroit's 2025 first-team All-Pro linebacker suffered a scary neck injury in Week 8 vs. the Minnesota Vikings and is working his way back",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/fde12787-b7d5-40bd-8e4f-0691b229e62d/gettyimages-2303992240.jpg",
-   "teams": [
-    "nfl:16",
-    "nfl:8"
-   ]
-  },
-  {
-   "title": "ACC women’s basketball power rankings: Louisville leads after an 11-0 November",
-   "url": "https://on3.com/her/news/acc-womens-basketball-power-rankings-louisville-leads-after-an-11-0-november/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-11-30T21:32:02Z",
-   "summary": "This is premium content.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/22200405/IMG_5339.jpg",
-   "teams": [
-    "cfb:97"
-   ]
-  },
-  {
-   "title": "When will Daniel Jones start for Falcons? Why QB could make Atlanta debut shortly after Week 13 signing",
-   "url": "https://www.cbssports.com/nfl/news/when-will-daniel-jones-start-falcons-qb-could-make-atlanta-debut-week-13-signing/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-11-30T21:07:47Z",
-   "summary": "Any hopes of a late-season push for the NFC South title might hinge on the newest addition to the Falcons' quarterback group",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/ae002051-afb9-43d2-b211-094837d604fe/gettyimages-2306126911-2.jpg",
-   "teams": [
-    "nfl:1"
-   ]
-  },
-  {
-   "title": "Today's top games to watch, best bets, odds: Panthers vs. Buccaneers on MNF, Pelicans vs. Kings and more",
-   "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-panthers-vs-buccaneers-on-mnf-pelicans-vs-kings-and-more/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-11-30T20:30:33Z",
-   "summary": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/26/66a175e0-2346-40e5-aeee-e73beba4a850/chuba-hubbard-carolina-panthers-imagn-images.jpg",
-   "teams": [
-    "nfl:27",
-    "nfl:29"
-   ]
-  },
-  {
    "title": "Grading college football's first-year coaches: Bob Chesney, Lane Kiffin on opposite ends of spectrum",
    "url": "https://www.cbssports.com/college-football/news/college-football-grades-first-year-coaches-bob-chesney-lane-kiffin/",
    "source": "CBS Sports",
@@ -1999,65 +2205,6 @@
    "summary": "After a wild coaching carousel last offseason, some debuts featured incredible highs, while others were marked by dreadful lows",
    "image": "https://sportshub.cbsistatic.com/i/2026/11/30/5cf98c5c-1427-434f-b6d4-81bf6dfa205d/kiffin.jpg",
    "teams": []
-  },
-  {
-   "title": "Cam Ward makes NFL history with 24th career loss: Why Titans QB will bounce back, emerge as long-term starter",
-   "url": "https://www.cbssports.com/nfl/news/cam-ward-nfl-history-24th-career-loss-why-titans-qb-bounce-back-emerge-long-term-starter/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-11-30T19:59:39Z",
-   "summary": "Ward's career is off to as bleak of a start as any quarterback's in the last 75 years, but better days are ahead",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/11ad4156-36eb-43de-b1df-94dc1694a5d7/gettyimages-2306953721-2.jpg",
-   "teams": [
-    "nfl:10"
-   ]
-  },
-  {
-   "title": "TCU targets Jason Eck as next coach: New Mexico boss emerges as leading candidate to replace Sonny Dykes",
-   "url": "https://www.cbssports.com/college-football/news/tcu-hires-jason-eck-horned-frogs-coach/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-11-30T19:53:57Z",
-   "summary": "The hottest candidate on the coaching market led the Lobos to a 10-2 mark and a Mountain West title game appearance after turning around a dormant program in just two seasons",
-   "image": "https://sportshub.cbsistatic.com/i/2025/09/24/c2147e5d-9222-477c-b288-0799285640e7/jason-eck.jpg",
-   "teams": [
-    "cfb:167",
-    "cfb:2628"
-   ]
-  },
-  {
-   "title": "Cover 32: Michael Penix's poor play forces Falcons' hand, plus Week 12 game balls, biggest gaffes",
-   "url": "https://www.cbssports.com/nfl/news/nfl-cover-32-falcons-michael-penix-plus-game-balls-biggest-gaffes-week-12/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-11-30T19:44:41Z",
-   "summary": "Tyler Sullivan dives into all of the biggest items from Week 12 in the NFL, including Rhamondre Stevenson's four-touchdown explosion and David Bailey's DROY pursuit",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/da728020-679a-4a1f-ac5f-185987161ff1/template-pic.jpg",
-   "teams": [
-    "nfl:1"
-   ]
-  },
-  {
-   "title": "What we missed about Bo Nix, Michael Penix Jr., plus what it means for QB class of 2027 NFL Draft",
-   "url": "https://www.cbssports.com/nfl/news/what-we-missed-bo-nix-michael-penix-jr-plus-qb-class-2027-nfl-draft/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-11-30T19:42:37Z",
-   "summary": "A look at made Nix and Penix Jr. successful in college, what's gone wrong in the NFL and what it means for the next QB class",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/3a2672c4-d82e-4b61-81fa-3ac765df8c32/michael-penix-jr-bo-nix-getty.png",
-   "teams": []
-  },
-  {
-   "title": "Could LSU really get kicked out of the SEC? Everything you need to know",
-   "url": "https://www.espn.com/college-football/story/_/id/50640254/lsu-sec-fight-kicked-explained",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-11-30T19:23:25Z",
-   "summary": "The long-simmering feud between the SEC and LSU could come to a head this week. Here's where things stand now.",
-   "image": "",
-   "teams": [
-    "cfb:99"
-   ]
   },
   {
    "title": "TCU football coaching search 2026: Candidates, hot board, names to watch from Horned Frogs experts",
@@ -2084,128 +2231,6 @@
    ]
   },
   {
-   "title": "Betting lines for conference championship games: Utes, Hurricanes slim favorites",
-   "url": "https://www.espn.com/espn/betting/story/_/id/50645400/2026-college-football-conference-championship-betting-lines-odds",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-11-30T17:43:37Z",
-   "summary": "Pdds and FPI predictions for all 10 conference championship games including Utah-Texas Tech, Miami-Wake Forest, Georgia-Texas.",
-   "image": "",
-   "teams": [
-    "cfb:154",
-    "cfb:2390",
-    "cfb:2641",
-    "cfb:61",
-    "cfb:251",
-    "cfb:254"
-   ]
-  },
-  {
-   "title": "Deion Sanders returning to Colorado in 2027: Coach Prime coming back to lead Buffaloes for fifth season",
-   "url": "https://www.cbssports.com/college-football/news/deion-sanders-returning-colorado-coach-2027-season/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-11-30T17:30:32Z",
-   "summary": "Deion Sanders will be back for his fifth season leading Colorado in 2027",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/9f916de6-9505-4629-afce-3485dcf80571/sanders.jpg",
-   "teams": [
-    "cfb:38"
-   ]
-  },
-  {
-   "title": "College Football Power Rankings: Unbeaten Utah jumps to No. 2, UCLA falls before conference title games",
-   "url": "https://www.cbssports.com/college-football/news/college-football-power-rankings-week-14-2026-utah/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-11-30T17:25:43Z",
-   "summary": "The Utes trail only No. 1 Georgia in this week's power rankings as they prepare to face Texas Tech in the Big 12 Championship Game",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/ebb859cf-2cf1-444f-90e9-fd590394c863/power-rankings-cfb-16x9.jpg",
-   "teams": [
-    "cfb:2641",
-    "cfb:61",
-    "cfb:26",
-    "cfb:254"
-   ]
-  },
-  {
-   "title": "LSU hires high-profile attorney to seek damages from SEC if expelled, goes around commissioner Greg Sankey",
-   "url": "https://www.cbssports.com/college-football/news/lsu-seeks-damages-sec-if-expelled/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-11-30T17:15:19Z",
-   "summary": "The school hired antitrust attorney Jeffrey Kessler ahead of a Thursday vote by conference leaders over the Tigers playing a former professional basketball player",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/7b51ca7c-24d4-482c-8df7-06db6e8f53a8/sec-logo.png",
-   "teams": [
-    "cfb:99"
-   ]
-  },
-  {
-   "title": "Tennessee QB Faizon Brandon out for season: How injury impacts Vols' outlook ahead of CFP",
-   "url": "https://www.cbssports.com/college-football/news/tennessee-faizon-brandon-out-for-season-injury-cfp/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-11-30T17:12:45Z",
-   "summary": "The Vols will lean on George MacIntyre, who had been sharing time with Brandon down the stretch, in the postseason",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/d6256add-5283-497d-b3ba-1ed67eb711a7/brandon.jpg",
-   "teams": [
-    "cfb:2633"
-   ]
-  },
-  {
-   "title": "Alabama's hollow resume deafening ahead of penultimate CFP rankings: What that means for Iowa, USC",
-   "url": "https://www.cbssports.com/college-football/news/alabama-college-football-playoff-resume-bubble-rankings-iowa-usc/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-11-30T15:32:26Z",
-   "summary": "Kalen DeBoer and the Crimson Tide should be sweating before Tuesday night's penultimate CFP top-25",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/5f5f8daf-2d82-4bf6-9f6e-5cabd66a5ab0/bama.png",
-   "teams": [
-    "cfb:333",
-    "cfb:2294",
-    "cfb:30"
-   ]
-  },
-  {
-   "title": "Cal fires Tosh Lupoi: Golden Bears make coaching change after just one season",
-   "url": "https://www.cbssports.com/college-football/news/cal-fires-tosh-lupoi-coaching-change/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-11-30T15:21:56Z",
-   "summary": "Lupoi's return to his alma mater did not go as hoped, as Cal will be in the market for a new coach for the second straight year",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/27/6d6f456b-db09-4b9c-92e5-6f96ec00905a/cal.jpg",
-   "teams": [
-    "cfb:25"
-   ]
-  },
-  {
-   "title": "TCU narrows coaching search to two candidates as Horned Frogs inch closer to tapping Sonny Dykes' successor",
-   "url": "https://www.cbssports.com/college-football/news/tcu-coaching-search-candidates-football-sonny-dykes-replacement/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-11-30T15:20:06Z",
-   "summary": "TCU's hoping to immediately rise to Big 12 title contender status with its next hire",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/4191c28b-2153-48c6-ad0f-bab4da731569/tcu.png",
-   "teams": [
-    "cfb:2628"
-   ]
-  },
-  {
-   "title": "CBS Sports 138: Miami moves into top four, Alabama falls from top 10 in college football rankings",
-   "url": "https://www.cbssports.com/college-football/news/college-football-rankings-cbs-sports-138-week-14-2026/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-11-30T15:16:02Z",
-   "summary": "The Hurricanes cap an 11-1 regular season by joining Georgia, Utah and Notre Dame at the top, while rivalry weekend upsets trigger major shakeups",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/30/5fe0b46d-1ba2-4a0b-adcd-71391b172af3/miami-138-rankings.png",
-   "teams": [
-    "cfb:2390",
-    "cfb:87",
-    "cfb:333",
-    "cfb:61",
-    "cfb:254"
-   ]
-  },
-  {
    "title": "The Kyle Juszczyk x Nick Emmanwori beef is getting ugly",
    "url": "https://www.sbnation.com/nfl/1137851/kyle-juszczyk-nick-emmanwori-beef-49ers-seahawks",
    "source": "SB Nation",
@@ -2227,31 +2252,6 @@
    "summary": "With just conference championships left to play, 14 teams remain in contention for the 11 power-conference spots in the College Football Playoff. Up to six could be alive for the Group of 6…",
    "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/11/gettyimages-2306792112.jpg?quality=90&strip=all&crop=0,0,100,100",
    "teams": []
-  },
-  {
-   "title": "Power Rankings: Top 5 teams stay put following Rivalry Week",
-   "url": "https://www.espn.com/college-football/story/_/id/50628042/2026-power-rankings-top-25-rivalry-week",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-11-30T14:24:15Z",
-   "summary": "Alabama and UCLA drop, and three teams join the list. What else is new in our top 25?",
-   "image": "",
-   "teams": [
-    "cfb:333",
-    "cfb:26"
-   ]
-  },
-  {
-   "title": "Who rose to the occasion on Rivalry Week, and who failed to deliver?",
-   "url": "https://www.espn.com/college-football/story/_/id/50635047/connelly-rivalry-week-georgia-alabama-michigan",
-   "source": "ESPN",
-   "league": "cfb",
-   "published": "2026-11-30T14:24:15Z",
-   "summary": "We break down what's next after flexes by the Big 12 and Georgia and face-plants by the Big Ten and Bama.",
-   "image": "",
-   "teams": [
-    "cfb:61"
-   ]
   },
   {
    "title": "NFL draft 2027: Titans, Chargers, and Dolphins fighting for No. 1",
@@ -2278,52 +2278,6 @@
    "teams": [
     "nfl:34"
    ]
-  },
-  {
-   "title": "NFL winners and losers from Week 12: Sesame St. and Waiting all week for Sunday night",
-   "url": "https://www.sbnation.com/nfl/1137740/nfl-winners-losers-week-12",
-   "source": "SB Nation",
-   "league": "nfl",
-   "published": "2026-11-30T12:00:00Z",
-   "summary": "This split-week in the NFL couldn’t have been more different. It was truly a tale of two footballs, with Thanksgiving providing three killer contests — and Sunday, well, it tried. Mostly it just…",
-   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/11/gettyimages-1329802303.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "teams": []
-  },
-  {
-   "title": "DeShaun Watson injury: Browns QB carted off with significant leg injury vs. Raiders",
-   "url": "https://www.sbnation.com/nfl/1137822/deshaun-watson-injury-browns-qb-carted-off-raiders-leg",
-   "source": "SB Nation",
-   "league": "nfl",
-   "published": "2026-11-30T04:25:08Z",
-   "summary": "Update: Watson suffered a fractured left tibial plateau and ligament damage. He’s been ruled out for the season, and needs two surgeries to repair the damage. DeShaun Watson was carted off the field…",
-   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-29-at-10.23.54-PM.png?quality=90&strip=all&crop=0,0,100,100",
-   "teams": [
-    "nfl:5",
-    "nfl:13"
-   ]
-  },
-  {
-   "title": "NFL playoff picture: What 49ers win over Seahawks means for NFC West, Wild Card, No. 1 seed",
-   "url": "https://www.sbnation.com/nfl/1137778/nfl-playoff-picture-49ers-win-seahawks-nfc-west-standings-wild-card-no-1-seed",
-   "source": "SB Nation",
-   "league": "nfl",
-   "published": "2026-11-30T00:36:42Z",
-   "summary": "The San Francisco 49ers beat the Seattle Seahawks on Sunday, winning 20-17. The Niners trailed 17-3 and were struggling for much of the first half. However, the pass rush kept the Seahawks from…",
-   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/11/gettyimages-2307426374.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "teams": [
-    "nfl:25",
-    "nfl:26"
-   ]
-  },
-  {
-   "title": "Fantasy football waiver wire: Early Week 13 pickups",
-   "url": "https://www.sbnation.com/nfl/1137703/fantasy-football-waiver-wire-week-13-add-drop",
-   "source": "SB Nation",
-   "league": "nfl",
-   "published": "2026-11-29T21:42:16Z",
-   "summary": "The early games of Week 12 are wrapping up. It wasn’t the best slate of games, especially with so many games happening for the newly invented Thanksgiving Eve holiday, Thanksgiving itself, and the…",
-   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/11/gettyimages-2306398083.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "teams": []
   },
   {
    "title": "Big Ten Championship Game: How Indiana and UCLA clinched spots",
@@ -2370,20 +2324,6 @@
     "cfb:251",
     "cfb:254",
     "cfb:2628"
-   ]
-  },
-  {
-   "title": "CFP rankings: Texas moves to No. 3 in latest Top 25",
-   "url": "https://www.sbnation.com/college-football/1137288/cfp-rankings-rivalry-week",
-   "source": "SB Nation",
-   "league": "cfb",
-   "published": "2026-11-25T01:38:06Z",
-   "summary": "Later Tuesday night, the College Football Playoff selection committee will release the fourth set of rankings for this year. And following a wild week of action, we could see a lot of movement in…",
-   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/11/gettyimages-2305794787.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "teams": [
-    "cfb:130",
-    "cfb:26",
-    "cfb:251"
    ]
   }
  ]
