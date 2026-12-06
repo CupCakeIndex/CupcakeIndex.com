@@ -60,37 +60,38 @@
       10,
       11,
       12,
-      13
+      13,
+      14
      ],
      "accuracy": {
-      "games": 799,
-      "correct": 595,
-      "mae": 12.3,
+      "games": 802,
+      "correct": 598,
+      "mae": 12.2,
       "vegas_su": {
-       "games": 799,
-       "correct": 610
+       "games": 802,
+       "correct": 613
       },
       "model_su_lined": {
-       "games": 799,
-       "correct": 595
+       "games": 802,
+       "correct": 598
       },
       "ats": {
-       "games": 780,
-       "correct": 406
+       "games": 783,
+       "correct": 408
       },
       "ats_strong": {
-       "games": 400,
-       "correct": 207
+       "games": 401,
+       "correct": 208
       },
       "vegas_mae": 11.5,
-      "score_games": 799,
+      "score_games": 802,
       "score_mae": 8.9
      }
     }
    },
    "latest": {
     "season": 2026,
-    "week": 13
+    "week": 14
    },
    "factors": [
     {
@@ -140,36 +141,36 @@
     "sos": 0,
     "luck": 0
    },
-   "updated": "2026-12-02T11:43+00:00",
+   "updated": "2026-12-06T13:47+00:00",
    "modes": {
     "best": {
-     "power": 5,
+     "power": 0,
      "resume": 0,
      "efficiency": 25,
      "sos": 5,
      "recent": 15,
      "cupcake": 5,
      "luck": 0,
-     "market": 45
+     "market": 50
     },
     "deserving": {
      "resume": 60,
      "sos": 25,
      "cupcake": 15
     },
-    "games": 1434,
+    "games": 1437,
     "accuracy": {
-     "best": 0.7161785216178521,
-     "deserving": 0.6387726638772664,
-     "old_default": 0.7112970711297071,
-     "power_only": 0.7122905027932961
+     "best": 0.7153792623521225,
+     "deserving": 0.6381350034794712,
+     "old_default": 0.7112038970076549,
+     "power_only": 0.7126917712691772
     },
     "out_of_sample": {
      "trained_on": 2025,
      "tested_on": 2026,
-     "games": 720,
-     "best": 0.7111111111111111,
-     "old_default": 0.6972222222222222
+     "games": 723,
+     "best": 0.7123098201936376,
+     "old_default": 0.6970954356846473
     }
    },
    "hidden": [
@@ -339,5 +340,5 @@
    "hidden": []
   }
  },
- "updated": "2026-12-02T11:44+00:00"
+ "updated": "2026-12-06T13:47+00:00"
 }
