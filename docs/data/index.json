@@ -141,7 +141,7 @@
     "sos": 0,
     "luck": 0
    },
-   "updated": "2026-12-07T10:34+00:00",
+   "updated": "2026-12-08T02:55+00:00",
    "modes": {
     "best": {
      "power": 0,
@@ -236,37 +236,38 @@
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
      "accuracy": {
-      "games": 170,
-      "correct": 115,
+      "games": 175,
+      "correct": 117,
       "mae": 9.3,
       "vegas_su": {
-       "games": 170,
-       "correct": 115
+       "games": 175,
+       "correct": 117
       },
       "model_su_lined": {
-       "games": 170,
-       "correct": 115
+       "games": 175,
+       "correct": 117
       },
       "ats": {
-       "games": 161,
-       "correct": 84
+       "games": 166,
+       "correct": 85
       },
       "ats_strong": {
-       "games": 41,
+       "games": 42,
        "correct": 19
       },
       "vegas_mae": 9.1,
-      "score_games": 171,
+      "score_games": 176,
       "score_mae": 7.4
      }
     }
    },
    "latest": {
     "season": 2026,
-    "week": 12
+    "week": 13
    },
    "factors": [
     {
@@ -308,37 +309,37 @@
     "recent": 10,
     "luck": 5
    },
-   "updated": "2026-12-02T11:44+00:00",
+   "updated": "2026-12-08T02:55+00:00",
    "modes": {
     "best": {
-     "power": 65,
-     "resume": 25,
+     "power": 60,
+     "resume": 35,
      "efficiency": 0,
      "sos": 0,
-     "recent": 10,
+     "recent": 5,
      "luck": 0
     },
     "deserving": {
      "resume": 71,
      "sos": 29
     },
-    "games": 425,
+    "games": 430,
     "accuracy": {
-     "best": 0.6211764705882353,
-     "deserving": 0.6423529411764706,
-     "old_default": 0.6282352941176471,
-     "power_only": 0.6462264150943396
+     "best": 0.6302325581395349,
+     "deserving": 0.6441860465116279,
+     "old_default": 0.6255813953488372,
+     "power_only": 0.6433566433566433
     },
     "out_of_sample": {
      "trained_on": 2025,
      "tested_on": 2026,
-     "games": 170,
-     "best": 0.6,
-     "old_default": 0.6294117647058823
+     "games": 175,
+     "best": 0.5942857142857143,
+     "old_default": 0.6228571428571429
     }
    },
    "hidden": []
   }
  },
- "updated": "2026-12-07T10:34+00:00"
+ "updated": "2026-12-08T02:55+00:00"
 }
