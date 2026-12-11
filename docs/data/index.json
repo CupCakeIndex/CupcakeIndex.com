@@ -240,27 +240,27 @@
       13
      ],
      "accuracy": {
-      "games": 176,
+      "games": 177,
       "correct": 118,
-      "mae": 9.4,
+      "mae": 9.3,
       "vegas_su": {
-       "games": 176,
-       "correct": 118
+       "games": 177,
+       "correct": 119
       },
       "model_su_lined": {
-       "games": 176,
+       "games": 177,
        "correct": 118
       },
       "ats": {
-       "games": 167,
-       "correct": 85
+       "games": 168,
+       "correct": 86
       },
       "ats_strong": {
-       "games": 42,
-       "correct": 19
+       "games": 43,
+       "correct": 20
       },
       "vegas_mae": 9.1,
-      "score_games": 177,
+      "score_games": 178,
       "score_mae": 7.5
      }
     }
@@ -323,19 +323,19 @@
      "resume": 71,
      "sos": 29
     },
-    "games": 431,
+    "games": 432,
     "accuracy": {
-     "best": 0.6310904872389791,
-     "deserving": 0.6450116009280742,
-     "old_default": 0.6264501160092807,
-     "power_only": 0.6441860465116279
+     "best": 0.6319444444444444,
+     "deserving": 0.6458333333333334,
+     "old_default": 0.625,
+     "power_only": 0.642691415313225
     },
     "out_of_sample": {
      "trained_on": 2025,
      "tested_on": 2026,
-     "games": 176,
-     "best": 0.5965909090909091,
-     "old_default": 0.625
+     "games": 177,
+     "best": 0.5932203389830508,
+     "old_default": 0.6214689265536724
     }
    },
    "hidden": []
