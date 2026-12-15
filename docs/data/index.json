@@ -142,7 +142,7 @@
     "sos": 0,
     "luck": 0
    },
-   "updated": "2026-12-14T16:24+00:00",
+   "updated": "2026-12-15T10:44+00:00",
    "modes": {
     "best": {
      "power": 0,
@@ -242,27 +242,27 @@
       14
      ],
      "accuracy": {
-      "games": 190,
-      "correct": 128,
+      "games": 191,
+      "correct": 129,
       "mae": 9.5,
       "vegas_su": {
-       "games": 190,
-       "correct": 127
-      },
-      "model_su_lined": {
-       "games": 190,
+       "games": 191,
        "correct": 128
       },
+      "model_su_lined": {
+       "games": 191,
+       "correct": 129
+      },
       "ats": {
-       "games": 181,
-       "correct": 91
+       "games": 182,
+       "correct": 92
       },
       "ats_strong": {
-       "games": 50,
-       "correct": 23
+       "games": 51,
+       "correct": 24
       },
-      "vegas_mae": 9.2,
-      "score_games": 191,
+      "vegas_mae": 9.3,
+      "score_games": 192,
       "score_mae": 7.5
      }
     }
@@ -311,7 +311,7 @@
     "recent": 10,
     "luck": 5
    },
-   "updated": "2026-12-09T00:00+00:00",
+   "updated": "2026-12-15T10:45+00:00",
    "modes": {
     "best": {
      "power": 60,
@@ -325,23 +325,23 @@
      "resume": 71,
      "sos": 29
     },
-    "games": 445,
+    "games": 446,
     "accuracy": {
-     "best": 0.6359550561797753,
-     "deserving": 0.6494382022471911,
-     "old_default": 0.6269662921348315,
-     "power_only": 0.6441441441441441
+     "best": 0.6367713004484304,
+     "deserving": 0.647982062780269,
+     "old_default": 0.6278026905829597,
+     "power_only": 0.6449438202247191
     },
     "out_of_sample": {
      "trained_on": 2025,
      "tested_on": 2026,
-     "games": 190,
-     "best": 0.5947368421052631,
-     "old_default": 0.6263157894736842
+     "games": 191,
+     "best": 0.5968586387434555,
+     "old_default": 0.6282722513089005
     }
    },
    "hidden": []
   }
  },
- "updated": "2026-12-14T16:24+00:00"
+ "updated": "2026-12-15T10:45+00:00"
 }
