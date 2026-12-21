@@ -142,7 +142,7 @@
     "sos": 0,
     "luck": 0
    },
-   "updated": "2026-12-21T07:57+00:00",
+   "updated": "2026-12-21T21:38+00:00",
    "modes": {
     "best": {
      "power": 0,
@@ -239,37 +239,38 @@
       11,
       12,
       13,
-      14
+      14,
+      15
      ],
      "accuracy": {
-      "games": 194,
-      "correct": 132,
+      "games": 205,
+      "correct": 139,
       "mae": 9.4,
       "vegas_su": {
-       "games": 194,
-       "correct": 131
+       "games": 205,
+       "correct": 137
       },
       "model_su_lined": {
-       "games": 194,
-       "correct": 132
+       "games": 205,
+       "correct": 139
       },
       "ats": {
-       "games": 185,
-       "correct": 93
+       "games": 197,
+       "correct": 97
       },
       "ats_strong": {
-       "games": 51,
-       "correct": 24
+       "games": 55,
+       "correct": 27
       },
       "vegas_mae": 9.2,
-      "score_games": 195,
-      "score_mae": 7.5
+      "score_games": 207,
+      "score_mae": 7.4
      }
     }
    },
    "latest": {
     "season": 2026,
-    "week": 14
+    "week": 15
    },
    "factors": [
     {
@@ -311,12 +312,12 @@
     "recent": 10,
     "luck": 5
    },
-   "updated": "2026-12-16T06:27+00:00",
+   "updated": "2026-12-21T21:38+00:00",
    "modes": {
     "best": {
-     "power": 60,
+     "power": 55,
      "resume": 40,
-     "efficiency": 0,
+     "efficiency": 5,
      "sos": 0,
      "recent": 0,
      "luck": 0
@@ -325,23 +326,23 @@
      "resume": 71,
      "sos": 29
     },
-    "games": 449,
+    "games": 460,
     "accuracy": {
-     "best": 0.6391982182628062,
-     "deserving": 0.6503340757238307,
-     "old_default": 0.6302895322939867,
-     "power_only": 0.6473214285714286
+     "best": 0.6369565217391304,
+     "deserving": 0.6456521739130435,
+     "old_default": 0.6282608695652174,
+     "power_only": 0.644880174291939
     },
     "out_of_sample": {
      "trained_on": 2025,
      "tested_on": 2026,
-     "games": 194,
-     "best": 0.6030927835051546,
-     "old_default": 0.634020618556701
+     "games": 205,
+     "best": 0.6,
+     "old_default": 0.6292682926829268
     }
    },
    "hidden": []
   }
  },
- "updated": "2026-12-21T07:57+00:00"
+ "updated": "2026-12-21T21:38+00:00"
 }
