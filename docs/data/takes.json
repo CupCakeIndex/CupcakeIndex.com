@@ -95,11 +95,6 @@
    "short": "Boise State",
    "logo": "https://cdn.collegefootballdata.com/logos/500/68.png"
   },
-  "cfb:328": {
-   "name": "Utah State",
-   "short": "Utah State",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/328.png"
-  },
   "cfb:259": {
    "name": "Virginia Tech",
    "short": "Virginia Tech",
@@ -634,6 +629,11 @@
    "name": "New Mexico",
    "short": "New Mexico",
    "logo": "https://cdn.collegefootballdata.com/logos/500/167.png"
+  },
+  "cfb:2305": {
+   "name": "Kansas",
+   "short": "Kansas",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/2305.png"
   }
  },
  "players": {
@@ -741,6 +741,23 @@
   "nfl:4685461": "Derrick Moore"
  },
  "items": [
+  {
+   "id": "2137272479127052368",
+   "time": "2026-12-27T19:40:42Z",
+   "league": "nfl",
+   "stat": "sun",
+   "text": "Week 16 headliner is @49ers at @Chiefs, and the model gives the Chiefs 52%. That barely counts as an edge, but I'm taking Kansas City at home anyway. The real coin flip today is @Titans at @Raiders, and I trust neither team to close it out. #NFL #ChiefsKingdom",
+   "image": "takes/20261227-194042.jpg",
+   "x": "https://x.com/i/web/status/2137272479127052368",
+   "teams": [
+    "nfl:13",
+    "nfl:12",
+    "nfl:10",
+    "cfb:2305",
+    "nfl:25"
+   ],
+   "players": []
+  },
   {
    "id": "2136966178287362347",
    "time": "2026-12-26T23:23:34Z",
@@ -5063,21 +5080,6 @@
    "teams": [
     "nfl:14",
     "nfl:21"
-   ],
-   "players": []
-  },
-  {
-   "id": "old-2026-10-02-10",
-   "time": "2026-10-02T12:00:10Z",
-   "date_only": true,
-   "league": "cfb",
-   "stat": "week_drought",
-   "text": "Utah State is 0-9 at Boise State since at least 2005. Saturday: at No. 22 Boise State.",
-   "image": null,
-   "x": "",
-   "teams": [
-    "cfb:68",
-    "cfb:328"
    ],
    "players": []
   }
