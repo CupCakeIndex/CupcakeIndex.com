@@ -142,7 +142,7 @@
     "sos": 0,
     "luck": 0
    },
-   "updated": "2026-12-28T08:53+00:00",
+   "updated": "2026-12-28T23:19+00:00",
    "modes": {
     "best": {
      "power": 0,
@@ -240,37 +240,38 @@
       12,
       13,
       14,
-      15
+      15,
+      16
      ],
      "accuracy": {
-      "games": 212,
-      "correct": 144,
-      "mae": 9.3,
+      "games": 221,
+      "correct": 151,
+      "mae": 9.4,
       "vegas_su": {
-       "games": 212,
-       "correct": 142
+       "games": 221,
+       "correct": 150
       },
       "model_su_lined": {
-       "games": 212,
-       "correct": 144
+       "games": 221,
+       "correct": 151
       },
       "ats": {
-       "games": 204,
-       "correct": 100
+       "games": 212,
+       "correct": 103
       },
       "ats_strong": {
-       "games": 57,
-       "correct": 28
+       "games": 61,
+       "correct": 29
       },
       "vegas_mae": 9.1,
-      "score_games": 214,
+      "score_games": 223,
       "score_mae": 7.3
      }
     }
    },
    "latest": {
     "season": 2026,
-    "week": 15
+    "week": 16
    },
    "factors": [
     {
@@ -312,7 +313,7 @@
     "recent": 10,
     "luck": 5
    },
-   "updated": "2026-12-22T19:53+00:00",
+   "updated": "2026-12-28T23:19+00:00",
    "modes": {
     "best": {
      "power": 60,
@@ -326,23 +327,23 @@
      "resume": 71,
      "sos": 29
     },
-    "games": 467,
+    "games": 476,
     "accuracy": {
-     "best": 0.6381156316916489,
-     "deserving": 0.6488222698072805,
-     "old_default": 0.6295503211991434,
-     "power_only": 0.6459227467811158
+     "best": 0.6365546218487395,
+     "deserving": 0.6428571428571429,
+     "old_default": 0.6323529411764706,
+     "power_only": 0.6463157894736842
     },
     "out_of_sample": {
      "trained_on": 2025,
      "tested_on": 2026,
-     "games": 212,
-     "best": 0.6037735849056604,
-     "old_default": 0.6320754716981132
+     "games": 221,
+     "best": 0.6063348416289592,
+     "old_default": 0.6380090497737556
     }
    },
    "hidden": []
   }
  },
- "updated": "2026-12-28T08:53+00:00"
+ "updated": "2026-12-28T23:19+00:00"
 }
