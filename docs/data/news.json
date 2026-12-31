@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-31T03:53:41Z",
+ "updated": "2026-12-31T12:17:26Z",
  "teams": {
-  "nfl:22": {
-   "name": "Arizona Cardinals",
-   "short": "Cardinals",
-   "lg": "nfl",
-   "id": "22",
-   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png"
-  },
   "nfl:33": {
    "name": "Baltimore Ravens",
    "short": "Ravens",
@@ -43,12 +36,26 @@
    "id": "4",
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png"
   },
+  "nfl:5": {
+   "name": "Cleveland Browns",
+   "short": "Browns",
+   "lg": "nfl",
+   "id": "5",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
+  },
   "nfl:6": {
    "name": "Dallas Cowboys",
    "short": "Cowboys",
    "lg": "nfl",
    "id": "6",
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png"
+  },
+  "nfl:7": {
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "lg": "nfl",
+   "id": "7",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png"
   },
   "nfl:8": {
    "name": "Detroit Lions",
@@ -91,13 +98,6 @@
    "lg": "nfl",
    "id": "12",
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png"
-  },
-  "nfl:13": {
-   "name": "Las Vegas Raiders",
-   "short": "Raiders",
-   "lg": "nfl",
-   "id": "13",
-   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png"
   },
   "nfl:14": {
    "name": "Los Angeles Rams",
@@ -218,6 +218,13 @@
    "id": "228",
    "logo": "https://cdn.collegefootballdata.com/logos/500/228.png"
   },
+  "cfb:38": {
+   "name": "Colorado",
+   "short": "Colorado",
+   "lg": "cfb",
+   "id": "38",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/38.png"
+  },
   "cfb:150": {
    "name": "Duke",
    "short": "Duke",
@@ -231,13 +238,6 @@
    "lg": "cfb",
    "id": "57",
    "logo": "https://cdn.collegefootballdata.com/logos/500/57.png"
-  },
-  "cfb:52": {
-   "name": "Florida State",
-   "short": "Florida State",
-   "lg": "cfb",
-   "id": "52",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/52.png"
   },
   "cfb:61": {
    "name": "Georgia",
@@ -266,13 +266,6 @@
    "lg": "cfb",
    "id": "2294",
    "logo": "https://cdn.collegefootballdata.com/logos/500/2294.png"
-  },
-  "cfb:2306": {
-   "name": "Kansas State",
-   "short": "Kansas State",
-   "lg": "cfb",
-   "id": "2306",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/2306.png"
   },
   "cfb:96": {
    "name": "Kentucky",
@@ -309,6 +302,13 @@
    "id": "2390",
    "logo": "https://cdn.collegefootballdata.com/logos/500/2390.png"
   },
+  "cfb:142": {
+   "name": "Missouri",
+   "short": "Missouri",
+   "lg": "cfb",
+   "id": "142",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/142.png"
+  },
   "cfb:158": {
    "name": "Nebraska",
    "short": "Nebraska",
@@ -323,12 +323,26 @@
    "id": "87",
    "logo": "https://cdn.collegefootballdata.com/logos/500/87.png"
   },
+  "cfb:195": {
+   "name": "Ohio",
+   "short": "Ohio",
+   "lg": "cfb",
+   "id": "195",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/195.png"
+  },
   "cfb:194": {
    "name": "Ohio State",
    "short": "Ohio State",
    "lg": "cfb",
    "id": "194",
    "logo": "https://cdn.collegefootballdata.com/logos/500/194.png"
+  },
+  "cfb:201": {
+   "name": "Oklahoma",
+   "short": "Oklahoma",
+   "lg": "cfb",
+   "id": "201",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/201.png"
   },
   "cfb:197": {
    "name": "Oklahoma State",
@@ -372,26 +386,12 @@
    "id": "2567",
    "logo": "https://cdn.collegefootballdata.com/logos/500/2567.png"
   },
-  "cfb:2579": {
-   "name": "South Carolina",
-   "short": "South Carolina",
-   "lg": "cfb",
-   "id": "2579",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/2579.png"
-  },
   "cfb:24": {
    "name": "Stanford",
    "short": "Stanford",
    "lg": "cfb",
    "id": "24",
    "logo": "https://cdn.collegefootballdata.com/logos/500/24.png"
-  },
-  "cfb:183": {
-   "name": "Syracuse",
-   "short": "Syracuse",
-   "lg": "cfb",
-   "id": "183",
-   "logo": "https://cdn.collegefootballdata.com/logos/500/183.png"
   },
   "cfb:2633": {
    "name": "Tennessee",
@@ -448,81 +448,688 @@
    "lg": "cfb",
    "id": "154",
    "logo": "https://cdn.collegefootballdata.com/logos/500/154.png"
+  },
+  "cfb:275": {
+   "name": "Wisconsin",
+   "short": "Wisconsin",
+   "lg": "cfb",
+   "id": "275",
+   "logo": "https://cdn.collegefootballdata.com/logos/500/275.png"
   }
  },
  "items": [
   {
-   "title": "Pro Bowl rosters announced: 49ers lead with 10 players",
-   "url": "https://sports.yahoo.com/nfl/articles/pro-bowl-rosters-announced-49ers-033821734.html",
+   "title": "Could Colorado football land Oregon transfer QB Dylan Raiola?",
+   "url": "https://sports.yahoo.com/college-football/articles/could-colorado-football-land-oregon-120505603.html",
    "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:38:21Z",
-   "summary": "Jaguars CB Travis Hunter, Jets OLB David Bailey and Bears QB Caleb Williams are among the first-time Pro Bowlers.",
+   "league": "cfb",
+   "published": "2026-12-31T12:05:05Z",
+   "summary": "Oregon QB Dylan Raiola has entered the portal, and Colorado needs a starter, but does his style suit the Go-Go offense?",
    "image": "",
    "teams": [
-    "nfl:30",
-    "nfl:3",
-    "nfl:25",
+    "cfb:38",
+    "cfb:2483"
+   ]
+  },
+  {
+   "title": "How Wayshawn Parker became the star of Fiesta Bowl",
+   "url": "https://sports.yahoo.com/college-football/articles/wayshawn-parker-became-star-fiesta-120333529.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T12:03:33Z",
+   "summary": "Quarterback Devon Dampier got most of the hype, but it was running back Wayshawn Parker who stole his thunder in a Fiesta Bowl victory over Miami.",
+   "image": "",
+   "teams": [
+    "cfb:2390"
+   ]
+  },
+  {
+   "title": "OU football's Cole Sullivan is next man up for Sooners' linebackers at Citrus Bowl",
+   "url": "https://sports.yahoo.com/college-football/articles/ou-footballs-cole-sullivan-next-120326989.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T12:03:26Z",
+   "summary": "OU footballand Wisconsin players enjoyed a day at Fun Spot America before Citrus Bowl preparations intensified. Here's what we learned.",
+   "image": "https://media.zenfs.com/en/the_oklahoman_natl_articles_469/14723bfa84fedab42640ff535d390e72.jpg",
+   "teams": [
+    "cfb:275",
+    "cfb:201"
+   ]
+  },
+  {
+   "title": "Every Wisconsin football player transferring ahead of Citrus Bowl",
+   "url": "https://sports.yahoo.com/college-football/articles/every-wisconsin-football-player-transferring-120230291.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T12:02:30Z",
+   "summary": "Here is who will not be playing in Wisconsin's bowl game",
+   "image": "",
+   "teams": [
+    "cfb:275"
+   ]
+  },
+  {
+   "title": "Cowboys news: Dak Prescott talks future in Dallas",
+   "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-dak-prescott-talks-120000390.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "Here is today's Dallas Cowboys news.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/8c03148f9aa11d83da66ef3090cf1bf3.jpg",
+   "teams": [
+    "nfl:6"
+   ]
+  },
+  {
+   "title": "Tennessee Titans news: Nissan Stadium bids farewell vs. Steelers",
+   "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-nissan-stadium-120000826.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "The Tennessee Titans will open the new Nissan Stadium in 2027.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/369e5f417e20e39a52cde3ebd55de80e.jpg",
+   "teams": [
+    "nfl:10",
+    "nfl:23"
+   ]
+  },
+  {
+   "title": "New York Jets News: Jason Sanders got Robbed (Pro Bowl Snub)",
+   "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-jason-sanders-120000634.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "Your daily links to the New York Jets",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/5dc99c5aa0e3d2625b963b6928021a2c.jpg",
+   "teams": [
     "nfl:20"
    ]
   },
   {
-   "title": "Dak Prescott wants to remain in Dallas despite latest team struggles, speculation: 'I'm a Cowboy'",
-   "url": "https://sports.yahoo.com/nfl/breaking-news/article/dak-prescott-wants-to-remain-in-dallas-despite-latest-team-struggles-speculation-im-a-cowboy-033625802.html",
+   "title": "Full list of Week 17 NFL picks with confidence levels",
+   "url": "https://sports.yahoo.com/nfl/articles/full-list-week-17-nfl-120000087.html",
    "source": "Yahoo Sports",
    "league": "nfl",
-   "published": "2026-12-31T03:36:25Z",
-   "summary": "Despite another statistically great season from Dak Prescott, the Cowboys keep losing and will miss the playoffs yet again.",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "David Fucillo makes picks for all 16 NFL games with levels of confidence ahead of Week 17.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/6c2d9374358ea49bea446d53a2afc1bc.jpg",
+   "teams": []
+  },
+  {
+   "title": "It doesn’t take Sherlock to deduce that the Panthers should be interested in Holmes",
+   "url": "https://sports.yahoo.com/nfl/articles/doesn-t-sherlock-deduce-panthers-120000317.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "Let’s take a closer look at one of the prospects the Panthers could select in the 2027 NFL Draft.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/e3f79baac317220e0aae8cdf11e6ba89.jpg",
+   "teams": [
+    "nfl:29"
+   ]
+  },
+  {
+   "title": "Anthony Richardson is letting the Colts off the hook",
+   "url": "https://sports.yahoo.com/nfl/articles/anthony-richardson-letting-colts-off-120000688.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "Richardson isn’t doing himself any favors in the eyes of the Colts.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/d90060e451c923c2633e27a8fa2291d4.jpg",
+   "teams": [
+    "nfl:11"
+   ]
+  },
+  {
+   "title": "2026 NFL Week 17: Hart’s Picks",
+   "url": "https://sports.yahoo.com/nfl/articles/2026-nfl-week-17-hart-120000504.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "Mile High Report’s Christopher Hart predicts the straight-up winners for every Week 17 matchup of the 2026 season.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/78629138d5a8431ebd3e6e45da8ff235.jpg",
+   "teams": []
+  },
+  {
+   "title": "Listing the top offensive tackles available in 2027 NFL free agency",
+   "url": "https://sports.yahoo.com/nfl/articles/listing-top-offensive-tackles-available-120000551.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "The top offensive guards available in free agency this offseason. Who should your team sign?",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/a69998d57e21b71b4af2ffd3649bab79.png_up.jpg",
+   "teams": []
+  },
+  {
+   "title": "Dak Prescott won't waive no-trade clause in offseason",
+   "url": "https://sports.yahoo.com/nfl/articles/dak-prescott-wont-waive-no-114116337.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:41:16Z",
+   "summary": "Cowboys can't trade Prescott, even if they get a Herschel Walker-style offer.",
    "image": "",
    "teams": [
     "nfl:6"
    ]
   },
   {
-   "title": "Lions receiver explains surprise reason why he was ‘MNF’ scratch",
-   "url": "https://sports.yahoo.com/nfl/articles/lions-receiver-explains-surprise-reason-033548294.html",
+   "title": "Kentucky Wildcats News: NFL Draft and Transfer Portal QB Watch",
+   "url": "https://sports.yahoo.com/college-football/articles/kentucky-wildcats-news-nfl-draft-114000583.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:40:00Z",
+   "summary": "Important draft decisions are coming up and who will Kentucky target at QB?",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/fb6abcbb8e2b22725f43b2f7daa9a113.jpg",
+   "teams": [
+    "cfb:96"
+   ]
+  },
+  {
+   "title": "College football best bets for Thursday’s bowls: Nebraska lands top pick vs. Florida",
+   "url": "https://sports.yahoo.com/betting/articles/college-football-best-bets-thursday-113621764.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:36:21Z",
+   "summary": "Ankle injuries to SMU's quarterback and a depleted USC secondary also shape the picks for four games.",
+   "image": "https://media.zenfs.com/en/the_big_lead_articles_114/62f39ebd140d89858cd23a94425dc56a.jpg",
+   "teams": [
+    "cfb:158",
+    "cfb:57",
+    "cfb:2567",
+    "cfb:30"
+   ]
+  },
+  {
+   "title": "Oregon State WR Jesse Legree’s portal move draws harsh reaction from Josh Pate",
+   "url": "https://sports.yahoo.com/college-football/articles/oregon-state-wr-jesse-legree-113604541.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:36:04Z",
+   "summary": "Jesse Legree had already told the country he was staying with the Oregon State Beavers, which is why his decision to enter the transfer portal went over so badly with many, including Josh Pate, on…",
+   "image": "https://media.zenfs.com/en/gridiron_heroics_307/b8badaffdbacf46fc7003df7d3c4a6c2.jpg",
+   "teams": [
+    "cfb:204"
+   ]
+  },
+  {
+   "title": "Penn State RB Quinton Martin Jr. does the unthinkable on first carry against Kentucky",
+   "url": "https://sports.yahoo.com/college-football/articles/penn-state-rb-quinton-martin-113543677.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:35:43Z",
+   "summary": "Quinton Martin Jr. had not carried the ball all afternoon when the Penn State Nittany Lions finally handed it to him in the third quarter of the Music City Bowl on Wednesday. He jumped over two…",
+   "image": "https://media.zenfs.com/en/gridiron_heroics_307/a5f4d8d02241f8b268a160c8c301d091.png",
+   "teams": [
+    "cfb:213",
+    "cfb:96"
+   ]
+  },
+  {
+   "title": "Mario Cristobal gets unflattering Brian Kelly comparison after Miami’s season ends in Fiesta Bowl",
+   "url": "https://sports.yahoo.com/college-football/articles/mario-cristobal-gets-unflattering-brian-113356372.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:33:56Z",
+   "summary": "Mario Cristobal has won 25 games over the past two seasons and still can’t get away from the same complaints about how his team plays and how he manages a game. The Miami Hurricanes’ 35-18 loss to…",
+   "image": "https://media.zenfs.com/en/gridiron_heroics_307/f5ec35e5b70b91b49e46050942713c49.jpg",
+   "teams": [
+    "cfb:2390",
+    "cfb:254"
+   ]
+  },
+  {
+   "title": "Former NFL player says Miami made one big mistake before Fiesta Bowl loss to Utah",
+   "url": "https://sports.yahoo.com/college-football/articles/former-nfl-player-says-miami-113334618.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:33:34Z",
+   "summary": "The Miami Hurricanes went into the Fiesta Bowl favored over an unbeaten team and came out of it beaten at the line of scrimmage, 35-18. Now a former NFL player is saying out loud what he thinks was…",
+   "image": "https://media.zenfs.com/en/gridiron_heroics_307/fb527a23ed32acf024330aaf8e2eaeb1.jpg",
+   "teams": [
+    "cfb:2390",
+    "cfb:254"
+   ]
+  },
+  {
+   "title": "Penn State football team’s report card vs. Kentucky in Music City Bowl",
+   "url": "https://sports.yahoo.com/college-football/articles/penn-state-football-team-report-113200008.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:32:00Z",
+   "summary": "NASHVILLE, Tenn. – Grading the Penn State football team on its 27-20 victory over Kentucky in the Music City Bowl Wednesday at Nissan Stadium: Quarterbacks B: Rocco Becht passed for one touchdown…",
+   "image": "",
+   "teams": [
+    "cfb:213",
+    "cfb:96"
+   ]
+  },
+  {
+   "title": "Penn State notes: Matt Campbell loses his composure after overturned play",
+   "url": "https://sports.yahoo.com/college-football/articles/penn-state-notes-matt-campbell-113200559.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:32:00Z",
+   "summary": "NASHVILLE, Tenn. – By the time another video review call went against Penn State in Wednesday’s Music City Bowl, coach Matt Campbell had seen enough. Campbell was livid for several minutes after…",
+   "image": "",
+   "teams": [
+    "cfb:213",
+    "cfb:96"
+   ]
+  },
+  {
+   "title": "Off-Script Ohio: Larry Johnson retires, portal preview and CFP picks",
+   "url": "https://sports.yahoo.com/college-football/articles/off-script-ohio-larry-johnson-113100959.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:31:00Z",
+   "summary": "Larry Johnson's retirement, Ohio State's portal departures and targets, CFP quarterfinal picks and more on this week's Off-Script Ohio",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/1ac9cd5b2685134b0755c6f67d7e0804.jpg",
+   "teams": [
+    "cfb:194",
+    "cfb:195"
+   ]
+  },
+  {
+   "title": "SMU vs UCLA Prediction, Pick, Sun Bowl Odds for Thursday, Dec. 31",
+   "url": "https://sports.yahoo.com/betting/articles/smu-vs-ucla-prediction-pick-113004161.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:30:04Z",
+   "summary": "Read SMU Mustangs vs UCLA Bruins prediction, pick, and odds for the Sun Bowl on Thursday, December 31.",
+   "image": "https://media.zenfs.com/en/action_network_147/5a98c59e1bc571339fb807a048f9fe9a.jpg_up.jpg",
+   "teams": [
+    "cfb:2567",
+    "cfb:26"
+   ]
+  },
+  {
+   "title": "MM 12.31: Maryland football reportedly hires Tim Banks as defensive coordinator",
+   "url": "https://sports.yahoo.com/college-football/articles/mm-12-31-maryland-football-113000503.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:30:00Z",
+   "summary": "This is the Maryland Minute, a short story followed by a roundup of Terps-related news.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/fba290c2781d0ac5e2214e82348035d0.jpg",
+   "teams": [
+    "cfb:120"
+   ]
+  },
+  {
+   "title": "Ryan Day’s 5-Star Recruit Heartbroken Over Unfulfilled Promise After Ohio State Coach Ends 13-Year Tenure: “Ripped My Heart Out”",
+   "url": "https://sports.yahoo.com/college-football/articles/ryan-day-5-star-recruit-113000715.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:30:00Z",
+   "summary": "When Marcus Fakatou committed to Ohio State, one of the biggest reasons behind his decision was the opportunity to develop under Larry Johnson. The five-star defensive lineman had watched the…",
+   "image": "https://media.zenfs.com/en/essentiallysports_articles_591/b3a8c0750e60aaf2c671e2432a6aa4be.jpg",
+   "teams": [
+    "cfb:194"
+   ]
+  },
+  {
+   "title": "Open letter to Georgia football that Kirby Smart won't want players to read",
+   "url": "https://sports.yahoo.com/college-football/articles/open-letter-georgia-football-kirby-112411069.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:24:11Z",
+   "summary": "Kirby Smart won't want Georgia reading this, but the Bulldogs are one national title away from college football dynasty status.",
+   "image": "",
+   "teams": [
+    "cfb:61"
+   ]
+  },
+  {
+   "title": "Texas A&M reportedly in the mix for standout Mercer transfer WR",
+   "url": "https://sports.yahoo.com/college-football/articles/texas-m-reportedly-mix-standout-111528480.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:15:28Z",
+   "summary": "According to a source, Texas A&M is reportedly a team to watch for Mercer transfer WR Brayden Smith.",
+   "image": "",
+   "teams": [
+    "cfb:245"
+   ]
+  },
+  {
+   "title": "OU football vs Wisconsin predictions: Will Sooners win Citrus Bowl?",
+   "url": "https://sports.yahoo.com/college-football/articles/ou-football-vs-wisconsin-predictions-111508283.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:15:08Z",
+   "summary": "OU football faces Wisconsin in the Citrus Bowl on Saturday. Here are The Oklahoman's predictions for the game.",
+   "image": "",
+   "teams": [
+    "cfb:275",
+    "cfb:201"
+   ]
+  },
+  {
+   "title": "A longer portal window and a tougher 2028 salary cap are about to cause a rush of transfers",
+   "url": "https://on3.com/news/a-longer-portal-window-and-a-tougher-2028-salary-cap-are-about-to-cause-a-rush-of-transfers/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-31T11:15:00Z",
+   "summary": "This is premium content.",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/30200012/On3-Transfer-Portal-AFI-1200x630-1.png",
+   "teams": []
+  },
+  {
+   "title": "Dalton Risner’s knee infection is a gut punch for the Bengals’ line at the worst possible time",
+   "url": "https://sports.yahoo.com/nfl/articles/dalton-risner-knee-infection-gut-111500961.html",
    "source": "Yahoo Sports",
    "league": "nfl",
-   "published": "2026-12-31T03:35:48Z",
-   "summary": "On Wednesday, Isaac TeSlaa revealed that he indeed violated team rules.",
-   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/7ae225415f57625c0ca264192b440c52.jpg",
+   "published": "2026-12-31T11:15:00Z",
+   "summary": "The Bengals’ veteran guard is dealing with a lingering knee issue that could be more serious than originally thought.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/8ffe69e6f787481d3a89e31abe670c9b.jpg",
    "teams": [
+    "nfl:4"
+   ]
+  },
+  {
+   "title": "Utah remains perfect, and this time gets its chance on the field to prove it's the best team in the country",
+   "url": "https://on3.com/news/utah-remains-perfect-and-this-time-gets-its-chance-on-the-field-to-prove-its-the-best-team-in-the-country/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-31T11:14:47Z",
+   "summary": "GLENDALE, Ariz. – Utah and Morgan Scalley never got a chance to prove that the Utes were the best team in the country the last time they were in the Fiesta Bowl. It was a different world in the…",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/31051148/2026-12-31T014232Z_553313648_MT1USATODAY30689842_RTRMADP_3_NCAA-FOOTBALL-FIESTA-BOWL-MIAMI-AT-UTAH.jpg",
+   "teams": [
+    "cfb:254"
+   ]
+  },
+  {
+   "title": "2027 NFL mock draft roundup as top half of draft order becomes clearer",
+   "url": "https://sports.yahoo.com/nfl/articles/2027-nfl-mock-draft-roundup-110843354.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:08:43Z",
+   "summary": "Here are the latest predictions of how the first round of the 2027 NFL Draft might go from experts across the web.",
+   "image": "",
+   "teams": []
+  },
+  {
+   "title": "Bengals playoff picture: Scenarios, chances for Cincinnati to win AFC North",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-playoff-picture-scenarios-chances-110831226.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:08:31Z",
+   "summary": "The Bengals can clinch the AFC North in Week 17. Here's a look at how Cincinnati can get the job done.",
+   "image": "",
+   "teams": [
+    "nfl:4"
+   ]
+  },
+  {
+   "title": "Rocky Beers praises Jason Witten's offense ahead of Citrus Bowl",
+   "url": "https://sports.yahoo.com/college-football/articles/rocky-beers-praises-jason-wittens-110723746.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:07:23Z",
+   "summary": "OU offensive coordinator Jason Witten is implementing his offense and outgoing star Rocky Beers likes what he sees.",
+   "image": "",
+   "teams": []
+  },
+  {
+   "title": "Florida vs. Nebraska in ReliaQuest Bowl: Time, TV channel, streaming",
+   "url": "https://sports.yahoo.com/college-football/articles/florida-vs-nebraska-reliaquest-bowl-110709941.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:07:09Z",
+   "summary": "Here's everything you need to know in order to follow Florida fooball's ReliaQuest Bowl matchup against the Nebraska Cornhuskers on New Year's Eve.",
+   "image": "",
+   "teams": [
+    "cfb:158",
+    "cfb:57"
+   ]
+  },
+  {
+   "title": "Baylor hired Jeff Traylor to turn its program around. Is he coaching Bears in the Texas Bowl?",
+   "url": "https://sports.yahoo.com/college-football/articles/baylor-hired-jeff-traylor-turn-110653886.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:06:53Z",
+   "summary": "Jeff Traylor was hired earlier this month as Baylor football’s next head coach. Is he coaching the Bears in the Texas Bowl against Missouri?",
+   "image": "",
+   "teams": [
+    "cfb:142",
+    "cfb:239",
+    "cfb:251"
+   ]
+  },
+  {
+   "title": "Where to watch Notre Dame vs. Iowa Friday: Time, TV for Cotton Bowl",
+   "url": "https://sports.yahoo.com/college-football/articles/where-watch-notre-dame-vs-110602614.html",
+   "source": "Yahoo Sports",
+   "league": "cfb",
+   "published": "2026-12-31T11:06:02Z",
+   "summary": "Here's how to watch Notre Dame versus Iowa in the Cotton Bowl during the College Football Playoff quarterfinals.",
+   "image": "",
+   "teams": [
+    "cfb:87",
+    "cfb:2294"
+   ]
+  },
+  {
+   "title": "Lions fans get their wish, with Caleb Williams and Jared Goff both in the Pro Bowl",
+   "url": "https://sports.yahoo.com/nfl/articles/lions-fans-wish-caleb-williams-110310158.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:03:10Z",
+   "summary": "The Lions wanted Williams to make the Pro Bowl for its negative impact on the Bears' salary cap. They got their wish, and also got to see Jared Goff selected.",
+   "image": "",
+   "teams": [
+    "nfl:3",
     "nfl:8"
    ]
   },
   {
-   "title": "Miami football’s Marquise Lightfoot drops Devon Dampier with epic Fiesta Bowl strip sack",
-   "url": "https://sports.yahoo.com/college-football/articles/miami-football-marquise-lightfoot-drops-032651235.html",
+   "title": "What channel is Bengals vs. Ravens on today? Time, schedule to watch Thursday Night Football",
+   "url": "https://sports.yahoo.com/nfl/articles/channel-bengals-vs-ravens-today-110251367.html",
    "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T03:26:51Z",
-   "summary": "Miami football defensive end Marquise Lightfoot just pulled off a strip-sack against Utah Utes quarterback Devon Dampier in Wednesday’s Fiesta Bowl matchup . With the score tied at 7-7 and a little…",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/c0aa5a9d84bb8616a74bdccb3ce9e638.jpg_up.jpg",
+   "league": "nfl",
+   "published": "2026-12-31T11:02:51Z",
+   "summary": "Joe Burrow and the Bengals can win the division on New Year's Eve. Here's the channel, time and streaming info for the Bengals vs. Ravens game.",
+   "image": "",
    "teams": [
-    "cfb:254",
+    "nfl:4",
+    "nfl:33"
+   ]
+  },
+  {
+   "title": "Is there a Thursday Night Football game tonight on New Year's Eve? NFL Week 17 schedule",
+   "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-game-tonight-110236161.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:02:36Z",
+   "summary": "The NFL schedule continues to dominate the holiday season. Does that mean there is a Thursday Night Football game tonight on New Year's Eve?",
+   "image": "",
+   "teams": []
+  },
+  {
+   "title": "Bengals vs. Ravens Week 17 news and pregame discussion",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-ravens-week-17-110000310.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:00:00Z",
+   "summary": "Time to shine in the last game of 2026.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/9e91c06ddd97eae931688a5f04e62ba1.jpg",
+   "teams": [
+    "nfl:4",
+    "nfl:33"
+   ]
+  },
+  {
+   "title": "The Bear’s Den: Four Bears elected to the Pro-Bowl, plus much more",
+   "url": "https://sports.yahoo.com/nfl/articles/bear-den-four-bears-elected-110000272.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:00:00Z",
+   "summary": "Caleb Williams, Joe Thuney, Darnell Wright and Jeffery Simmons were honored by the players and fans with Pro-Bowl nods",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/f340d401d92be2fb585a64feea03b93d.jpg",
+   "teams": [
+    "nfl:3"
+   ]
+  },
+  {
+   "title": "Cleveland Browns news: Who doesn’t love a feisty HC in a playoff race?",
+   "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-doesn-t-110000025.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:00:00Z",
+   "summary": "The latest Cleveland Browns news and notes from around the NFL in the December 31 edition of the Daily Dawg Chow.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/02adc960cc1232ba46fb833b60e7adb2.jpg",
+   "teams": [
+    "nfl:5"
+   ]
+  },
+  {
+   "title": "Six Broncos earn 2027 Pro Bowl accolades",
+   "url": "https://sports.yahoo.com/nfl/articles/six-broncos-earn-2027-pro-110000899.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:00:00Z",
+   "summary": "The NFL announced their 2027 Pro Bowlers last evening. Six Denver Broncos made the list, two of them being first-time recipients of the accolade.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/555d6025355183f7573f4bba420b459e.jpg",
+   "teams": [
+    "nfl:7"
+   ]
+  },
+  {
+   "title": "Ravens rule out Kyle Hamilton, 3 other starters vs. Bengals",
+   "url": "https://sports.yahoo.com/nfl/articles/ravens-rule-kyle-hamilton-3-110000544.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:00:00Z",
+   "summary": "The Ravens will be without arguably their best player not named Lamar Jackson on Thursday night against the Bengals.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/f41cbc60bbd0345ce3585c4b7d81c009.jpg",
+   "teams": [
+    "nfl:4",
+    "nfl:33"
+   ]
+  },
+  {
+   "title": "NFL Week 17 picks: Rams stay alive in playoff chase; Bears beat Lions",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-week-17-picks-rams-110000024.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:00:00Z",
+   "summary": "Sam Farmer makes his picks and predictions for Week 17 of the NFL season, with the Rams staying alive in the NFC playoff race.",
+   "image": "https://media.zenfs.com/en/la_times_articles_853/401609c6bd043cb95a920225c9fc82ff.jpg_up.jpg",
+   "teams": [
+    "nfl:3",
+    "nfl:8",
+    "nfl:14"
+   ]
+  },
+  {
+   "title": "NY Giants news: Interest in Aaron Rodgers, Greg Newsome back to practice, more",
+   "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-interest-aaron-110000758.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T11:00:00Z",
+   "summary": "New York Giants headlines for Thursday",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/d44ce3e9417cd952adc0ebc713e5cd34.jpg",
+   "teams": [
+    "nfl:19"
+   ]
+  },
+  {
+   "title": "Four Jaguars named to 2027 Pro Bowl roster",
+   "url": "https://sports.yahoo.com/nfl/articles/four-jaguars-named-2027-pro-105927789.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-31T10:59:27Z",
+   "summary": "Jessie Bates III, Travis Hunter, Parker Washington and Ross Matiscik earn recognition after impressive 2026 campaigns.",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/6be5cbe0b9e5432c8836c409b86049b6.jpg",
+   "teams": [
+    "nfl:30"
+   ]
+  },
+  {
+   "title": "CBS marks 58-year Sun Bowl tradition as No. 15 UCLA meets depleted SMU on New Year's Eve: Odds, prediction",
+   "url": "https://www.cbssports.com/betting/news/cbs-marks-58-year-sun-bowl-tradition-as-no-15-ucla-meets-depleted-smu-on-new-years-eve-odds-prediction/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-31T10:14:14Z",
+   "summary": "Quarterback Kevin Jennings is questionable for the Mustangs, who will be without several top offensive weapons regardless vs. the solidly favored Bruins on Thursday",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/04/042bdf85-c72f-4df6-a2c7-63e7f47775c6/kevin-jennings-smu.jpg",
+   "teams": [
+    "cfb:2567",
+    "cfb:26"
+   ]
+  },
+  {
+   "title": "Spider-Man, meet Black Panther: Utah's dynamic duo powers unbeaten Utes into CFP semifinals",
+   "url": "https://www.cbssports.com/college-football/news/utah-dynamic-duo-devon-dampier-wayshawn-parker-cfp-semifinals/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-31T07:14:12Z",
+   "summary": "Devon Dampier and Wayshawn Parker were superheroes in Utah's Fiesta Bowl win over Miami",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/31/82268e86-3a74-40a7-bfb4-81b458c8101a/utah.jpg",
+   "teams": [
+    "cfb:2390",
+    "cfb:254"
+   ]
+  },
+  {
+   "title": "What's next for Miami? Hurricanes enter pivotal offseason facing QB questions after CFP collapse",
+   "url": "https://www.cbssports.com/college-football/news/miami-whats-next-college-football-playoff-loss-utah/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-31T04:52:17Z",
+   "summary": "Resolving Darian Mensah's future, shoring up a vulnerable secondary and fixing second-half execution will determine whether Mario Cristobal's squad can bounce back in 2027",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/31/c1de2bde-73af-4ec4-b061-962b1c94c942/mensah-cristobal.png",
+   "teams": [
     "cfb:2390"
    ]
   },
   {
-   "title": "Brock Bowers, 5 Las Vegas Raiders make 2027 Pro Bowl",
-   "url": "https://sports.yahoo.com/nfl/articles/brock-bowers-5-las-vegas-032405385.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:24:05Z",
-   "summary": "The Silver and Black’s most selections since 2022",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/9074fef8f04cbdfc22c9dfa04f11c4bf.jpg",
-   "teams": [
-    "nfl:13"
-   ]
+   "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for quarterfinal games",
+   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-quarterfinal-round-2026/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-31T04:32:53Z",
+   "summary": "A closer look at every game from the College Football Playoff's quarterfinal round",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/30/2bc9b724-90b3-4495-84b4-8aa7a33b7915/texas-ole-miss-picks-1.jpg",
+   "teams": []
   },
   {
-   "title": "Miami vs. Utah: Live updates, stats and score from Fiesta Bowl",
-   "url": "https://sports.yahoo.com/college-football/articles/miami-vs-utah-live-updates-000003334.html",
-   "source": "Yahoo Sports",
+   "title": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
+   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
+   "source": "CBS Sports",
    "league": "cfb",
-   "published": "2026-12-31T03:22:53Z",
+   "published": "2026-12-31T04:25:15Z",
+   "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
+   "image": "https://sportshub.cbsistatic.com/i/2024/12/08/bb73d4e7-169e-4278-a547-8dd97510f95f/cfp-logo.png",
+   "teams": []
+  },
+  {
+   "title": "2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals",
+   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-31T04:21:07Z",
+   "summary": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/03/da84a4fd-d327-4732-b8ba-e3c7bab030a7/cfp-pylon.png",
+   "teams": []
+  },
+  {
+   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "league": "cfb",
+   "published": "2026-12-31T04:13:28Z",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
+   "teams": []
+  },
+  {
+   "title": "Utah advances to CFP semifinals with emphatic 35-18 win over Miami in Fiesta Bowl",
+   "url": "https://on3.com/news/miami-vs-utah-live-updates-score-for-fiesta-bowl-college-football-playoff-quarterfinals/",
+   "source": "On3",
+   "league": "cfb",
+   "published": "2026-12-31T04:13:09Z",
    "summary": "No. 7 Miami and No. 2 Utah are set to do battle in the Fiesta Bowl, home of the first College Football Playoff quarterfinal in 2026. The Hurricanes are coming off a 35-33 double OT victory over…",
-   "image": "https://media.zenfs.com/en/on3_football_473/83e77dde2f5fe0b8d87bbeb1fbbde7e9.png_up.jpg",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/30162853/Fiesta-Bowl-AFI.png",
    "teams": [
     "cfb:2390",
     "cfb:2641",
@@ -530,522 +1137,113 @@
    ]
   },
   {
-   "title": "John Harbaugh calls idea that Cam Skattebo was benched ‘complete BS’",
-   "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-calls-idea-cam-032153132.html",
-   "source": "Yahoo Sports",
+   "title": "2027 Pro Bowl rosters: 49ers and Bengals lead the way with a whopping 17 players combined",
+   "url": "https://www.cbssports.com/nfl/news/2027-pro-bowl-rosters-49ers-bills-lead-the-way-16-players-combined/",
+   "source": "CBS Sports",
    "league": "nfl",
-   "published": "2026-12-31T03:21:53Z",
-   "summary": "“There was no benching, that’s complete BS,’’ an irritated John Harbaugh said Wednesday, regarding the turmoil surrounding Cam Skattebo this week.",
-   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/f1722f623772f588c3575cb0eba285f1.jpg",
-   "teams": []
-  },
-  {
-   "title": "NFL Pro Bowl rosters revealed: Caleb Williams, Jared Goff make NFC cut, Joe Burrow named starter in AFC",
-   "url": "https://sports.yahoo.com/nfl/breaking-news/article/nfl-pro-bowl-rosters-revealed-caleb-williams-jared-goff-make-nfc-cut-joe-burrow-named-starter-in-afc-032047299.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:20:47Z",
-   "summary": "The Pro Bowl as a competition is defunct. But the best players from each conference continue to be honored.",
-   "image": "",
-   "teams": []
-  },
-  {
-   "title": "Colts RB Jonathan Taylor named to fourth career Pro Bowl",
-   "url": "https://sports.yahoo.com/nfl/articles/colts-rb-jonathan-taylor-named-032000092.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:20:00Z",
-   "summary": "Taylor earns his third consecutive Pro Bowl selection following another productive season in Indianapolis.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/4c1e4fb2fa4fa852fb54af9e34e0835e.jpg",
+   "published": "2026-12-31T04:02:36Z",
+   "summary": "The full rosters for the 2027 Pro Bowl were revealed Wednesday",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/10/4e79eaaf-7dcd-4f12-9fa1-22a902878ef9/brock-purdy-christian-mccaffrey.jpg",
    "teams": [
-    "nfl:11"
-   ]
-  },
-  {
-   "title": "Bears have four 2027 Pro Bowlers in Williams, Simmons, Wright, Thuney",
-   "url": "https://sports.yahoo.com/nfl/articles/bears-four-2027-pro-bowlers-031827949.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:18:27Z",
-   "summary": "The Bears have four Pro Bowlers on this year’s NFC roster, writes @jacobinfante24.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/a4a6210db23e08036bd77e8892db0b7d.jpg",
-   "teams": [
-    "nfl:3"
-   ]
-  },
-  {
-   "title": "Pro Bowl roster revealed: Seahawks get 5 onto NFC roster, with one huge snub",
-   "url": "https://sports.yahoo.com/nfl/articles/pro-bowl-roster-revealed-seahawks-031808453.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:18:08Z",
-   "summary": "The Seahawks have several Pro Bowl players, but their leader in sacks is not one of them (again).",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/ed8187745208289edf9d56fdf8b11cc9.jpg",
-   "teams": [
-    "nfl:26"
-   ]
-  },
-  {
-   "title": "Two Steelers named Pro Bowl selections",
-   "url": "https://sports.yahoo.com/nfl/articles/two-steelers-named-pro-bowl-031433815.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:14:33Z",
-   "summary": "Two Steelers named Pro Bowlers.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/f56b2874870ddfad6cdc61fd5abad18e.jpg",
-   "teams": [
-    "nfl:23"
-   ]
-  },
-  {
-   "title": "Dallas Cowboys officially have 3 Pro Bowl selections",
-   "url": "https://sports.yahoo.com/nfl/articles/dallas-cowboys-officially-3-pro-031243285.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:12:43Z",
-   "summary": "The Dallas Cowboys officially have 3 Pro Bowlers",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/54c3a8e3387e74f151ff3ccea93e5ac2.jpg",
-   "teams": [
-    "nfl:6"
+    "nfl:4",
+    "nfl:25"
    ]
   },
   {
    "title": "John Harbaugh: \"Complete BS\" to say Cam Skattebo was benched after sideline incident",
-   "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-complete-bs-cam-031152887.html",
-   "source": "Yahoo Sports",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-complete-bs-to-say-cam-skattebo-was-benched-after-sideline-incident",
+   "source": "Pro Football Talk",
    "league": "nfl",
    "published": "2026-12-31T03:11:52Z",
    "summary": "Giants coach John Harbaugh continues to deny any connection between a Monday night sideline conversation with running back Cam Skattebo and Skattebo's limited usage over the balance of the game…",
-   "image": "",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/75ba7b5/2147483647/strip/false/crop/6192x3483+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffa%2Fd3%2F7a57231a499f999cc9dd4c5c6b49%2F2026-12-29t042446z-1163215973-mt1usatoday30675724-rtrmadp-3-nfl-new-york-giants-at-detroit-lions.jpg",
    "teams": [
     "nfl:19",
     "nfl:8"
    ]
   },
   {
-   "title": "Patriots have no players named to 2027 Pro Bowl",
-   "url": "https://sports.yahoo.com/nfl/articles/patriots-no-players-named-2027-030822574.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:08:22Z",
-   "summary": "The league announced the Pro Bowl rosters on Wednesday.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/cf581eb8ea3baebd5e81f51d4960f436.jpg",
-   "teams": [
-    "nfl:17"
-   ]
-  },
-  {
-   "title": "Iowa toppled Tennessee on the road, but Notre Dame juggernaut is a different beast",
-   "url": "https://sports.yahoo.com/college-football/articles/iowa-toppled-tennessee-road-notre-030807020.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T03:08:07Z",
-   "summary": "The first New Year’s Day quarterfinal of the College Football Playoff pits a traditional college football powerhouse against a team that just got its first CFP win. No. 11 Iowa will take on No. 3…",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/b57359d80b8f6aa1d75395eba8046df2.jpg_up.jpg",
-   "teams": [
-    "cfb:87",
-    "cfb:2633",
-    "cfb:2294"
-   ]
-  },
-  {
-   "title": "Trey McBride and Budda Baker selected to 2026 Pro Bowl",
-   "url": "https://sports.yahoo.com/nfl/articles/trey-mcbride-budda-baker-selected-030656315.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:06:56Z",
-   "summary": "The Cardinals tight end and safety were both named to the 2026 Pro Bowl.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/3d5373688f202e9acd18c9499f834592.jpg",
-   "teams": [
-    "nfl:22"
-   ]
-  },
-  {
-   "title": "What FSU Fans Should Watch For in Future Coach During UGA's CFP Run",
-   "url": "https://sports.yahoo.com/college-football/articles/fsu-fans-watch-future-coach-030647218.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T03:06:47Z",
-   "summary": "Glenn Schumann accepted the head coaching job at Florida State in November, but he remains with No. 1 Georgia, directing their dominant defense during their College Football Playoff run.",
-   "image": "",
-   "teams": [
-    "cfb:52",
-    "cfb:61"
-   ]
-  },
-  {
-   "title": "Illinois Football's 5th Leading Receiver Pledges Return for 2027",
-   "url": "https://sports.yahoo.com/college-football/articles/illinois-footballs-5th-leading-receiver-030545331.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T03:05:45Z",
-   "summary": "The Illinois Fighting Illini are expecting a return from a running back turned tight end who showed promise in 2026.",
-   "image": "https://media.zenfs.com/en/roundtable_sports_illinois_985/71572b687bb115b4f2ea1e8f1c790d2c.jpg",
-   "teams": [
-    "cfb:356"
-   ]
-  },
-  {
-   "title": "Trent McDuffie, Nate Landman among Rams' Pro Bowl selections",
-   "url": "https://sports.yahoo.com/nfl/articles/trent-mcduffie-nate-landman-among-030107935.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:01:07Z",
-   "summary": "Rams cornerback Trent McDuffie, linebacker Nate Landman and edge rusher Myles Garrett were voted to the Pro Bowl, the NFL announced Wednesday.",
-   "image": "https://media.zenfs.com/en/la_times_articles_853/0b917ef35a46fbb66abc12ce014c0c4f.jpg",
-   "teams": [
-    "nfl:14"
-   ]
-  },
-  {
-   "title": "Aaron Donald’s historic Pro Bowl streak ends as 3 Rams earn honors and 2 get snubbed",
-   "url": "https://sports.yahoo.com/nfl/articles/aaron-donald-historic-pro-bowl-030100608.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:01:00Z",
-   "summary": "For the first time in his illustrious NFL career, Aaron Donald won’t add another Pro Bowl selection to his résumé. The Rams had three players named to the 2026 Pro...",
-   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/0781ea51ceb86c1147bdd69f10503906.jpg",
-   "teams": [
-    "nfl:14"
-   ]
-  },
-  {
-   "title": "5 Detroit Lions make the 2027 Pro Bowl roster",
-   "url": "https://sports.yahoo.com/nfl/articles/5-detroit-lions-2027-pro-030023199.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:00:23Z",
-   "summary": "Five Detroit Lions players have been named to the 2027 Pro Bowl roster.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/82164dda5610e73b87b241e59cc6595b.jpg",
-   "teams": [
-    "nfl:8"
-   ]
-  },
-  {
-   "title": "Raiders land five Pro Bowl selections, but snub stands out",
-   "url": "https://sports.yahoo.com/nfl/articles/raiders-land-five-pro-bowl-030000380.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T03:00:00Z",
-   "summary": "The Raiders landed five Pro Bowl selections on Wednesday, but a glaring omission kept the announcement from being an outright celebration. Linebacker Nakobe Dean, whose 161 tackles lead the NFL,...",
-   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/b7c43189eaf36a25afa32b592856b642.jpg",
-   "teams": [
-    "nfl:13"
-   ]
-  },
-  {
-   "title": "Dabo Swinney Was Embarrassed by Clemson and Stays Quiet on Staff",
-   "url": "https://sports.yahoo.com/college-football/articles/dabo-swinney-embarrassed-clemson-stays-025924825.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:59:24Z",
-   "summary": "Dabo Swinney said he was really embarrassed after Clemson lost the Pop-Tarts Bowl 44-21 to Oklahoma State, per Sports Illustrated. The Tigers finished 8-5, and a third straight season ended for them…",
-   "image": "https://media.zenfs.com/en/futbol_chronicle_671/f12fcfa0cd77abc86dfd6715bb7abcc1.jpg",
-   "teams": [
-    "cfb:197",
-    "cfb:228"
-   ]
-  },
-  {
-   "title": "Rose Bowl game still on-schedule despite impending storm: What you need to know about parking, transportation to the \"Grandaddy of Them All\"",
-   "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-game-still-schedule-025531837.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:55:31Z",
-   "summary": "El Niño may have already rained on the Rose Parade, but the Big Game is still on-track as scheduled.",
-   "image": "https://media.zenfs.com/en/the_sporting_tribune_articles_423/ea0de1d953bb252bfa47802e79d52f59.jpg",
-   "teams": []
-  },
-  {
-   "title": "Miami QB Darian Mensah frustrated on sideline vs. Utah in CFP quarterfinal",
-   "url": "https://sports.yahoo.com/college-football/articles/miami-qb-darian-mensah-frustrated-025457785.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:54:57Z",
-   "summary": "Mensah's one incompletion in the first half was a bobbled ball that turned into an interception",
-   "image": "",
-   "teams": [
-    "cfb:2390",
-    "cfb:254"
-   ]
-  },
-  {
-   "title": "Miami Hurricanes finally break post-Halloween opening drive scoring drought vs. Utah",
-   "url": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-finally-break-post-025125331.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:51:25Z",
-   "summary": "Mario Cristobal and the No. 7 Miami Hurricanes finally ended a scoring drought on opening drives during their matchup against the No. 2 Utah Utes in the College Football Playoff quarterfinals on…",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/b69829ba2d65a86689009c654ed5c0bb.jpg_up.jpg",
-   "teams": [
-    "cfb:2390",
-    "cfb:254"
-   ]
-  },
-  {
-   "title": "No one can stop Utah’s Wayshawn Parker on 85-yard Fiesta Bowl TD vs. Miami",
-   "url": "https://sports.yahoo.com/college-football/articles/no-one-stop-utah-wayshawn-025029390.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:50:29Z",
-   "summary": "Utah running back Wayshawn Parker delivered one of the biggest plays of the Fiesta Bowl with an incredible 85-yard touchdown run against Miami. Parker broke multiple tackles and looked like Marshawn…",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/3b12c47d918f091e359bcd7fbcbccc90.jpg_up.jpg",
-   "teams": [
-    "cfb:2390",
-    "cfb:254"
-   ]
-  },
-  {
-   "title": "Day off for Jaxon Smith-Njigba Wednesday",
-   "url": "https://sports.yahoo.com/nfl/articles/day-off-jaxon-smith-njigba-024818318.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T02:48:18Z",
-   "summary": "Seattle Seahawks WR Jaxon Smith-Njigba sitting out Wednesday's practice",
-   "image": "",
-   "teams": [
-    "nfl:26"
-   ]
-  },
-  {
    "title": "Geno Smith on Milton Williams' low hit: There's no place in the game for that",
-   "url": "https://sports.yahoo.com/nfl/articles/geno-smith-milton-williams-low-024741693.html",
-   "source": "Yahoo Sports",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-on-milton-williams-low-hit-theres-no-place-in-the-game-for-that",
+   "source": "Pro Football Talk",
    "league": "nfl",
    "published": "2026-12-31T02:47:41Z",
    "summary": "Patriots defensive tackle Milton Williams insists he isn't a dirty player.",
-   "image": "",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/f0755a7/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F46%2F72%2F1d946dbc42c79baba3a2848d0d00%2F2311415695.jpg",
    "teams": [
     "nfl:17"
-   ]
-  },
-  {
-   "title": "How UCLA Can Boost Nico Iamaleava, Big Ten Title Chances Through This Portal Coup",
-   "url": "https://sports.yahoo.com/college-football/articles/ucla-boost-nico-iamaleava-big-024724502.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:47:24Z",
-   "summary": "UCLA football quarterback Nico Iamaleava and coach Bob Chesney could visualize championship hardware if the Bruins land this talent. The post How UCLA Can Boost Nico Iamaleava, Big Ten Title Chances…",
-   "image": "https://media.zenfs.com/en/heavy_214/9d0cc2bd63959ab96564bd0ee01fb74b.jpg",
-   "teams": [
-    "cfb:26"
-   ]
-  },
-  {
-   "title": "3 keys to a Bengals victory vs. the Ravens on New Year’s Eve",
-   "url": "https://sports.yahoo.com/nfl/articles/3-keys-bengals-victory-vs-024639709.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T02:46:39Z",
-   "summary": "Can the Bengals run the ball efficiently on the Ravens top 10 rushing defense this week?",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/b589a6267bf17cb1df5288c120558b15.jpg",
-   "teams": [
-    "nfl:4",
-    "nfl:33"
-   ]
-  },
-  {
-   "title": "New Intel on Miami’s Interest in Top Transfer WR Legree",
-   "url": "https://sports.yahoo.com/college-football/articles/intel-miami-interest-top-transfer-024607622.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:46:07Z",
-   "summary": "There was an obvious connection to draw between the Miami Hurricanes and Oregon State wide receiver Jesse Legree once word surfaced on Wednesday that the latter planned to enter the transfer…",
-   "image": "https://media.zenfs.com/en/heavy_214/deb031f7ebea1c4c61e8743bea6418e6.jpg",
-   "teams": [
-    "cfb:2390",
-    "cfb:204"
-   ]
-  },
-  {
-   "title": "Five Star Buckeyes Recruit 'Surprised' By Change at Defensive Line",
-   "url": "https://sports.yahoo.com/college-football/articles/five-star-buckeyes-recruit-surprised-024513906.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:45:13Z",
-   "summary": "Top Ohio State recruit Marcus Fakatou was caught by surprise at the news that Larry Johnson was stepping down.",
-   "image": "",
-   "teams": [
-    "cfb:194"
    ]
   },
   {
    "title": "Maryland to hire Auburn co-DC Tim Banks as new defensive coordinator",
-   "url": "https://sports.yahoo.com/college-football/articles/report-maryland-hire-auburn-dc-024303834.html",
-   "source": "Yahoo Sports",
+   "url": "https://on3.com/news/maryland-to-hire-auburn-dc-tim-banks-as-new-defensive-coordinator/",
+   "source": "On3",
    "league": "cfb",
    "published": "2026-12-31T02:43:03Z",
    "summary": "Maryland is set to hire Auburn co-DC Tim Banks as their new defensive coordinator, according to On3’s Pete Nakos. Banks spent one season on The Plains under head coach Alex Golesh. Now, Banks…",
-   "image": "https://media.zenfs.com/en/on3_football_473/cf1dc2dca559f96b12996e0f101aee56.jpg_up.jpg",
+   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/29112248/banks.jpg",
    "teams": [
     "cfb:120",
     "cfb:2"
    ]
   },
   {
-   "title": "Ohio State Set to Poach Indiana Coach",
-   "url": "https://sports.yahoo.com/college-football/articles/ohio-state-set-poach-indiana-023830150.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:38:30Z",
-   "summary": "The Ohio State Buckeyes may have needed only a few hours to find Larry Johnson’s successor.Ohio State is targeting Indiana defensive ends coach Buddha Williams to fill its defensive line vacancy…",
-   "image": "https://media.zenfs.com/en/heavy_214/1962609d78c12a100458d9f475f678f0.jpg",
-   "teams": [
-    "cfb:194",
-    "cfb:84"
-   ]
-  },
-  {
-   "title": "Three Keys to Notre Dame Winning the Cotton Bowl",
-   "url": "https://sports.yahoo.com/college-football/articles/three-keys-notre-dame-winning-023633356.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:36:33Z",
-   "summary": "Here are five matchups I’m watching this Friday in Arlington.",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/7c21fe0f612f8646cc63c179d9898747.jpg",
-   "teams": [
-    "cfb:87"
-   ]
-  },
-  {
-   "title": "Peach Bowl Reality: BYU Has Nothing to Lose — And Georgia? Everything",
-   "url": "https://sports.yahoo.com/college-football/articles/peach-bowl-reality-byu-nothing-023225440.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:32:25Z",
-   "summary": "BYU is set to play its second New Year’s Day bowl game in program history. The 1997 Cotton Bowl against Kansas State was its first. The 2027 Peach Bowl, also known as a College Football Playoff…",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/fe5c7739b6dc81e16105e22e1ea550f3.jpg",
-   "teams": [
-    "cfb:2306",
-    "cfb:61",
-    "cfb:252"
-   ]
-  },
-  {
-   "title": "Full practice for Matthew Stafford Wednesday",
-   "url": "https://sports.yahoo.com/nfl/articles/full-practice-matthew-stafford-wednesday-022643311.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-31T02:26:43Z",
-   "summary": "Los Angeles Rams QB Matthew Stafford fully practices Wednesday",
-   "image": "",
-   "teams": [
-    "nfl:14"
-   ]
-  },
-  {
-   "title": "Duke defensive stalwart enters transfer portal",
-   "url": "https://sports.yahoo.com/college-football/articles/duke-defensive-stalwart-enters-transfer-022556218.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:25:56Z",
-   "summary": "Duke safety DaShawn Stone is entering the NCAA Transfer Portal, On3’s Hayes Fawcett reported Wednesday. The redshirt defensive back leaves the Blue Devils after three seasons as a core contributor…",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/32b2777426a2d789483f6f47c771efdc.jpg_up.jpg",
-   "teams": [
-    "cfb:150"
-   ]
-  },
-  {
    "title": "Packers-Bears averaged 30.3 million in early Christmas window",
-   "url": "https://sports.yahoo.com/nfl/articles/packers-bears-averaged-30-3-022257216.html",
-   "source": "Yahoo Sports",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-bears-averaged-30-3-million-in-early-christmas-window",
+   "source": "Pro Football Talk",
    "league": "nfl",
    "published": "2026-12-31T02:22:57Z",
    "summary": "The first game on Christmas Day didn't do as well as the second one.",
-   "image": "",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/dbb9e6c/2147483647/strip/false/crop/6584x3704+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F09%2F34cb6d154c0e989b891e176bf230%2F2311362251.jpg",
    "teams": [
     "nfl:9",
     "nfl:3"
    ]
   },
   {
-   "title": "All-American Jesse Legree hits transfer portal months after re-committing to Oregon State",
-   "url": "https://sports.yahoo.com/college-football/articles/american-jesse-legree-hits-transfer-021828938.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:18:28Z",
-   "summary": "Legree is expected to be one of the biggest stars in the portal.",
-   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/86197f250b372a9b5af375a32bdf5172.jpg",
-   "teams": [
-    "cfb:204"
-   ]
-  },
-  {
-   "title": "Rose Bowl Game ticket prices drop 50%: Weather to blame?",
-   "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-game-ticket-prices-021603029.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:16:03Z",
-   "summary": "The Rose Bowl Game remains on track to be played Jan. 1, despite weather concerns leading to the postponement of the Rose Parade.",
-   "image": "",
+   "title": "George Pickens fine gets the attention of Micah Parsons",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-fine-gets-the-attention-of-micah-parsons",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-31T02:07:31Z",
+   "summary": "Parsons relents in his reasoning for not talking to reporters.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/a863088/2147483647/strip/false/crop/5603x3152+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fc6%2Fad3affde450bbaa4a2704712436b%2F2311361964.jpg",
    "teams": []
   },
   {
-   "title": "John Harbaugh makes definitive call on Giants’ QB situation heading into Cowboys clash",
-   "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-makes-definitive-call-021513585.html",
-   "source": "Yahoo Sports",
+   "title": "WR CeeDee Lamb did not practice Wednesday; DT Quinnen Williams limited",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-ceedee-lamb-did-not-practice-wednesday-dt-quinnen-williams-limited",
+   "source": "Pro Football Talk",
    "league": "nfl",
-   "published": "2026-12-31T02:15:13Z",
-   "summary": "This is not normal.",
-   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/daf22a030729b5950accd3ffea0456bd.jpg",
+   "published": "2026-12-31T01:57:59Z",
+   "summary": "Wide receiver CeeDee Lamb had a chance to give the Cowboys a 31-30 lead with 3:03 left, but the ball popped out of his arms when he hit his head on the turf.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/ea30062/2147483647/strip/false/crop/5953x3349+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F20%2F58%2F68fae8f240709487aada18d9dbc7%2F2312227363.jpg",
    "teams": [
-    "nfl:6",
-    "nfl:19"
+    "nfl:6"
    ]
   },
   {
-   "title": "BYU arrived in Atlanta on Wednesday as a huge underdog, and the Cougars are savoring that role vs. No. 1 Georgia",
-   "url": "https://sports.yahoo.com/college-football/articles/byu-arrived-atlanta-wednesday-huge-021218586.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:12:18Z",
-   "summary": "Cougars arrive in Atlanta a little shorthanded, but ready to take on No. 1 Georgia as a decided underdog in Friday's Peach Bowl",
-   "image": "https://media.zenfs.com/en/deseret_news_992/2cb5579ece7219d5bd5b8f273e91e61a.jpg_up.jpg",
+   "title": "Bill-Broncos Christmas game sets streaming record with 36 million viewers",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-broncos-christmas-game-sets-streaming-record-with-36-million-viewers",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-31T01:51:24Z",
+   "summary": "A strong slate of Christmas games resulted in very strong Christmas audiences.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/88afc79/2147483647/strip/false/crop/8256x4644+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fc9%2F9401804e4ff0ab36b1a0dabc2863%2F2311106652.jpg",
    "teams": [
-    "cfb:61",
-    "cfb:252"
+    "nfl:7"
    ]
   },
   {
-   "title": "BYU vs. Georgia results according to College Football 27",
-   "url": "https://sports.yahoo.com/college-football/articles/byu-vs-georgia-results-according-020839295.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:08:39Z",
-   "summary": "We’ve got the BYU vs. Georgia Chik-Fil-A Peach B0wl results according to College Football 27 . The College Football playoffs enter the Quarterfinals, and the final eight teams will fight to make it…",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/bda312f7849816eca014d18238dd6460.jpg_up.jpg",
+   "title": "Packers place OG Aaron Banks on IR",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-place-og-aaron-banks-on-ir",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-31T01:33:34Z",
+   "summary": "The Packers placed offensive guard Aaron Banks on injured reserve, the team announced Wednesday.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/025e7a0/2147483647/strip/false/crop/6762x3804+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F01%2F7e%2F08964f5b4323a499e02dd721c1b2%2F2307328086.jpg",
    "teams": [
-    "cfb:61",
-    "cfb:84",
-    "cfb:183",
-    "cfb:252"
-   ]
-  },
-  {
-   "title": "Utah’s slow start vs. Miami latest installment in concerning trend for teams with bye in CFP",
-   "url": "https://sports.yahoo.com/college-football/articles/utah-slow-start-vs-miami-020610315.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:06:10Z",
-   "summary": "CFP teams with a first-round bye consistently struggle to score early in games.",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/bf6f1b888842edbf679044242efa1d4f",
-   "teams": [
-    "cfb:2390",
-    "cfb:254"
-   ]
-  },
-  {
-   "title": "Clemson TE Christian Bentancur enters transfer portal after brutal Pop-Tarts Bowl loss to OSU",
-   "url": "https://sports.yahoo.com/college-football/articles/clemson-te-christian-bentancur-enters-020032898.html",
-   "source": "Yahoo Sports",
-   "league": "cfb",
-   "published": "2026-12-31T02:00:32Z",
-   "summary": "The Clemson Tigers closed their 2026 season with a 44-21 loss to the Oklahoma State Cowboys in the Pop-Tarts Bowl on Tuesday. Head coach Dabo Swinney now faces additional roster turnover following…",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/60950be3ab8da812bf3b0d758579e9f8.jpg_up.jpg",
-   "teams": [
-    "cfb:197",
-    "cfb:228",
-    "cfb:57"
+    "nfl:9"
    ]
   },
   {
@@ -1092,14 +1290,28 @@
    ]
   },
   {
-   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-12-30T23:52:09Z",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
-   "teams": []
+   "title": "Zach Charbonnet fully participated in Wednesday's practice",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-fully-participated-in-wednesdays-practice",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-30T23:56:49Z",
+   "summary": "The Seahawks got a pair of running backs back on the practice field on Wednesday.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/7fe085f/2147483647/strip/false/crop/8364x4705+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fe7%2F416daf9b4df6a8c00280e19d8da4%2F2311060222.jpg",
+   "teams": [
+    "nfl:26"
+   ]
+  },
+  {
+   "title": "Darren Waller returns to Panthers practice",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/darren-waller-returns-to-panthers-practice",
+   "source": "Pro Football Talk",
+   "league": "nfl",
+   "published": "2026-12-30T23:49:44Z",
+   "summary": "The Panthers welcomed tight end Darren Waller back to practice on Wednesday.",
+   "image": "https://nbcsports.brightspotcdn.com/dims4/default/54ac13d/2147483647/strip/false/crop/3600x2025+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa0%2Fdd%2F892fe70a4551be619813b66aab7b%2F2306260341.jpg",
+   "teams": [
+    "nfl:29"
+   ]
   },
   {
    "title": "Oregon safety Xavier Lherisse plans to enter the NCAA Transfer Portal",
@@ -1191,16 +1403,6 @@
    ]
   },
   {
-   "title": "2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals",
-   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-12-30T23:00:19Z",
-   "summary": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/03/da84a4fd-d327-4732-b8ba-e3c7bab030a7/cfp-pylon.png",
-   "teams": []
-  },
-  {
    "title": "Fiesta Bowl preview: Heisman finalists Darian Mensah of Miami, Utah's Devon Dampier meet in CFP quarterfinal",
    "url": "https://www.cbssports.com/betting/news/fiesta-bowl-preview-heisman-finalists-darian-mensah-of-miami-utahs-devon-dampier-meet-in-cfp-quarterfinal/",
    "source": "CBS Sports",
@@ -1221,16 +1423,6 @@
    "published": "2026-12-30T23:00:07Z",
    "summary": "Bucky Irving may . . . or may not play again this season.",
    "image": "https://nbcsports.brightspotcdn.com/dims4/default/7fafdb8/2147483647/strip/false/crop/4800x2700+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff4%2F71%2F2644cdd5424c93b8cd48d44645ff%2F2308399850.jpg",
-   "teams": []
-  },
-  {
-   "title": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
-   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-12-30T22:55:59Z",
-   "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
-   "image": "https://sportshub.cbsistatic.com/i/2024/12/08/bb73d4e7-169e-4278-a547-8dd97510f95f/cfp-logo.png",
    "teams": []
   },
   {
@@ -1527,18 +1719,6 @@
    ]
   },
   {
-   "title": "NFL suspends Rams backup QB Stetson Bennett two games",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-suspends-rams-backup-qb-stetson-bennett-two-games",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-30T21:00:37Z",
-   "summary": "The NFL announced it has suspended Rams backup quarterback Stetson Bennett for two games, ending his regular season.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/3e736ea/2147483647/strip/false/crop/5130x2886+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F49%2Fb0%2F3d816434455da5bc376da3e7dd75%2F2310543262.jpg",
-   "teams": [
-    "nfl:14"
-   ]
-  },
-  {
    "title": "Florida vs. Nebraska prediction, pick, odds, spread: Gators meet Huskers in ReliaQuest Bowl",
    "url": "https://www.cbssports.com/college-football/news/florida-nebraska-prediction-pick-odds-spread-where-to-watch-live-reliaquest-bowl/",
    "source": "CBS Sports",
@@ -1578,18 +1758,6 @@
    ]
   },
   {
-   "title": "Mike McCarthy: I think everybody should be excited about Drew Allar playing",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-i-think-everybody-should-be-excited-about-drew-allar-playing",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-30T20:48:38Z",
-   "summary": "Allar will become the fourth QB to start a game for the Steelers this season when Pittsburgh plays Tennessee on Sunday.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/81f049c/2147483647/strip/false/crop/6504x3659+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc6%2F9d%2F832b891641c58fe435c026517a7e%2F2026-12-27t153213z-449939134-mt1usatoday30665904-rtrmadp-3-nfl-carolina-panthers-at-pittsburgh-steelers.jpg",
-   "teams": [
-    "nfl:23"
-   ]
-  },
-  {
    "title": "Should Jets keep Aaron Glenn in 2027? Pros, cons of sticking with second-year coach",
    "url": "https://www.cbssports.com/nfl/news/should-jets-keep-aaron-glenn-coach-2027-nfl-coaching-carousel/",
    "source": "CBS Sports",
@@ -1599,18 +1767,6 @@
    "image": "https://sportshub.cbsistatic.com/i/2026/12/30/3bd53ba5-a8c3-4bcb-9a1f-c575edebde4f/aaron-glenn-jets-2.jpg",
    "teams": [
     "nfl:20"
-   ]
-  },
-  {
-   "title": "Vikings open practice window for LB Bo Richter",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-open-practice-window-for-lb-bo-richter",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-30T20:43:01Z",
-   "summary": "Vikings core special teams player Bo Richter is returning to practice today.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/3ed2e9d/2147483647/strip/false/crop/4265x2399+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F25%2Fd0b569ff4a6f9fecbead37152949%2F2305253549.jpg",
-   "teams": [
-    "nfl:16"
    ]
   },
   {
@@ -1624,31 +1780,6 @@
    "teams": [
     "nfl:9",
     "nfl:3"
-   ]
-  },
-  {
-   "title": "Cardinals place C Jon Gaines II on injured reserve",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-place-c-jon-gaines-ii-on-injured-reserve",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-30T20:30:55Z",
-   "summary": "The Cardinals placed offensive lineman Jon Gaines II on injured reserve Wednesday, the team announced.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/4913bf7/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F16%2F3134b87f47feb1765d13deded41c%2F2311928702.jpg",
-   "teams": [
-    "nfl:22"
-   ]
-  },
-  {
-   "title": "Panthers to start Ikem Ekwonu at left guard against Seahawks, Jaycee Horn to return",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-to-start-ikem-ekwonu-at-left-guard-against-seahawks-jaycee-horn-to-return",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-30T20:27:03Z",
-   "summary": "The Panthers expect to get a pair of players back in the lineup against the Seahawks this weekend and one of them will be moving to a new position.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/4e9195c/2147483647/strip/false/crop/3001x1688+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2F00%2F80b70bac4a7fa2b34d01d7d33180%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2249829649",
-   "teams": [
-    "nfl:29",
-    "nfl:26"
    ]
   },
   {
@@ -1699,19 +1830,6 @@
    "image": "https://sportshub.cbsistatic.com/i/2026/12/30/1041dbe7-61c2-44f1-b2c9-662ab3e3132e/tony.jpg",
    "teams": [
     "nfl:10"
-   ]
-  },
-  {
-   "title": "Chase Brown good to go for Bengals vs. Ravens on Thursday night",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-brown-good-to-go-for-bengals-vs-ravens-on-thursday-night",
-   "source": "Pro Football Talk",
-   "league": "nfl",
-   "published": "2026-12-30T19:55:48Z",
-   "summary": "Bengals running back Chase Brown will be back on Thursday night.",
-   "image": "https://nbcsports.brightspotcdn.com/dims4/default/99ce340/2147483647/strip/false/crop/6000x3375+0+313/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2F10%2Fbc61a7d74d5dbbcd90c373938ac6%2F2311400237.jpg",
-   "teams": [
-    "nfl:4",
-    "nfl:33"
    ]
   },
   {
@@ -1801,29 +1919,6 @@
    ]
   },
   {
-   "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for quarterfinal games",
-   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-quarterfinal-round-2026/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-12-30T17:45:45Z",
-   "summary": "A closer look at every game from the College Football Playoff's quarterfinal round",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/30/2bc9b724-90b3-4495-84b4-8aa7a33b7915/texas-ole-miss-picks-1.jpg",
-   "teams": []
-  },
-  {
-   "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
-   "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-best-bets-week-17-2026/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-12-30T17:45:11Z",
-   "summary": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/30/24d5f650-5c5d-49f7-ac4c-d659e51de1b5/drew-allar-pittsburgh-steelers-imagn-images.jpg",
-   "teams": [
-    "nfl:23",
-    "nfl:21"
-   ]
-  },
-  {
    "title": "The Giants are finally giving my dad and me something to believe in again",
    "url": "https://www.sbnation.com/nfl/1141480/the-giants-are-finally-giving-my-dad-and-me-something-to-believe-in-again",
    "source": "SB Nation",
@@ -1871,44 +1966,6 @@
    "teams": [
     "cfb:194",
     "cfb:213"
-   ]
-  },
-  {
-   "title": "Where to watch Miami vs. Utah: TV channel, kickoff time, odds, prediction for Fiesta Bowl",
-   "url": "https://www.cbssports.com/college-football/news/miami-utah-where-to-watch-time-date-channel-cfp-fiesta-bowl-2026/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-12-30T16:52:03Z",
-   "summary": "The Utes and Hurricanes are vying for a spot in the CFP semifinals",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/28/92d6be6a-fe91-4102-8154-74cb6e326ff9/gettyimages-2306654874-2.jpg",
-   "teams": [
-    "cfb:2390",
-    "cfb:254"
-   ]
-  },
-  {
-   "title": "Miami vs. Utah prediction, pick, odds, spread: Hurricanes, Utes clash in Fiesta Bowl CFP quarterfinal matchup",
-   "url": "https://www.cbssports.com/college-football/news/miami-utah-prediction-picks-odds-fiesta-bowl-cfp-quarterfinal-2026/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-12-30T16:51:00Z",
-   "summary": "The Hurricanes and Utes will battle it out for the first semifinal spot in the 2026 College Football Playoff",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/28/757b1c95-593c-4a58-b4e5-aadaeb1b2230/utah.png",
-   "teams": [
-    "cfb:2390",
-    "cfb:254"
-   ]
-  },
-  {
-   "title": "Dylan Raiola expected to enter transfer portal: Oregon QB to seek new home with Dante Moore returning",
-   "url": "https://www.cbssports.com/college-football/news/dylan-raiola-transfer-portal-oregon-qb-with-dante/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-12-30T16:49:38Z",
-   "summary": "Raiola stepped in for an injured Dante Moore this season, but with Moore coming back he will look for a new starting opportunity",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/30/3379cd8c-709e-42ed-b50b-35e3d2420fa0/raiola.jpg",
-   "teams": [
-    "cfb:2483"
    ]
   },
   {
@@ -1997,19 +2054,6 @@
    ]
   },
   {
-   "title": "Oregon QB Dylan Raiola plans to enter NCAA transfer portal",
-   "url": "https://on3.com/news/oregon-qb-dylan-raiola-enters-ncaa-transfer-portal/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-12-30T15:35:53Z",
-   "summary": "After coming to Oregon in 2026, quarterback Dylan Raiola plans to enter the NCAA transfer portal, On3 has learned. The former Nebraska quarterback will explore his options for a potential third…",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/30100313/2026-11-28T220201Z_489511940_MT1USATODAY30468785_RTRMADP_3_NCAA-FOOTBALL-WASHINGTON-AT-OREGON.jpg",
-   "teams": [
-    "cfb:158",
-    "cfb:2483"
-   ]
-  },
-  {
    "title": "Joe Burrow is having an MVP season. The NFL won’t give him the award for one reason",
    "url": "https://www.sbnation.com/nfl/1141579/joe-burrow-mvp-race-nfl-bengals",
    "source": "SB Nation",
@@ -2017,16 +2061,6 @@
    "published": "2026-12-30T15:26:17Z",
    "summary": "The NFL MVP award belongs to Brock Purdy. We don’t need to dance around it or bend over backwards trying to explain what long-shot scenario exists that could cost him the award. While betting…",
    "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311825918.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "teams": []
-  },
-  {
-   "title": "Darian Mensah was overlooked, Devon Dampier was underestimated -- now they're both undeniable",
-   "url": "https://www.cbssports.com/college-football/news/devon-dampier-darian-mensah-undeniable/",
-   "source": "CBS Sports",
-   "league": "cfb",
-   "published": "2026-12-30T15:08:23Z",
-   "summary": "The Fiesta Bowl pits Heisman finalists against each other in a College Football Playoff game for the first time in four years. Both quarterbacks started their careers at Group of Six schools",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/30/7d2dcf54-9de4-443f-9864-a10cc187ad92/dampier-mensah.jpg",
    "teams": []
   },
   {
@@ -2069,30 +2103,6 @@
    ]
   },
   {
-   "title": "Inside Luke Wafle's decision to reverse course, elects to stay at USC",
-   "url": "https://on3.com/news/inside-luke-wafles-decision-to-reverse-course-elects-to-stay-at-usc/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-12-30T14:15:36Z",
-   "summary": "On3 has more on Luke Wafle's decision to stay at USC.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/09/13045935/SCLOGO-2.png",
-   "teams": [
-    "cfb:30"
-   ]
-  },
-  {
-   "title": "South Carolina quarterback Cutter Woods plans to enter the NCAA transfer portal",
-   "url": "https://on3.com/news/south-carolina-quarterback-cutter-woods-plans-to-enter-ncaa-transfer-portal/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-12-30T14:04:06Z",
-   "summary": "South Carolina quarterback Cutter Woods plans to enter the NCAA transfer portal, On3 has learned. Woods spent just two seasons with the Gamecocks before departing. Woods saw some limited action…",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/11/17135126/Untitled-Design-2026-11-17T145113.483.png",
-   "teams": [
-    "cfb:2579"
-   ]
-  },
-  {
    "title": "Anthony Davis trade winners and losers; ranking top 10 NFL moments of 2026; CFP quarterfinal picks",
    "url": "https://www.cbssports.com/nfl/news/anthony-davis-trade-winners-losers-ranking-nfl-moments-2026-cfp-quarterfinal-picks/",
    "source": "CBS Sports",
@@ -2126,16 +2136,6 @@
    "teams": [
     "nfl:19"
    ]
-  },
-  {
-   "title": "Mario Cristobal didn't bring 'The U' back, he did something even better",
-   "url": "https://on3.com/news/mario-cristobal-didnt-bring-the-u-back-he-did-something-even-better/",
-   "source": "On3",
-   "league": "cfb",
-   "published": "2026-12-30T13:16:59Z",
-   "summary": "This is premium content.",
-   "image": "https://on3static.com/cdn-cgi/image/height=630,width=1200,quality=90,fit=cover/uploads/dev/assets/cms/2026/12/30071329/On3-Mario-Cristobal-hookly-1-1.png",
-   "teams": []
   },
   {
    "title": "Ranking NFL MVP candidates into tiers: The seven finalists -- plus a defensive selection",
